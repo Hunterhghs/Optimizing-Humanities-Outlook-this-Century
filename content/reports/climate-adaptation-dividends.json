@@ -1,0 +1,64 @@
+{
+  "slug": "climate-adaptation-dividends",
+  "title": "Climate Adaptation Dividends",
+  "subtitle": "How Adaptation Investment Builds Infrastructure, Human Development and Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-29",
+  "language": "en",
+  "pdf": "climate-adaptation-dividends.pdf",
+  "pages": 30,
+  "dek": "Adaptation is usually counted as avoided damage. This report argues it is also a development investment, sets out four dividends and four channels, and tests a transparent model of how those returns compound and speed economic convergence.",
+  "topics": [
+    "Climate Adaptation & Development",
+    "Adaptation Finance & Benefit-Cost Analysis",
+    "Resilient Infrastructure & Human Development",
+    "Economic Convergence"
+  ],
+  "abstract": [
+    "Climate adaptation is usually counted as damage avoided. A seawall, an early-warning system and a drought-tolerant seed programme each protect people from a hazard, but they also do other things every year, whether or not the hazard arrives: they make power and roads more reliable, keep children in school, steady farm incomes, lower the risk that lenders price in, and spread the use of data and technology. **Climate Adaptation Dividends** is the name this report gives to the sum of those returns, and it argues that the sum is large enough to change how adaptation is judged, financed and sequenced.",
+    "The report builds on the triple dividend of resilience (avoided losses, induced economic gains and social and environmental co-benefits) and adds a fourth, developmental compounding, together with a reading of all four through four channels: infrastructure, human development, technology adoption and productivity. It reviews the evidence, tests parts of the idea against public data, builds a transparent 75-year model, links the results to convergence between developing and rich economies, and offers a dividend screen for prioritising eleven types of investment. Climate Adaptation Dividends is a proposed framework developed by H Heuristics and is presented as open to testing, not as settled theory. Evidence is labelled throughout as established, plausible hypothesis, scenario or original concept."
+  ],
+  "findings": [
+    "Reported benefit-cost ratios for adaptation run from about 2:1 to above 10:1. The World Resources Institute study of 320 adaptation investments found more than $10 of benefit per $1, yet only 8% of the appraisals monetised the full set of dividends, and more than half of the monetised benefits arrive whether or not a disaster occurs.",
+    "Aggregate data are noisier than the case evidence. Disaster deaths in developing economies fell from 3.4 to 0.6 per 100,000 a year between the 1970s and 2010s, but a country-level test finds no robust link between income and death rates once the hazard is held fixed; digital connectivity is the only capacity measure with a consistent association.",
+    "In the model, $1 of adaptation returns about $9 of direct dividends over its life (a 4:1 ratio in present value) and $16 by year 75 if a fifth is reinvested; the present value at 5% is $5.5. In 13% of the model's draws, avoided losses alone give a benefit-cost ratio below 1 even though the project passes once all dividends are counted.",
+    "In a central convergence scenario, a climate drag of 0.3 percentage points a year cuts 2100 income in low and lower-middle income economies by about 20%. Adaptation that avoids a third of the drag and adds a modest productivity dividend recovers about 66% of the loss and brings forward the date of reaching today's upper-middle-income level by about 2.7 years (illustrative scenario, not a forecast).",
+    "International public adaptation finance was about $26 billion in 2023 against estimated needs of $310–365 billion a year by 2035, 12 to 14 times current flows. A dividend screen scoring eleven investment types on eight criteria ranks resilient infrastructure, adaptive social protection, water and sanitation, and digital and data systems highest, and the ranking is stable to reweighting."
+  ],
+  "keywords": [
+    "climate adaptation",
+    "adaptation dividends",
+    "resilient infrastructure",
+    "triple dividend of resilience",
+    "human development",
+    "technology adoption",
+    "productivity",
+    "economic convergence",
+    "developing economies",
+    "benefit-cost analysis",
+    "adaptation finance",
+    "H Heuristics"
+  ],
+  "method": "Public data (EM-DAT through Our World in Data, World Bank, INFORM, UN population) and published adaptation studies. The mortality tests, dividend model, convergence scenarios and dividend screen are the author's own calculations and judgements, documented in Section 11. Model outputs are scenarios, not forecasts, and the concept is a proposed framework open to testing.",
+  "contents": [
+    "Executive Summary",
+    "1 Adaptation as Developmental Investment",
+    "2 The Adaptation Problem",
+    "3 Anatomy of the Dividends",
+    "4 Four Channels of Dividend",
+    "5 The Evidence Ledger",
+    "6 Adaptive Capacity and Disaster Deaths",
+    "7 Modelling Cumulative Dividends over 75 Years",
+    "8 From Dividends to Convergence",
+    "9 Measuring Dividends, and Where They Fail",
+    "10 The Dividend Screen",
+    "11 Research Agenda, Roadmap and Methods"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.6084/m9.figshare.35150413",
+  "license": "CC BY-NC-ND 4.0"
+}
