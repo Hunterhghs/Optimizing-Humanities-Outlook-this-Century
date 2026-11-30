@@ -1,0 +1,54 @@
+{
+  "slug": "clean-economic-convergence-conceptual-glossary",
+  "title": "Clean Economic Convergence: A Proposed Glossary of Concepts, Analytical Definitions, and Operational Architecture",
+  "subtitle": "A Structured Conceptual Vocabulary for Low-Emission, Resource-Efficient, and Environmentally Sustainable Global Catch-Up",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "clean-economic-convergence-conceptual-glossary.pdf",
+  "pages": 22,
+  "dek": "Establishes a 43-term conceptual glossary, 6-domain systems architecture, and 15-concept formalization roadmap for Clean Economic Convergence—moving convergence assessment beyond GDP alone across technology, infrastructure, clean industrialization, multipliers, and human development.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Clean Industrialization & Structural Transformation",
+    "Clean Technology Diffusion & Leapfrogging",
+    "Development Multipliers & Measurement"
+  ],
+  "abstract": [
+    "This research report and conceptual glossary establishes a structured 43-term working vocabulary for examining how emerging and developing economies can narrow income, productivity, technological, and human-development gaps with advanced economies while pursuing low-emission, resource-efficient, and environmentally sustainable growth pathways. Rather than framing sustainability as a constraint on catch-up growth, the Clean Economic Convergence framework treats clean technologies, modern sustainable infrastructure, and resource-efficient industrial systems as active engines of convergence.",
+    "Organized across six analytical domains—Foundational Concepts, Convergence Mechanisms, Clean Industrialization & Transformation, Technology Diffusion & Development, Development Multipliers & Secondary Benefits, and Measurement & Outcomes—the report maps systemic feedback loops across eight coupled assessment dimensions, specifies candidate empirical indicators, and details a three-phase formalization roadmap anchored by 15 priority concepts."
+  ],
+  "findings": [
+    "Defines 43 interconnected working concepts across 6 analytical domains, separating inputs (Clean Capital Formation) from mechanisms (Clean Technology Diffusion), multipliers (Clean Energy Development Multiplier), and outcomes (Clean Living Standards Convergence).",
+    "Expands convergence assessment beyond GDP per capita across 8 coupled dimensions: income, productivity, technological capability, modern infrastructure, human development, GHG intensity, resource efficiency, and environmental quality.",
+    "Establishes a 15-concept three-phase formalization roadmap (Conceptual Anchoring, Mechanisms & Multipliers, Empirical Operationalization) alongside a four-step literature validation and taxonomy governance protocol."
+  ],
+  "keywords": [
+    "clean economic convergence",
+    "conceptual glossary and taxonomy",
+    "clean development economics",
+    "clean structural transformation",
+    "clean technology leapfrogging",
+    "clean development multiplier",
+    "environmentally adjusted productivity",
+    "sustainable economic convergence"
+  ],
+  "method": "Conceptual taxonomy, six-dimension systems architecture mapping, cross-mechanism synergy analysis, and indicator operationalization protocol linking classical convergence theory with clean industrialization and environmental economics.",
+  "contents": [
+    "01 Executive Summary, Purpose & Methodological Scope",
+    "02 Proposed Conceptual Architecture",
+    "03 Glossary Domain I: Foundational Concepts (Terms 1.1–1.7)",
+    "04 Glossary Domain II: Convergence Mechanisms (Terms 2.1–2.8)",
+    "05 Glossary Domain III: Clean Industrialization and Economic Transformation (Terms 3.1–3.7)",
+    "06 Glossary Domain IV: Technology Diffusion and Development (Terms 4.1–4.7)",
+    "07 Glossary Domain V: Development Multipliers and Secondary Benefits (Terms 5.1–5.7)",
+    "08 Glossary Domain VI: Measurement and Outcomes (Terms 6.1–6.7)",
+    "09 Priority Development Roadmap & Formalization Sequence",
+    "10 Terminology Governance, Attribution & Master Index"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24697416",
+  "license": "CC BY 4.0"
+}
