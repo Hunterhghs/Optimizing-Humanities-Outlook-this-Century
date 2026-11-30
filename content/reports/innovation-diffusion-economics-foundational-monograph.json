@@ -1,0 +1,63 @@
+{
+  "slug": "innovation-diffusion-economics-foundational-monograph",
+  "seriesNumber": 75,
+  "number": "HH-2026-125",
+  "title": "Innovation Diffusion Economics",
+  "subtitle": "The Study of the Economic Consequences, Mechanisms, and Developmental Effects of Innovation Adoption and Diffusion Across Populations, Industries, Institutions, and Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "innovation-diffusion-economics-foundational-monograph.pdf",
+  "pages": 30,
+  "dek": "A foundational monograph formalizing Innovation Diffusion Economics as an integrative discipline governing how technological and organizational innovations translate into productivity, structural transformation, convergence, and broad-based living standards.",
+  "topics": [
+    "Innovation Diffusion",
+    "Productivity Transmission",
+    "Diffusion Inequality",
+    "Technology Convergence"
+  ],
+  "abstract": [
+    "Innovation Diffusion Economics is the study of the economic consequences, mechanisms, and developmental effects of innovation adoption and diffusion across populations, industries, institutions, and economies—including productivity, growth, competitiveness, structural transformation, and living standards. Moving beyond invention-centric growth models, this foundational monograph establishes the theoretical microfoundations, macroeconomic transmission channels, empirical methodologies, and policy instruments governing how technological and organizational innovations migrate from initial commercialization to pervasive economic utilization.",
+    "Across eleven sections, the monograph organizes scholarly and policy inquiry into seven interlocking core areas: Adoption Economics, Diffusion Effects, Productivity Transmission, Diffusion Inequality, Innovation Spillover Economics, Diffusion-Led Development, and Technology Convergence. It demonstrates that aggregate prosperity is governed less by frontier invention than by an economy's institutional, financial, and organizational capacity to absorb and scale proven innovations—resolving the Solow Paradox via the Productivity J-Curve and explaining how obstructed diffusion produces frontier-laggard Diffusion Inequality.",
+    "The monograph further formalizes a Dual-Engine Innovation Policy and Four-Pillar Strategic Governance Toolkit—combining Digital Public Infrastructure (DPI), open interoperability standards, regional SME Technology Extension Hubs, intangible CapEx credit guarantees, and the composite National Innovation Diffusion Index (NIDI)—to accelerate inclusive economic development and broad-based convergence."
+  ],
+  "findings": [
+    "An economy's realized total factor productivity (TFP) growth is bounded not by the global frontier of invention, but by the effective rate of complementary diffusion across its median enterprises and public institutions.",
+    "Critical mass network tipping typically occurs at 12% to 20% cumulative adoption; lowering irreversible switching costs and deploying open interoperability standards compress the pre-tipping incubation phase.",
+    "Resolving the Solow Paradox follows a Productivity J-Curve: successful adopters typically invest $4 to $9 in complementary organizational capital (process redesign, data curation, training) for every $1 spent on direct hardware or software licensing.",
+    "Innovators capture less than 3% of long-run social surplus from major breakthroughs (Nordhaus, 2004), with over 97% accruing to consumers and downstream producers; social returns to R&D and diffusion routinely exceed private returns by 2x to 4x.",
+    "Cross-country CHAT data across 100+ technologies and 150 countries show extensive arrival lags narrowed from >50 years to 5–10 years, leaving the intensive penetration gap as the primary driver of persistent cross-country TFP disparities."
+  ],
+  "keywords": [
+    "innovation diffusion economics",
+    "adoption economics",
+    "productivity transmission",
+    "diffusion inequality",
+    "innovation spillover economics",
+    "diffusion-led development",
+    "technology convergence",
+    "absorptive capacity"
+  ],
+  "method": "A foundational theoretical, mathematical, and empirical synthesis spanning eleven sections: friction-adjusted Bass-logistic adoption hazard modeling (Equation 2.1), diffusion-augmented Solow productivity transmission and J-curve accounting (Equation 4.1), superstar firm dispersion, recombinant spillover production functions (Equation 6.1), leapfrogging development multipliers (Equation 7.1), distance-to-frontier convergence laws (Equation 8.1), and spatial-dynamic econometric specifications (Equation 9.1) alongside the composite National Innovation Diffusion Index (NIDI).",
+  "contents": [
+    "Executive Summary & Monograph Architecture",
+    "1. Foundations and Epistemology of Innovation Diffusion Economics",
+    "2. Adoption Economics: Microfoundations of Technology Uptake",
+    "3. Diffusion Effects: Macroeconomic and Sectoral Transmission",
+    "4. Productivity Transmission: From Uptake to Output Growth",
+    "5. Diffusion Inequality: Asymmetric Access and Economic Divergence",
+    "6. Innovation Spillover Economics: Externalities and Secondary Gains",
+    "7. Diffusion-Led Development: Structural Transformation and Multipliers",
+    "8. Technology Convergence: Closing Global Productivity Gaps",
+    "9. Measurement, Econometrics, and Empirical Methodology",
+    "10. Policy Architecture and Strategic Governance for Inclusive Diffusion",
+    "11. Research Agenda, Open Questions, and Foundational Bibliography"
+  ],
+  "backmatter": [
+    "Foundational References and Core Literature"
+  ],
+  "doi": "10.5281/zenodo.24699867",
+  "license": "CC BY 4.0"
+}
