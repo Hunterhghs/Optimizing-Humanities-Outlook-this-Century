@@ -1,0 +1,53 @@
+{
+  "slug": "development-economics-glossary",
+  "title": "Development Economics: Concepts, Definitions & Analytical Glossary",
+  "subtitle": "A Foundational Reference Report Establishing H Heuristics Terminology Across Economic Convergence, Technological Diffusion, Infrastructure, Human Development, Sustainability, and Development Finance",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "development-economics-glossary.pdf",
+  "pages": 18,
+  "dek": "A 44-concept foundational glossary unifying multipliers, technological diffusion, human capabilities, essential infrastructure, green convergence, and development finance under the six-stage Development Multiplier Framework.",
+  "topics": [
+    "Development Economics",
+    "Clean Economic Convergence",
+    "Development Multipliers",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This foundational reference report codifies 44 proposed research concepts across six thematic domains of development economics—Core Development Economics, Technology and Innovation, Human Development and Productivity, Infrastructure and Essential Access, Sustainable and Environmental Development, and Development Financing and Investment—integrated by the overarching six-stage Development Multiplier Framework.",
+    "Each entry pairs a canonical definition with economic mechanisms, measurable empirical indicators, actionable policy levers, and cross-domain linkages, mapped onto five overarching H Heuristics research themes and governed by a four-stage concept validation and academic publication protocol."
+  ],
+  "findings": [
+    "Establishes standardized definitions, empirical benchmarks, and policy levers for 44 interconnected concepts across six core domains of structural transformation and catch-up growth.",
+    "Formalizes the six-stage Development Multiplier Framework, contrasting static project appraisal (FIRR) against dynamic multi-domain evaluation capturing EIRR, SROI, avoided-loss accounting, and fiscal payback.",
+    "Organizes the H Heuristics Development Economics portfolio into five intersecting research themes backed by a four-stage literature audit, terminology differentiation, theoretical formalization, and empirical validation workflow."
+  ],
+  "keywords": [
+    "Development Economics",
+    "Development Multiplier Framework",
+    "Economic Convergence",
+    "Technological Leapfrogging",
+    "Human Capital Multipliers",
+    "Essential Access Economics",
+    "Green Development Convergence",
+    "Catalytic Development Finance"
+  ],
+  "method": "Systematic conceptual taxonomy and cross-pillar synthesis organizing 44 proposed research concepts across six thematic domains, a six-stage Development Multiplier Framework, and five research portfolio themes.",
+  "contents": [
+    "Executive Overview & Research Pillar Architecture",
+    "1 Core Development Economics",
+    "2 Technology and Innovation in Development",
+    "3 Human Development and Productivity",
+    "4 Infrastructure and Essential Development Access",
+    "5 Sustainable and Environmental Development",
+    "6 Development Financing and Investment",
+    "7 Overarching Conceptual Framework: The Development Multiplier Framework",
+    "8 Research Portfolio Structure & Conceptual Governance"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24697639",
+  "license": "CC BY 4.0"
+}
