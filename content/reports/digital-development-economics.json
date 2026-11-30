@@ -1,0 +1,53 @@
+{
+  "slug": "digital-development-economics",
+  "title": "Digital Development Economics",
+  "subtitle": "Establishing a Foundational Framework for Digital Infrastructure, Productivity Growth, Structural Transformation, and Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "digital-development-economics.pdf",
+  "pages": 17,
+  "dek": "A foundational monograph establishing Digital Development Economics as a unified sub-discipline linking digital infrastructure, absorptive capacity, and cross-sectoral multipliers to economic convergence.",
+  "topics": [
+    "Digital Development Economics",
+    "Digital Public Infrastructure",
+    "Economic Convergence",
+    "Innovation Diffusion"
+  ],
+  "abstract": [
+    "This foundational monograph establishes Digital Development Economics as a unified sub-discipline bridging classical development economics, ICT4D, and mainstream digital economics. Formalizing an augmented production function and the Digital Development Multiplier (M_D), it demonstrates how digital infrastructure interacts with absorptive capacity—energy reliability, institutional quality, and workforce skills—to compress transaction costs and accelerate catch-up growth.",
+    "Drawing on 2025–2026 empirical benchmarks from the ITU, GSMA, and World Bank, the report evaluates direct broadband growth elasticities, secondary multipliers across mobile money ($2.1T annual volume), EdTech, telemedicine, and Digital Public Infrastructure (DPI), as well as divergence risks across the 2.0 billion usage gap and AI compute concentration."
+  ],
+  "findings": [
+    "Digital infrastructure acts as an absorptive-capacity multiplier: a 10-percentage-point increase in fixed broadband penetration raises annual per-capita GDP growth by 1.38 percentage points in developing economies versus 1.21 percentage points in developed economies, while cross-sectoral spillovers push the Digital Development Multiplier (M_D) above 2.0–3.5x over 5 to 10 years.",
+    "Interoperable Digital Public Infrastructure (DPI) and mobile money rails—reaching $2.1 trillion in 2025 transaction value across 2.3 billion accounts—reduce fiscal leakage, expand credit access, and counter premature deindustrialization through services-led exports and smart industrialization.",
+    "Closing the 61-percentage-point internet access divide and avoiding a Great Digital Divergence in AI compute require a three-stage Policy Sequencing Framework (Foundational Access, Ecosystem Acceleration, Frontier Convergence) backed by blended finance and reverse-auction Universal Service Funds."
+  ],
+  "keywords": [
+    "Digital Development Economics",
+    "Digital Public Infrastructure",
+    "Digital Development Multiplier",
+    "Absorptive Capacity",
+    "Broadband Growth Elasticity",
+    "Mobile Money",
+    "AI Compute Gap",
+    "Premature Deindustrialization"
+  ],
+  "method": "Formal endogenous-growth modeling (augmented production function and Digital Development Multiplier M_D) combined with cross-country causal econometric synthesis, five-country DPI comparative matrix, and a four-tier measurement architecture.",
+  "contents": [
+    "Executive Summary & Report Architecture",
+    "1 Defining Digital Development Economics",
+    "2 Theoretical Foundations and Analytical Mechanics",
+    "3 Direct Economic Contributions and Empirical Evidence",
+    "4 Secondary Sectoral Effects I: Finance, Human Capital, and Labor",
+    "5 Secondary Sectoral Effects II: Institutions and Industrialization",
+    "6 Structural Inequalities, Divergence Risks, and the Digital Divide",
+    "7 Measurement, Policy Architecture, and the H Heuristics Research Agenda",
+    "8 Conclusion and References"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24698868",
+  "license": "CC BY 4.0"
+}
