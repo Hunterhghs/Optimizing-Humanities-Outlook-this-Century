@@ -1,0 +1,51 @@
+{
+  "slug": "h-heuristics-economic-research-glossary",
+  "title": "H Heuristics Economic Research Glossary",
+  "subtitle": "Formal Definitions, Original Subfields, Measurable Effects, and Named Mechanisms Advancing Global Economic Convergence and Development Optimization",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "h-heuristics-economic-research-glossary.pdf",
+  "pages": 21,
+  "dek": "Establishes H Heuristics' foundational 51-term economic lexicon and 12 core frameworks—uniting Development Optimization, Clean Economics, Innovation Absorption, Digital Public Infrastructure, Climate Survivability, and Human Exposure Economics under Global Economic Convergence.",
+  "topics": [
+    "Global Economic Convergence & Development Optimization",
+    "Clean Economics & Climate Survivability",
+    "Technology Absorption & Digital Economics",
+    "Human Exposure Economics & Capability Convergence"
+  ],
+  "abstract": [
+    "This report establishes the foundational economic vocabulary of H Heuristics. Rather than rebranding settled textbook concepts, this glossary defines, formalizes, and operationalizes 51 original subfields, cross-disciplinary frameworks, measurable empirical effects, and named transmission mechanisms designed to address frontier challenges in development, clean transition, technology absorption, digital infrastructure, climate survivability, and human capability convergence.",
+    "Structured as a three-tier intellectual architecture—connecting Development Optimization at the base through six specialized research pillars to Global Economic Convergence at the apex—each entry provides a formal definition, economic mechanism, mathematical formalization and econometric indicators, and applied policy scope, culminating in a cross-pillar transmission matrix and a three-phase formalization roadmap."
+  ],
+  "findings": [
+    "Ranks and formalizes 12 flagship candidate frameworks—led by Development Multiplier Economics, Clean Economic Convergence, Preventive Development Economics, Technology Absorption Economics, Innovation Multiplier Economics, and Human Exposure Economics.",
+    "Specifies formal mathematical expressions and empirical proxies for 12 core measurable effects and mechanisms, including the Compounding Development Multiplier (CDM), Preventive Investment Yield (PIY), Path-Dependent Sequencing Penalty, Green TFP, Thermal Labor Productivity Decay, Diffusion-Adoption Lag (DAL), and Exposure Reduction ROI (ER-ROI).",
+    "Maps inter-pillar amplification channels across all six research pillars and defines a 24-month three-phase research, dataset-construction, and sovereign-toolkit formalization agenda."
+  ],
+  "keywords": [
+    "H Heuristics economic research glossary",
+    "global economic convergence",
+    "development optimization",
+    "development multiplier economics",
+    "clean economic convergence",
+    "climate survivability economics",
+    "technology absorption economics",
+    "human exposure economics"
+  ],
+  "method": "Four-part lexicographic formalization (definition, economic mechanism, mathematical formalization/indicators, applied policy scope) vetted against four institutional inclusion criteria across six interconnected research pillars.",
+  "contents": [
+    "1 Executive Overview, Taxonomy & Architectural Mandate",
+    "2 Core H Heuristics Subfields & Candidate Frameworks",
+    "3 Development Economics & Optimization Lexicon",
+    "4 Clean Economics & Climate Survivability Lexicon",
+    "5 Innovation & Digital Economics Lexicon",
+    "6 Human Development & Exposure Economics Lexicon",
+    "7 Formal Modeling Metrics, Cross-Pillar Matrix & Research Roadmap"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24697506",
+  "license": "CC BY 4.0"
+}
