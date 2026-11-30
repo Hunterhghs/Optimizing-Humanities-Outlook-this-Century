@@ -1,0 +1,53 @@
+{
+  "slug": "polycrisis-economics-systems-research-glossary",
+  "title": "Polycrisis Economics & Systems Research Glossary",
+  "subtitle": "A Standardized Lexicon, Analytical Mechanisms, and Seven-Domain Conceptual Architecture for Evaluating Interconnected Global Crises, Human Survivability, Preventive Capital Allocation, and Multilateral Governance",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "polycrisis-economics-systems-research-glossary.pdf",
+  "pages": 20,
+  "dek": "Establishes a standardized 64-concept lexicon and seven-domain conceptual architecture equipping researchers, finance ministries, and multilateral planners with a shared analytical language for interconnected global crises, survivability economics, and preventive governance.",
+  "topics": [
+    "Polycrisis Economics & Systems Analysis",
+    "Human Survivability & Compound Vulnerability",
+    "Preventive Capital Allocation & Resilience Dividends",
+    "Multilateral Crisis Governance"
+  ],
+  "abstract": [
+    "Global policy, macroeconomic modeling, and institutional risk management face a defining conceptual bottleneck: the analytical vocabularies inherited from twentieth-century economics and disaster management were built to evaluate isolated, linear, and mean-reverting shocks. Contemporary global instability—characterized by the simultaneous convergence of climate disruption, ecological degradation, sovereign fiscal stress, supply-chain fragility, and widening human survivability gaps—operates through nonlinear feedbacks, compounding losses, and cross-border cascades that defy disciplinary silos.",
+    "This Research Report Glossary establishes a rigorous, standardized reference architecture comprising 64 foundational and applied concepts organized across seven interlocking domains: Foundations, Theory & Systemic Dynamics; Resilience, Adaptation, Mitigation & Recovery; Human Exposure, Vulnerability & Survivability; Preventive, Development & Investment Economics; Climate, Environment & Ecological Systems; Long-Term Trajectories, Thresholds & Scenarios; and Governance, Policy Architecture & Global Coordination. Each entry pairs a formal definition with analytical scope, operational mechanisms, empirical policy applications, and explicit cross-domain linkages."
+  ],
+  "findings": [
+    "Standardizes 64 interconnected concepts across 7 analytical domains with stable alphanumeric identifiers (FND, RES, VUL, ECN, ENV, TRJ, GOV) and 100% cross-domain referencing.",
+    "Formalizes Survivability Economics, Resilience Dividend Economics, and Polycrisis Development Multipliers as operational frameworks for ex-ante capital allocation and sovereign fiscal stress-testing.",
+    "Maps biophysical-economic transmission channels, three-tier early-warning threshold telemetry, and a four-tier governance alignment matrix spanning municipal, ministerial, central bank, and multilateral IFI mandates."
+  ],
+  "keywords": [
+    "polycrisis economics",
+    "systems research glossary",
+    "polycrisis resilience",
+    "survivability economics",
+    "preventive polycrisis economics",
+    "compound human vulnerability",
+    "resilience dividend economics",
+    "multilateral crisis governance"
+  ],
+  "method": "Seven-domain lexicographic taxonomy, systems-architecture causal mapping, multi-hazard transmission-channel diagnostics, and institutional governance alignment across 64 standardized concepts.",
+  "contents": [
+    "01 Executive Overview, Methodology & Taxonomic Architecture",
+    "02 Domain 01: Foundations, Theory & Systemic Dynamics (FND-01–FND-10)",
+    "03 Domain 02: Resilience, Adaptation, Mitigation & Recovery (RES-01–RES-08)",
+    "04 Domain 03: Human Exposure, Vulnerability & Survivability (VUL-01–VUL-10)",
+    "05 Domain 04: Preventive, Development & Investment Economics (ECN-01–ECN-10)",
+    "06 Domain 05: Climate, Environment & Ecological Systems (ENV-01–ENV-09)",
+    "07 Domain 06: Long-Term Trajectories, Thresholds & Scenarios (TRJ-01–TRJ-09)",
+    "08 Domain 07: Governance, Policy Architecture & Global Coordination (GOV-01–GOV-08)",
+    "09 Master Alphabetical Index & Cross-Domain Reference Matrix"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24697461",
+  "license": "CC BY 4.0"
+}
