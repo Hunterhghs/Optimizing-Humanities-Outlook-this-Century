@@ -1,0 +1,53 @@
+{
+  "slug": "polycrisis-economics",
+  "title": "Polycrisis Economics",
+  "subtitle": "Economic Causes, Cross-Domain Interactions, Transmission Mechanisms, Compounding Effects, and Systemic Resilience Architectures for Interconnected Global Crises",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "polycrisis-economics.pdf",
+  "pages": 18,
+  "dek": "A foundational monograph establishing Polycrisis Economics—formalizing endogenous coupling, super-additive loss functions, asymmetric hysteresis, the PSVI early-warning suite, and a five-pillar systemic resilience architecture.",
+  "topics": [
+    "Polycrisis Economics",
+    "Polycrisis Resilience",
+    "Systemic Risk",
+    "Preventive Development"
+  ],
+  "abstract": [
+    "This foundational monograph establishes Polycrisis Economics as a unified economic discipline studying the causes, cross-domain interactions, transmission mechanisms, compounding effects, and systemic consequences of interconnected global crises. Critiquing mainstream DSGE assumptions of exogenous i.i.d. shocks and unique steady states, it formalizes five foundational axioms, a six-domain crisis taxonomy, and a Super-Additive Polycrisis Loss Function incorporating state-dependent coupling coefficients and discontinuous tipping thresholds.",
+    "Connecting positive crisis dynamics to normative institutional design, the report integrates five H Heuristics pillars—Polycrisis Resilience, Polycrisis Adaptation, Preventive Development Economics, Sustainable Convergence, and Human Vulnerability Reduction Economics—supported by the Polycrisis Systemic Vulnerability Index (PSVI), Agent-Based and Ecological Stock-Flow Consistent modeling, and a phased governance roadmap."
+  ],
+  "findings": [
+    "Hyper-efficient, just-in-time optimization erodes systemic buffers and pushes economies past the Resilient Optimum into the Hyper-Efficient Brittleness Zone, where cross-domain coupling coefficients rise non-linearly as buffers deplete.",
+    "Overlapping crises generate super-additive losses and deep hysteresis—illustrated by a simulated -14.6% permanent scarring gap by Year 10 under unmitigated polycrisis dynamics—while disproportionately trapping low-income households and capital-constrained emerging economies.",
+    "Operationalizing pre-committed resilience through the four-pillar Polycrisis Systemic Vulnerability Index (PSVI), dual-track resilience capital budgets, buffered supply-chain modularity, and Climate-Resilient Debt Clauses outperforms reactive ex-post bailouts."
+  ],
+  "keywords": [
+    "Polycrisis Economics",
+    "Polycrisis Resilience",
+    "Super-Additive Loss Function",
+    "Systemic Coupling",
+    "Hysteresis",
+    "Polycrisis Systemic Vulnerability Index",
+    "Preventive Governance",
+    "Buffered Modularity"
+  ],
+  "method": "Foundational theoretical formalization (five axioms, Super-Additive Polycrisis Loss Function, and Efficiency-Fragility Frontier) integrated with multi-layer network, Agent-Based, and Stock-Flow Consistent modeling and the four-pillar PSVI diagnostic suite.",
+  "contents": [
+    "Executive Summary & Report Architecture",
+    "1 Defining Polycrisis Economics & Theoretical Foundations",
+    "2 Anatomy of Interconnected Crises & Economic Causes",
+    "3 Transmission Mechanisms & Contagion Channels",
+    "4 Compounding Effects, Non-Linear Dynamics & Systemic Consequences",
+    "5 The H Heuristics Architecture: Integrating Five Economic Pillars",
+    "6 Empirical Measurement, Modeling & Early-Warning Methodologies",
+    "7 Policy Architecture, Institutional Design & Strategic Governance",
+    "8 Research Agenda, Open Questions & Foundational References"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24699194",
+  "license": "CC BY 4.0"
+}
