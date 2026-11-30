@@ -1,0 +1,54 @@
+{
+  "slug": "digital-economy-glossary",
+  "title": "Digital Economy Glossary",
+  "subtitle": "A Foundational Research Vocabulary for Digital Development Economics, Technological Diffusion, Productivity, and Global Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "digital-economy-glossary.pdf",
+  "pages": 21,
+  "dek": "A 90-term foundational research vocabulary spanning digital infrastructure, technological diffusion, data capital, digital finance, AI computation, and global economic convergence.",
+  "topics": [
+    "Digital Economy",
+    "Clean Economic Convergence",
+    "Technological Diffusion",
+    "Digital Infrastructure"
+  ],
+  "abstract": [
+    "This foundational glossary establishes 90 standardized analytical concepts across nine domains of digital development economics, connecting broadband connectivity, digital public infrastructure, data capital, enterprise digitization, and digital financial inclusion to productivity growth and global economic convergence.",
+    "Structured around H Heuristics Research's three core analytical pillars—Clean Economic Convergence, Sustainable Convergence, and Development Multiplier Economics—the volume provides formal definitions, empirical transmission mechanisms, and policy sequencing benchmarks for researchers and development practitioners."
+  ],
+  "findings": [
+    "Standardizes 90 core concepts across nine domains—from foundational digital development and connectivity economics to platform market architecture, AI compute, and governance sequencing.",
+    "Maps how digital public infrastructure, mobile money rails, and cloud/edge compute lower transaction costs and accelerate catch-up productivity growth in emerging and developing economies.",
+    "Integrates digital transition pathways with energy-efficient compute, clean-grid coupling, and institutional governance guardrails to support sustainable, inclusive economic convergence."
+  ],
+  "keywords": [
+    "Digital Economy",
+    "Digital Development Economics",
+    "Technological Diffusion",
+    "Digital Public Infrastructure",
+    "Productivity Convergence",
+    "Digital Financial Inclusion",
+    "AI Compute Economics",
+    "Leapfrog Development"
+  ],
+  "method": "Systematic conceptual synthesis and cross-pillar taxonomy (Foundational v1.0, November 2026) organizing 90 standardized terms across nine analytical domains.",
+  "contents": [
+    "1 Executive Framework, Methodology & Conceptual Architecture",
+    "2 Core Foundations of Digital Development Economics",
+    "3 Connectivity & Digital Infrastructure Economics",
+    "4 Technological Diffusion, Innovation & Leapfrogging",
+    "5 Digital Platforms, Data Capital & Market Architecture",
+    "6 Productivity, Capital Accumulation & Enterprise Transformation",
+    "7 Digital Financial Development & Inclusion",
+    "8 Artificial Intelligence, Computation & Emerging Technologies",
+    "9 Global Digital Convergence & Sustainable Pathways",
+    "10 Sectoral Applications, Governance & Development Sequencing"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24697575",
+  "license": "CC BY 4.0"
+}
