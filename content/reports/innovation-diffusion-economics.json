@@ -1,0 +1,54 @@
+{
+  "slug": "innovation-diffusion-economics",
+  "title": "Innovation Diffusion Economics",
+  "subtitle": "A Comprehensive Reference Glossary of Diffusion of Innovations Terminology, Economic Mechanisms, Global Convergence Frameworks, and Systemic Development Strategy",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "innovation-diffusion-economics.pdf",
+  "pages": 19,
+  "dek": "Establishes a 58-term reference glossary and analytical framework bridging classical diffusion-of-innovations scholarship with modern development economics, global convergence, digital and AI adoption, and systemic resilience.",
+  "topics": [
+    "Innovation Diffusion Economics",
+    "Global Innovation Convergence",
+    "Digital & AI Diffusion",
+    "Absorptive Capacity & Adoption Friction"
+  ],
+  "abstract": [
+    "Innovation Diffusion Economics investigates the economic processes, institutional mechanisms, and systemic consequences through which technologies, knowledge, products, practices, and institutional innovations spread across economies and societies. Prepared for H Heuristics, this research report and conceptual glossary establishes a rigorous 58-term lexicon bridging classical diffusion-of-innovations scholarship with modern development economics, technological convergence, digital infrastructure, artificial intelligence adoption, productivity growth, and polycrisis resilience.",
+    "Each entry integrates formal definitions with economic mechanisms, empirical measurement indicators, and strategic levers designed to optimize the speed, equity, and developmental returns of global innovation diffusion—reframing innovation dissemination from a passive sociological phenomenon into a measurable, policy-responsive instrument of global economic convergence."
+  ],
+  "findings": [
+    "Establishes a standardized 58-term lexicon across 9 structured sections and 4 intellectual domains connecting Everett Rogers' diffusion theory, Bass modeling, and Cohen-Levinthal absorptive capacity to modern macroeconomic convergence.",
+    "Formalizes 10 priority H Heuristics concepts—including Innovation Diffusion Optimization, Innovation Absorption Economics, Development Multiplier Diffusion, Digital Diffusion Economics, and Preventive Innovation Diffusion.",
+    "Maps five adoption friction dimensions (financial, infrastructural, regulatory, informational, and operational) to targeted acceleration instruments and ten empirical research tracks."
+  ],
+  "keywords": [
+    "innovation diffusion economics",
+    "diffusion of innovations glossary",
+    "global innovation convergence",
+    "absorptive capacity and adoption friction",
+    "development multiplier diffusion",
+    "digital and AI diffusion economics",
+    "preventive innovation diffusion",
+    "structural transformation"
+  ],
+  "method": "Conceptual synthesis and structured taxonomy linking classical diffusion-of-innovations theory (Rogers, Griliches, Bass, Cohen & Levinthal) with modern development economics, multi-sector spillover modeling, and barrier-to-acceleration diagnostics.",
+  "contents": [
+    "00 Executive Overview & Report Architecture",
+    "01 Theoretical Foundations & Classical Diffusion Lexicon",
+    "02 Core Diffusion Concepts",
+    "03 Global Innovation Convergence",
+    "04 Innovation Diffusion and Development",
+    "05 Digital Innovation Diffusion",
+    "06 Innovation Diffusion Barriers and Acceleration",
+    "07 Long-Term and Systemic Innovation Concepts",
+    "08 H Heuristics Intellectual Architecture & Priority Framework",
+    "09 Strategic Research Agenda & Concluding Perspective"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24697326",
+  "license": "CC BY 4.0"
+}
