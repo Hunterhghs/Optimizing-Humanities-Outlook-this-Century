@@ -1,0 +1,52 @@
+{
+  "slug": "the-clean-transition",
+  "title": "The Clean Transition",
+  "subtitle": "Establishing a Foundational Economic, Technological, and Developmental Framework for Transforming Global Energy, Industry, Infrastructure, and Convergence Pathways",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "the-clean-transition.pdf",
+  "pages": 19,
+  "dek": "A foundational monograph defining the Clean Transition as a systemic economic and technological transformation across energy, industry, transport, agriculture, infrastructure, and Clean Economic Convergence.",
+  "topics": [
+    "Clean Transition",
+    "Clean Economic Convergence",
+    "Energy Transition",
+    "Industrial Modernization"
+  ],
+  "abstract": [
+    "This foundational monograph defines the Clean Transition as the global economic and technological transformation from pollution-intensive, resource-inefficient, and high-emission systems toward cleaner, more efficient, sustainable, and resilient systems. Drawing on 2025–2026 empirical benchmarks—including $2.2 trillion in annual clean energy and infrastructure investment and utility-scale wind ($33/MWh) and solar PV ($44/MWh) undercutting fossil generation—it reframes clean technologies as superior productive assets.",
+    "To resolve the geographic concentration paradox in which China, the United States, and Europe capture 84% of recent renewable additions, the report integrates Clean Economic Convergence, details debt-market and de-risking enablers (blended finance, FX hedging, permitting reform), and introduces the Six-Pillar Clean Transition Scorecard."
+  ],
+  "findings": [
+    "Global clean energy and infrastructure capital flows reach $2.2 trillion (65% of $3.4 trillion total energy investment in 2026), with onshore wind ($33/MWh) and solar PV ($44/MWh) establishing a structural cost floor below $65–$155/MWh fossil benchmarks and avoiding $260 billion in 2025 fossil import costs across five major importing regions.",
+    "Sectoral transformation across energy, heavy industry, transport, agriculture, buildings, and households achieves 20% to 35% lower aggregate capital requirements when planned via integrated sector coupling rather than siloed abatement.",
+    "Closing the 12%–18% EMDE cost-of-capital gap requires blended finance, FX hedging pools, competitive reverse auctions, and evaluating transition performance with the Six-Pillar Clean Transition Scorecard rather than emissions-only accounting."
+  ],
+  "keywords": [
+    "Clean Transition",
+    "Clean Economic Convergence",
+    "Wright's Law",
+    "Sector Coupling",
+    "Technological Leapfrogging",
+    "Blended Finance",
+    "Grid Modernization",
+    "Six-Pillar Scorecard"
+  ],
+  "method": "Foundational conceptual and empirical synthesis integrating IEA (2026), IRENA (2025–2026), and BloombergNEF (2026) investment and cost-curve datasets with a seven-domain systems taxonomy and six-pillar evaluation scorecard.",
+  "contents": [
+    "Executive Summary: The Clean Transition: Foundational H Heuristics Thesis",
+    "1 Conceptual Architecture: Defining the Clean Transition",
+    "2 Empirical Foundations: The Global Economics of the Clean Transition",
+    "3 Sectoral Transformation Pathways",
+    "4 Clean Economic Convergence: Globalizing the Transition",
+    "5 Enablers of Diffusion: Finance, Innovation, and Institutions",
+    "6 Measuring Success: The H Heuristics Clean Transition Scorecard",
+    "7 Strategic Outlook & Conclusion: The Twenty-First Century Clean Economy"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24697905",
+  "license": "CC BY 4.0"
+}
