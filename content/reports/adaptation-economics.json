@@ -1,0 +1,60 @@
+{
+  "slug": "adaptation-economics",
+  "seriesNumber": 74,
+  "number": "HH-2026-124",
+  "title": "Adaptation Economics",
+  "subtitle": "A Foundational Framework for Systemic Adjustment, Capital Allocation, Institutional Capability, and Long-Term Human Welfare Under Structural Disruption",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "adaptation-economics.pdf",
+  "pages": 20,
+  "dek": "A foundational economic framework establishing Adaptation Economics as an integrative discipline for systemic adjustment, preemptive capital allocation, institutional capability, and long-term human welfare under structural disruption.",
+  "topics": [
+    "Adaptation Economics",
+    "Capital Allocation",
+    "Institutional Capability",
+    "Adaptive Capacity"
+  ],
+  "abstract": [
+    "Adaptation Economics is the study of how economies, societies, institutions, and infrastructure systems adjust to changing conditions, structural disruptions, and emerging risks to maintain productivity, development, stability, and long-term human welfare. It examines the economic mechanisms, investments, policies, and technological changes that enable countries and communities to adapt to evolving environmental, demographic, technological, geopolitical, and economic conditions.",
+    "This foundational research report formally establishes Adaptation Economics as a distinct, integrative field of economic inquiry. Moving beyond reactive crisis management and static equilibrium assumptions, the report defines adaptation as an ongoing economic process—encompassing resource allocation, capability development, and systemic transformation—that enables societies to anticipate change, reorganize productive systems, adopt innovations, and sustain or elevate long-term development trajectories.",
+    "Across nine comprehensive sections, this report articulates the theoretical foundations, structural demand drivers, micro-to-macro adjustment mechanisms, capital allocation economics, technological enablers, risk-layering financial architectures, governance structures, and quantitative measurement frameworks—including the H Heuristics Adaptive Capacity Index (ACI)—required to operationalize Adaptation Economics for policymakers, institutional investors, multilateral organizations, and enterprise leaders."
+  ],
+  "findings": [
+    "Adaptation is capital formation, not deadweight cost: incremental upfront resilience outlays (typically 3% to 10% of initial project CapEx) yield benefit-to-cost ratios of 2:1 to over 10:1 and typically achieve macro-fiscal break-even within 7 to 10 years via avoided damages, compressed credit spreads, and productivity co-benefits.",
+    "Adaptive efficiency supersedes static allocative efficiency: hyper-optimized, zero-redundancy systems maximize short-run margins under stable regimes but exhibit catastrophic fragility under structural disruption; optimal design pairs lean operation with modular redundancy and rapid factor reallocation.",
+    "Institutional and financial architecture determines outcomes: across all income tiers, divergence between resilient adapters and vulnerable economies is driven less by raw shock exposure than by fiscal space, institutional coordination, absorptive technological capacity, and access to layered risk-transfer markets.",
+    "The five-pillar H Heuristics Adaptive Capacity Index (ACI)—weighting Infrastructural Resilience (25%), Fiscal & Financial Depth (20%), Technological & Productive Agility (20%), Institutional & Governance Quality (20%), and Human & Social Capital (15%)—enables comparative diagnostic mapping against Structural Disruption Exposure."
+  ],
+  "keywords": [
+    "adaptation economics",
+    "adaptive capacity",
+    "adaptive efficiency",
+    "capital allocation",
+    "resilience dividend",
+    "institutional capability",
+    "risk-layering finance",
+    "human welfare"
+  ],
+  "method": "A foundational theoretical and analytical framework synthesizing institutional, evolutionary, development, and risk economics across five core axioms, a multi-scale taxonomy (microeconomic, mesoeconomic, macroeconomic, and global/multilateral), the Net Present Value of Adaptation (NPVA) capital-budgeting model, a four-layer risk-sharing capital stack, and the five-pillar H Heuristics Adaptive Capacity Index (ACI) paired with dynamic stress-testing and diagnostic quadrant mapping.",
+  "contents": [
+    "Executive Summary & Report Architecture",
+    "1. Foundational Definition and Theoretical Scope",
+    "2. Drivers of Structural Change and Adaptive Demand",
+    "3. Economic Mechanisms of Systemic Adaptation",
+    "4. Infrastructure, Capital Allocation, and the Adaptation Investment Frontier",
+    "5. Technological Innovation and Productive System Reorganization",
+    "6. Financing Adaptation and Risk-Sharing Architectures",
+    "7. Institutional Governance, Policy Design, and Political Economy",
+    "8. Measurement, Metrics, and Analytical Methodology",
+    "9. Strategic Implications and Research Agenda"
+  ],
+  "backmatter": [
+    "Foundational References & Intellectual Lineage"
+  ],
+  "doi": "10.5281/zenodo.24699697",
+  "license": "CC BY 4.0"
+}
