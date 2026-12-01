@@ -1,0 +1,49 @@
+{
+  "slug": "climate-adaptation-economics-brief",
+  "title": "Climate Adaptation Economics: Research Brief",
+  "subtitle": "Formalizing the Study of Costs, Incentives, Investments, and Economic Returns in Adapting Economies to Climate Change",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-01",
+  "language": "en",
+  "pdf": "climate-adaptation-economics-brief.pdf",
+  "pages": 5,
+  "dek": "A five-page research brief establishing Climate Adaptation Economics—analyzing lifecycle benefit-cost ratios, the Triple Dividend, the 10x–14x adaptation finance gap, WACC compression, maladaptation guardrails, and a 2026–2040 policy roadmap.",
+  "topics": [
+    "Climate Adaptation Economics",
+    "Research Brief",
+    "Resilient Infrastructure",
+    "Blended Finance"
+  ],
+  "abstract": [
+    "Climate Adaptation Economics is the study of the costs, incentives, investments, and economic benefits associated with adapting economic systems to climate change. This five-page research brief establishes the field as a core economic development discipline—examining how resilient infrastructure, agricultural adaptation, basin water management, passive and solar cooling technologies, and climate-resistant urban development protect productive capacity, preserve human capital, and sustain rising living standards under changing climatic conditions.",
+    "Synthesizing empirical benefit-cost ratios (4:1 to 9:1) and the Triple Dividend of Resilience (avoided losses, unlocked private growth, and social/environmental co-benefits), the brief diagnoses the four market failures behind the 10x–14x developing-world adaptation finance gap, models how compressing emerging-market WACC from 14% to 6% unlocks project bankability, establishes economic maladaptation guardrails, and operationalizes the Adaptation Economic Return Index (AERI) across a phased 2026–2040 roadmap."
+  ],
+  "findings": [
+    "Empirical adaptation investments consistently return USD 4 to USD 9 in lifecycle economic value per USD 1 invested (including USD 4.2 trillion in net benefits from adding ~3% upfront resilience CapEx to infrastructure in low- and middle-income countries), yet international public flows (~USD 28B/yr) cover less than one-tenth of modeled annual developing-world needs (USD 215–387B/yr).",
+    "Compressing emerging-market WACC from 14% to 6% via multilateral first-loss tranches, FX hedging, sovereign resilience bonds, and parametric triggers flips long-lived passive-cooling and resilient water projects from negative to strongly positive 25-year Net Present Values.",
+    "Investing 1.0%–1.2% of GDP annually in targeted adaptation cuts projected annual climate GDP drag in vulnerable emerging economies by +7.9% of GDP by 2070, while protecting labor productivity, sovereign credit spreads, and long-term living standards."
+  ],
+  "keywords": [
+    "Climate Adaptation Economics",
+    "Research Brief",
+    "Triple Dividend of Resilience",
+    "Benefit-Cost Ratio",
+    "Adaptation Finance",
+    "Resilient Infrastructure",
+    "WACC Compression",
+    "Living Standards"
+  ],
+  "method": "Applied economic synthesis grounded in Global Commission on Adaptation (2019), World Bank Lifelines (Hallegatte et al., 2019), UNEP Adaptation Gap (2023), WACC-NPV sensitivity modeling, 2nd–4th order spillover mapping, and 13 verified peer-reviewed references.",
+  "contents": [
+    "1 Establishing Climate Adaptation Economics",
+    "2 Core Economic Mechanics: Benefit-Cost Ratios & Market Failures",
+    "3 Sectoral Investment Economics & Multidimensional Spillovers",
+    "4 Financing Architecture, Economic Archetypes & Guardrails",
+    "5 Operationalizing the Discipline: Roadmap (2026–2040) & References"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24708392",
+  "license": "CC BY 4.0"
+}
