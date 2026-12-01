@@ -1,0 +1,44 @@
+{
+  "slug": "digital-development-economics-monograph",
+  "title": "Digital Development Economics",
+  "subtitle": "How Digital Infrastructure, Platforms, Data, and Artificial Intelligence Accelerate Productivity, Structural Transformation, and Global Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-01",
+  "pdf": "digital-development-economics-monograph.pdf",
+  "pages": 24,
+  "doi": "10.5281/zenodo.24733609",
+  "license": "CC BY 4.0",
+  "topics": [
+    "Digital Development Economics",
+    "Digital Public Infrastructure",
+    "Economic Convergence",
+    "Technology Diffusion"
+  ],
+  "keywords": [
+    "Digital Development Economics",
+    "Digital Public Infrastructure",
+    "DPI",
+    "Digital Development Multiplier",
+    "Frugal Edge AI",
+    "Digital-Clean Nexus",
+    "Digital Development Readiness Index",
+    "DDRI",
+    "Clean Economic Convergence",
+    "Services-Led Growth",
+    "MSME Formalization"
+  ],
+  "dek": "A 24-page Foundational Economics Monograph establishing and defining Digital Development Economics—originated by Hunter Hughes, Founder of H Heuristics (2026)—with 10 empirical data visuals, the Digital Development Multiplier, Frugal Edge AI, the Digital–Clean Nexus, and the Digital Development Readiness Index (DDRI).",
+  "abstract": [
+    "Digital Development Economics—originated and formalized as a unified economic subfield by Hunter Hughes, Founder of H Heuristics (2026)—is the study of how digital technologies, infrastructure, platforms, data, artificial intelligence, and institutional capabilities accelerate economic development, improve productivity, expand economic participation, and facilitate global economic convergence.",
+    "Across 11 structured sections and 10 custom empirical visualizations, this 24-page Foundational Economics Monograph formalizes the Digital Development Multiplier (+4.1 percentage points cumulative 5-year real GDP lift under a coupled Broadband + DPI + AI stack), population-scale Digital Public Infrastructure (DPI: e-ID, real-time instant payments, and consent-based data exchange), the 84% rural connectivity CapEx collapse via Solar Open-RAN and LEO satellite backhaul alongside the Global AI Compute Gap, services-led structural transformation (3.4x faster digital-service export velocity than goods), and incentive-compatible MSME formalization through verifiable cash-flow ledgers.",
+    "The monograph further develops offline-first Frugal Edge AI as a skill-equalizing multiplier across primary healthcare, smallholder agronomy, and vernacular education; couples DPI and IoT telemetry directly with Clean Economic Convergence (PAYGO solar, e-cooking, solar cold chains, and digital MRV); establishes institutional guardrails against second-order digital traps; and introduces the five-pillar Digital Development Readiness Index (DDRI) identifying the nonlinear DDRI 55+ convergence takeoff threshold alongside a 2026–2040 National Digital Execution Roadmap and 30 external scholarly references."
+  ],
+  "highlights": [
+    "Establishes the canonical definition and 11-section architecture of Digital Development Economics (originated by Hunter Hughes, 2026).",
+    "Quantifies the Digital Development Multiplier (+4.1 pp 5-year real GDP lift) and 94% e-KYC / 88% P2P transaction-cost collapse under open DPI.",
+    "Introduces offline-first Frugal Edge AI and the Digital–Clean Nexus coupling DPI payments and dMRV telemetry with PAYGO solar, e-cooking, and cold chains.",
+    "Operationalizes the 0–100 Digital Development Readiness Index (DDRI), identifying the nonlinear DDRI 55+ takeoff threshold and a phased 2026–2040 roadmap."
+  ]
+}
