@@ -1,0 +1,53 @@
+{
+  "slug": "technology-absorption-economics",
+  "title": "Technology Absorption Economics",
+  "subtitle": "The Economics of Acquiring, Integrating, Adapting, and Productively Utilizing External Technologies for Global Development",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-01",
+  "language": "en",
+  "pdf": "technology-absorption-economics.pdf",
+  "pages": 20,
+  "dek": "A 20-page foundational monograph establishing Technology Absorption Economics across seven core dimensions—acquisition, adoption, absorptive capacity, integration, local adaptation, productive utilization, and national SME diffusion.",
+  "topics": [
+    "Technology Absorption Economics",
+    "Diffusion of Innovations",
+    "Clean Economic Convergence",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Technology Absorption Economics is the study of the economic processes, mechanisms, incentives, and constraints through which economies, institutions, firms, and individuals acquire, integrate, adapt, and productively utilize technologies developed elsewhere. Grounded in the central economic proposition that access to technology does not automatically produce economic development, this 20-page foundational monograph formalizes all seven core dimensions—Acquisition, Adoption, Absorptive Capacity, Integration, Local Adaptation, Productive Utilization, and Domestic Diffusion.",
+    "Synthesizing empirical evidence on the Comin–Mestieri access-vs.-utilization divergence, the 7.5x firm management multiplier, complementary-asset failure modes, and frontier-to-SME productivity dispersion, the monograph presents 21st-century sectoral absorption playbooks (modular clean tech, Digital Public Infrastructure, solar cold chains, and frugal offline-first edge AI), compares East Asian catch-up against middle-income enclave traps, and operationalizes the Technology Absorption Economics Index (TAEI) across a 2026–2040 national roadmap."
+  ],
+  "findings": [
+    "While extensive adoption lags have collapsed globally over the past century, intensive-margin utilization gaps remain persistently wide without domestic absorptive capacity—accounting for 60%–75% of observed cross-country income divergence.",
+    "Identical external machinery and software yield 7.5x higher 3-year Total Factor Productivity (TFP) gains in top-quartile managed firms (+34.0%) than in weakly managed firms (+4.5%), while local environmental, power, and workflow adaptation more than doubles 5-year sustained utilization rates (82%–91% vs. 29%–44%).",
+    "Pairing zero-tariff capital-goods access with reliable clean power and open DPI (+13.5% TFP), applied vocational institutes (+11.4%), SME management extension (+9.8%), and blended WACC compression (+8.2%) breaks dual-economy enclaves and accelerates broad-based living-standards convergence."
+  ],
+  "keywords": [
+    "Technology Absorption Economics",
+    "Absorptive Capacity",
+    "Diffusion of Innovations",
+    "Technology Transfer",
+    "Productivity Catch-Up",
+    "Clean Economic Convergence",
+    "Digital Public Infrastructure",
+    "Living Standards"
+  ],
+  "method": "Foundational economic synthesis integrating empirical technology-diffusion datasets (Comin–Mestieri, World Management Survey, World Bank WDI/Innovation Paradox), 7-dimension pipeline modeling, historical East Asian vs. LatAm/SSA catch-up analysis, 8 original figures, 26 verified peer-reviewed references, and an 8-term formal glossary.",
+  "contents": [
+    "1 Establishing Technology Absorption Economics",
+    "2 Dimensions 1 & 2: Technology Acquisition Channels & Initial Adoption Mechanics",
+    "3 Dimension 3: Absorptive Capacity — Human Capital, Management & Institutions",
+    "4 Dimensions 4 & 5: Technology Integration & The Economics of Local Adaptation",
+    "5 Dimensions 6 & 7: Productive Utilization, Intensive-Margin Gains & Domestic Diffusion",
+    "6 21st-Century Sectoral Playbooks: Clean Tech, DPI, Agri-Tech & Frugal AI",
+    "7 Historical Catch-Up: Absorption-Led Convergence vs. Enclave Traps",
+    "8 National Absorption Policy, TAEI Metrics & Maladaptation Guardrails",
+    "9 Phased National Roadmap (2026–2040), Verified References & Core Glossary"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24712419",
+  "license": "CC BY 4.0"
+}
