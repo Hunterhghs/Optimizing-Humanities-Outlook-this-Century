@@ -1,0 +1,60 @@
+{
+  "slug": "cooling-access-economics",
+  "seriesNumber": 76,
+  "number": "HH-2026-126",
+  "title": "Cooling Access Economics",
+  "subtitle": "The Study of the Economic, Infrastructural, and Developmental Dimensions of Expanding Affordable and Reliable Cooling Access",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "cooling-access-economics.pdf",
+  "pages": 19,
+  "dek": "A foundational monograph establishing Cooling Access Economics (CAE) as an integrative sub-discipline governing thermal equity, passive-first infrastructure decoupling, cold-chain development, and blended-finance capital stacks.",
+  "topics": [
+    "Cooling Access",
+    "Thermal Equity",
+    "Passive Cooling",
+    "Cold-Chain Infrastructure"
+  ],
+  "abstract": [
+    "As global mean temperatures climb and extreme heat events intensify across rapidly urbanizing tropical and subtropical economies, the absence of reliable cooling has emerged as a binding structural constraint on economic development. More than one billion people currently face high risk from insufficient cooling access across 77 developing nations, while heat stress threatens to erase 2.2% to 3.8% of global working hours—equivalent to 80 to 136 million full-time jobs and US$2.4 trillion in annual output—by 2030. Simultaneously, an unmanaged surge in mechanical air conditioning risks tripling installed cooling capacity from 22 terawatts (TW) to 68 TW by 2050, straining power grids, amplifying peak electricity tariffs, and accelerating greenhouse gas emissions through both power generation and hydrofluorocarbon (HFC) refrigerant leakage.",
+    "Despite the scale of this dual challenge—simultaneously closing an acute human welfare deficit while preventing a systemic energy and climate 'cold crunch'—cooling research has historically remained fragmented across HVAC engineering, climate science, urban planning, and energy modeling. This foundational monograph establishes Cooling Access Economics (CAE) as a unified, rigorous economic sub-discipline spanning residential thermal comfort, occupational heat resilience, agricultural cold chains, and pharmaceutical preservation.",
+    "Across nine sections, the report synthesizes global empirical baselines, formalizes core analytical constructs (the Cooling Access Frontier, Thermal Affordability Ratio, and Levelized Cost of Cooling), dissects microeconomic market failures such as the First-Cost Trap and welfare-enhancing rebound, evaluates blended finance and Cooling-as-a-Service (CaaS) capital stacks targeting an US$8 trillion developing-economy investment opportunity, and specifies an actionable policy and quantitative research agenda."
+  ],
+  "findings": [
+    "More than 1.0 billion people across 77 developing nations face high risk from insufficient cooling access (projected to reach 1.05 billion by 2030 under BAU), with the urban poor at high risk outnumbering the rural poor by more than two to one.",
+    "Occupational heat stress is projected by the ILO to erase 2.2% to 3.8% of global working hours by 2030 (80 to 136 million FTEs and US$2.4 trillion in annual GDP losses), while expanding cold chains in developing nations could save 144 million tonnes of perishable food annually with US$7–$8 ROI per US$1 invested.",
+    "A passive-first Sustainable Cooling Pathway—combining cool roofs, exterior shading, hybrid 26°C-plus-fan operation, high-SEER inverter hardware, and Kigali HFC phase-down—cuts 2050 installed cooling capacity by 41% (40 TW vs. 68 TW BAU), reduces cooling GHG emissions by 64%, and unlocks US$17 trillion in cumulative electricity savings (2025–2050).",
+    "In hot-climate residential modeling, shifting from a low-efficiency split AC (SEER 2.8) to a passive-envelope plus hybrid high-SEER AC/fan configuration raises upfront CapEx by 2.6x ($320 to $820) but slashes 10-year Total Cost of Ownership by 54% ($2,950 down to $1,370).",
+    "Servitized models such as Cooling-as-a-Service (CaaS), utility On-Bill Financing, and blended-finance capital stacks (10–15% first-loss, 20–25% local-currency MDB mezzanine, 60–70% senior debt) resolve the First-Cost Trap and unlock an US$8.0 trillion developing-market opportunity."
+  ],
+  "keywords": [
+    "cooling access economics",
+    "thermal equity",
+    "passive cooling",
+    "levelized cost of cooling",
+    "thermal affordability ratio",
+    "cooling-as-a-service",
+    "cold chains",
+    "peak-load decoupling"
+  ],
+  "method": "A foundational theoretical, empirical, and policy synthesis spanning nine sections: formalizing four core constructs (Cooling Access Frontier, Thermal Affordability Ratio, Levelized Cost of Cooling, and Cold Crunch Feedback Loop), operationalizing UNEP's Tier 0–5 framework, modeling 10-year residential Total Cost of Ownership (TCO) and blended-finance Cooling-as-a-Service (CaaS) capital stacks, and specifying the Cooling Access Index (CAI) and Social Return on Cooling Investment (SRCI) metrics alongside SEforALL (2025), ILO (2019, 2026), FAO/UNEP (2024, 2025), IEA (2018, 2025), and IFC (2024) baselines.",
+  "contents": [
+    "1. Executive Summary & Monograph Architecture",
+    "2. Establishing the Discipline of Cooling Access Economics",
+    "3. Empirical Baseline: The Global Cooling Access Gap & Thermal Inequality",
+    "4. Macroeconomic & Developmental Dimensions: Labor, Food, and Health Capital",
+    "5. Infrastructural & Energy-System Dimensions: Grids, Peaks, and Decoupling",
+    "6. Microeconomic Barriers, Market Failures, and Behavioral Frictions",
+    "7. Financing Mechanisms, Business Model Innovation, and Capital Markets",
+    "8. Policy Architecture, Governance, and Institutional Design",
+    "9. Quantitative Toolkit, Future Research Agenda, and References"
+  ],
+  "backmatter": [
+    "Institutional References and Foundational Literature"
+  ],
+  "doi": "10.5281/zenodo.24702734",
+  "license": "CC BY 4.0"
+}
