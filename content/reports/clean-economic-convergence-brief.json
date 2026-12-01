@@ -1,0 +1,49 @@
+{
+  "slug": "clean-economic-convergence-brief",
+  "title": "Clean Economic Convergence: Executive Brief",
+  "subtitle": "Accelerating Catch-Up Growth, Leapfrog Infrastructure, and Rising Living Standards in the Twenty-First Century",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "clean-economic-convergence-brief.pdf",
+  "pages": 5,
+  "dek": "A five-page executive brief synthesizing Clean Economic Convergence across Wright's Law clean-tech deflation, emerging-market WACC compression, decentralized leapfrog infrastructure, 2nd–4th order spillovers, and a 2026–2040 policy roadmap.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Executive Brief",
+    "Leapfrog Infrastructure",
+    "Blended Finance"
+  ],
+  "abstract": [
+    "This five-page executive brief synthesizes Clean Economic Convergence—the process through which developing and emerging economies narrow economic, technological, infrastructural, and institutional gaps with advanced economies while transitioning toward cleaner, more resource-efficient, and environmentally sustainable systems. Grounded in verified World Bank WDI and Our World in Data baselines, it shows how solar PV deflation from USD 36.60/W (1980) to USD 0.12/W (2025) and direct electrification (cutting primary energy per unit of GDP by 40%–60%) dismantle the Environmental Kuznets Curve trade-off.",
+    "Diagnosing the emerging-market Financing Paradox—where compressing project WACC from 14% to 6% cuts solar-plus-storage LCOE by 45% to USD 51/MWh—the brief maps decentralized Water-Energy-Food meshes, clean cooking, passive cooling, and 2nd- to 4th-order cross-system spillovers (+600–1,100 bps EIRR lift), paired with maladaptation guardrails and a three-phase 2026–2040 implementation roadmap."
+  ],
+  "findings": [
+    "Wright's Law clean-tech deflation (solar PV down 99.6% since 1980 to USD 0.12/W) and 3x–4x thermodynamic electrification efficiency enable developing economies to tunnel beneath historical pollution peaks while saving 40%–60% primary energy per unit of GDP.",
+    "Compressing emerging-market WACC from 14% to 6% via multilateral FX hedging, first-loss tranches, standardized PPAs, and PAYGO securitization cuts solar-plus-4h-LFP LCOE by 45% (USD 92 to USD 51/MWh), decisively beating imported coal and LNG.",
+    "Decentralized WEF microgrids, e-cooking, passive cooling, and edge AI generate compounding 2nd–4th order health, gender, and macro-fiscal spillovers (+600–1,100 bps EIRR lift) when paired with aquifer, EPR battery-recycling, and tariff guardrails."
+  ],
+  "keywords": [
+    "Clean Economic Convergence",
+    "Executive Brief",
+    "Wright's Law",
+    "WACC Compression",
+    "Blended Finance",
+    "Water-Energy-Food Mesh",
+    "Clean Cooking",
+    "Living Standards"
+  ],
+  "method": "Executive synthesis anchored to verified World Bank WDI (2023–2024) and OWID/IRENA (1980–2025) datasets, parametric WACC-LCOE sensitivity modeling, 1st–4th order spillover mapping, and 13 Crossref-verified peer-reviewed external references.",
+  "contents": [
+    "1 The Clean Economic Convergence Thesis",
+    "2 Empirical Mechanics: Wright's Law Deflation & The WACC Paradox",
+    "3 Leapfrog Infrastructure & Multidimensional 2nd–4th Order Spillovers",
+    "4 Empirical Access Gaps, Regional Archetypes & Maladaptation Guardrails",
+    "5 Strategic Policy Roadmap (2026–2040) & Verified References"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24705975",
+  "license": "CC BY 4.0"
+}
