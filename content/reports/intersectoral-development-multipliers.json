@@ -1,0 +1,57 @@
+{
+  "slug": "intersectoral-development-multipliers",
+  "title": "Intersectoral Development Multipliers",
+  "subtitle": "How Investments, Innovations, and Productivity Gains in One Economic Sector Compound Progress Across Interconnected Systems",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-11-30",
+  "language": "en",
+  "pdf": "intersectoral-development-multipliers.pdf",
+  "pages": 30,
+  "dek": "Formalizes Intersectoral Development Multipliers—the additional development effects generated when improvements in one economic sector stimulate compounding progress across interconnected sectors.",
+  "topics": [
+    "Intersectoral Multipliers",
+    "Development Economics",
+    "Clean Economic Convergence",
+    "Leapfrog Infrastructure"
+  ],
+  "abstract": [
+    "This monograph formally defines and operationalizes Intersectoral Development Multipliers as the additional development effects generated when investment, innovation, and productivity improvements within one economic sector stimulate progress across interconnected sectors. Grounded in production-network theory, Big Push complementarity economics, and 12 verified World Bank WDI datasets (2000–2024), it demonstrates why evaluating infrastructure, energy, digital, health, and agricultural investments through isolated single-sector appraisals systematically underprices their economy-wide developmental return.",
+    "Tracing how anchor investments—such as reliable clean electricity, broadband connectivity, rural feeder corridors, and clean water and cooking systems—propagate across industrialization, agricultural productivity, healthcare delivery, and education, the report quantifies direct-versus-multiplier return premiums, establishes a Cross-Sector Spillover Matrix and maladaptation guardrails, and models how co-sequenced multi-sector compacts accelerate labor-productivity convergence through 2050."
+  ],
+  "findings": [
+    "Formalizes Intersectoral Development Multipliers within an augmented Leontief-network and complementarity framework uniting classical linkage theory with modern causal econometrics.",
+    "Documents verified 2000–2024 World Bank WDI baselines linking electricity access (55.1% in Sub-Saharan Africa vs. 99.8% in South Asia) to internet adoption, agricultural value added per worker, and under-5 survival.",
+    "Shows why co-sequenced multi-sector compacts unlock 2.0x–3.0x total output multipliers compared to 1.1x–1.25x for isolated single-sector capital outlays, and provides operational appraisal tools for ministries of finance and DFIs."
+  ],
+  "keywords": [
+    "Intersectoral Development Multipliers",
+    "Production Networks",
+    "Structural Transformation",
+    "Development Economics",
+    "Clean Economic Convergence",
+    "Infrastructure Spillovers",
+    "Blended Finance",
+    "Living Standards"
+  ],
+  "method": "Production-network and complementarity formalization paired with 12 World Bank WDI longitudinal datasets (2000–2024), 30 Crossref-verified peer-reviewed empirical studies, EIRR vs. FIRR appraisal synthesis, and 2025–2050 labor-productivity convergence modeling.",
+  "contents": [
+    "1 Executive Synthesis: Defining Intersectoral Development Multipliers",
+    "2 Global Empirical Baseline: Cross-Sector Deficits and Structural Coupling",
+    "3 Theoretical Bridge: From Classical Linkage Theory to Production-Network Multipliers",
+    "4 General-Purpose Multiplier Hubs: Energy, Digital Infrastructure, and Technological Leapfrogging",
+    "5 Institutional Governance, Cross-Ministry Coordination, and Agricultural-Industrial Linkages",
+    "6 Capital Allocation, Blended Finance, and Monetizing Intersectoral Returns",
+    "7 Comparative Regional Evidence: How Multipliers Shape Convergence Trajectories",
+    "8 Cross-System Spillovers: Mapping Second-, Third-, and Fourth-Order Cascades",
+    "9 Sequencing Failures, Complementary Bottlenecks, and Maladaptation Guardrails",
+    "10 Convergence Scenarios to 2050: Siloed Appraisal vs. Co-Sequenced Multiplier Compacts",
+    "11 Operationalization Pathways, Methodological Limitations, and Strategic Research Agenda"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24703699",
+  "license": "CC BY 4.0"
+}
