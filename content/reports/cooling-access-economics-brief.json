@@ -1,0 +1,49 @@
+{
+  "slug": "cooling-access-economics-brief",
+  "title": "Cooling Access Economics: Research Brief",
+  "subtitle": "The Economics of Expanding Affordable, Reliable, and Energy-Efficient Cooling Infrastructure and Services",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-01",
+  "language": "en",
+  "pdf": "cooling-access-economics-brief.pdf",
+  "pages": 5,
+  "dek": "A five-page research brief establishing Cooling Access Economics—analyzing demand elasticity, the First-Cost vs. Lifecycle-Cost Paradox, the Four-Layer Integrated Cooling Stack, Cooling-as-a-Service financing, and a 2026–2040 policy roadmap.",
+  "topics": [
+    "Cooling Access Economics",
+    "Research Brief",
+    "Passive Cooling",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "Cooling Access Economics is the economics of expanding affordable, reliable, and energy-efficient cooling infrastructure and services. Rather than treating thermal comfort and refrigeration as luxury amenities, this five-page research brief establishes cooling as foundational economic and life-support infrastructure essential to human health, labor productivity, agricultural cold chains, medical refrigeration, and rising global living standards.",
+    "Grounded in IEA, SEforALL, and peer-reviewed empirical literature, the brief diagnoses the First-Cost vs. Lifecycle-Cost Paradox across room air conditioners (where high-SEER inverters cut 10-year total cost by 42%), structures the Four-Layer Integrated Cooling Stack (passive bioclimatic design, efficient active/district cooling, solar farm-gate and vaccine cold chains, and solar-thermal storage), evaluates Cooling-as-a-Service and utility on-bill financing, sets maladaptation guardrails, and operationalizes the Cooling Access Economics Index (CAEI) across a 2026–2040 roadmap."
+  ],
+  "findings": [
+    "Over 1.1 billion people currently lack basic cooling access while global space-cooling electricity demand is projected to triple to 6,200 TWh by 2050; transitioning to high-efficiency equipment and passive building design saves 2,800 TWh/yr and avoids USD 2.9 trillion in peak power-sector CapEx.",
+    "Liquidity constraints and split incentives trap lower-income households in low-efficiency air conditioners (USD 2,520 10-year total cost vs. USD 1,450 for best-available inverters); utility on-bill financing, bulk procurement, and Cooling-as-a-Service (CaaS) eliminate upfront cash barriers while cutting monthly costs.",
+    "Sequencing passive bioclimatic cooling (4°C–7°C indoor heat drop, -50%–70% AC load) ahead of high-SEER equipment and solar-coupled farm-gate cold chains (-30%–45% crop spoilage) aligns cooling peaks with abundant midday solar power."
+  ],
+  "keywords": [
+    "Cooling Access Economics",
+    "Research Brief",
+    "Passive Cooling",
+    "Sustainable Cooling",
+    "Cold Chains",
+    "Cooling-as-a-Service",
+    "Energy Efficiency",
+    "Living Standards"
+  ],
+  "method": "Applied economic synthesis anchored to IEA Future of Cooling (2018), SEforALL Cooling for All baselines, 10-year room-AC lifecycle cost modeling, Four-Layer Cooling Stack spillover mapping, and 13 verified peer-reviewed references.",
+  "contents": [
+    "1 Establishing Cooling Access Economics",
+    "2 Core Mechanics: Demand Elasticity, Efficiency Gaps & Grid Economics",
+    "3 The Four-Layer Cooling Stack & Multidimensional Spillovers",
+    "4 Regional Access Gaps, Delivery Models & Maladaptation Guardrails",
+    "5 Operational Metrics, Policy Roadmap (2026–2040) & References"
+  ],
+  "backmatter": [],
+  "doi": "10.5281/zenodo.24708570",
+  "license": "CC BY 4.0"
+}
