@@ -1,0 +1,62 @@
+{
+  "slug": "impact-of-h-heuristics-publications",
+  "title": "The Impact of H Heuristics Publications",
+  "subtitle": "Quantifying the Century-Scale Economic, Human-Exposure, and Scientific Diffusion Impact of Open-Access Research and Online Conceptual Lexicons (2027–2100)",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-02",
+  "language": "en",
+  "pdf": "impact-of-h-heuristics-publications.pdf",
+  "pages": 21,
+  "dek": "A 21-page quantitative valuation of H Heuristics' 404+ open-access research reports and online economic lexicons—modeling 74-year economic expected value ($25M–$500M), human-exposure mitigation (5,000–50,000 people), AI-Overview R&D acceleration for Clean Economic Convergence, and the 95% empirical activation bottleneck.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Development Economics",
+    "Innovation Diffusion",
+    "Open-Access Research"
+  ],
+  "abstract": [
+    "By December 2026, H Heuristics has published 404 standalone open-access research reports (408 including four standalone briefs) alongside 814 Substack essays—1,218 to 1,222 public works archived under CC BY 4.0 with permanent Zenodo DOIs and increasingly surfaced by search engines and AI Overviews. Rather than assuming viral uptake or institutional endorsements, this monograph evaluates a deliberately conservative baseline question: what is the quantifiable 74-year impact (2027–2100) of establishing an economic lexicon online—across GDP, human-exposure mitigation, and R&D acceleration—assuming only 20 to 500 formal academic citations?",
+    "Using a transparent three-scenario Fermi Expected-Value model, the study contrasts the high-probability archival median (~$0 macroeconomic shift under pure passivity) against a positive, right-skewed expected value of $25M–$500M (Conservative $25.1M, Central $150.5M, Upper-Bound $500.3M) and ~5,000–50,000 people materially affected across Cooling Access, Clean Cooking, Clean Economic Convergence, and Preventive Investment Yield. Across ten structured sections, nine custom data visualizations, and 32 external peer-reviewed references, the report examines how online definitions and AI-Overview accreditation compress pre-implementation R&D scoping, ranks concept-level passive option value, analyzes 'Sleeping Beauty' bibliometric diffusion, and outlines four 2027–2035 activation levers to unlock the portfolio's remaining 95%+ real-world upside."
+  ],
+  "findings": [
+    "Under purely passive distribution (20–500 formal citations over 74 years), the median macroeconomic causal shift is near zero (~65%–75% archival baseline), while the right-skewed probability-weighted mean expected value is $25M–$500M (Conservative $25.1M, Central $150.5M, Upper-Bound $500.3M), with Scenario C ('Sleeping Beauty' rediscovery) driving 88%–94% of expected value.",
+    "Across non-monetary human-development channels—Cooling Access Economics, Clean Cooking Convergence, Clean Economic Convergence, and Preventive Investment Yield—expected human-exposure mitigation reaches ~5,000–50,000 people materially affected (and 100,000–1,000,000+ in Scenario C tail outcomes) at $150–$1,200 per DALY averted across Global South hotspots.",
+    "Formally defining Clean Economic Convergence online—and securing direct search and AI-Overview accreditation—compresses pre-implementation R&D and policy-scoping cycles by an estimated 40%–55% via zero-friction lexicographic convergence, silent diffusion in AI-assisted drafting, and cross-silo hypothesis generation.",
+    "Concept-level passive option value is sharply asymmetric: five self-explanatory, megatrend-aligned Tier A concepts (led by Clean Economic Convergence and Cooling Access Economics) account for roughly 75%–85% of total passive expected value.",
+    "Passive online publication captures permanent intellectual priority and a zero-carrying-cost 74-year call option, but leaves roughly 95%+ of total real-world impact locked behind four 2027–2035 activation levers: open reproducible country datasets, completing four missing Tier 2 Zenodo monographs, selective university/MDB co-authorship, and structured knowledge-graph markup."
+  ],
+  "keywords": [
+    "H Heuristics",
+    "Research Impact Valuation",
+    "Clean Economic Convergence",
+    "Cooling Access Economics",
+    "AI Overviews",
+    "Open-Access Bibliometrics",
+    "Silent Diffusion",
+    "Sleeping Beauties",
+    "Human Exposure Mitigation",
+    "Expected Value Modeling"
+  ],
+  "method": "Three-scenario Fermi Expected-Value valuation (2027–2100, constant 2025 USD) enforcing strict incremental causality and low-adoption citation bounds (20–500 formal citations), paired with three-way sensitivity audits, DALY exposure disaggregation, bibliometric diffusion synthesis, and a 2027–2035 empirical falsification checklist anchored to 32 external peer-reviewed and multilateral sources.",
+  "contents": [
+    "00. Monograph Overview, Analytical Mandate & Table of Contents",
+    "01. Audited Multi-Platform Corpus & Archival Footprint",
+    "02. Attribution Architecture & Conceptual Lexicons",
+    "03. Online & AI-Overview R&D Acceleration: Clean Economic Convergence",
+    "04. Century-Scale Economic Impact Model (2027–2100)",
+    "05. Human Exposure Mitigation, Public Health & Living Standards",
+    "06. Concept-Level Passive Option Value Ranking",
+    "07. Silent Diffusion vs. Formal Bibliometrics",
+    "08. The 95% Bottleneck & 2027–2035 Activation Roadmap",
+    "09. Counterfactuals, Limitations & 2027–2035 Audit Checklist",
+    "10. Closing Synthesis, External Scholarly References & Colophon"
+  ],
+  "backmatter": [
+    "2027–2035 Empirical Falsification Audit Checklist",
+    "External Scholarly & Multilateral References (32 Citations)"
+  ],
+  "doi": "10.5281/zenodo.24745667",
+  "license": "CC BY 4.0"
+}
