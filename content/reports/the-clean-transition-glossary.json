@@ -1,0 +1,61 @@
+{
+  "slug": "the-clean-transition-glossary",
+  "title": "The Clean Transition: H Heuristics Glossary",
+  "subtitle": "A 48-Term Working Vocabulary of Concepts, Frameworks, Transition Mechanisms, and Measurable Outcomes for Clean Transition Economics",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-02",
+  "language": "en",
+  "pdf": "the-clean-transition-glossary.pdf",
+  "pages": 21,
+  "dek": "A 21-page canonical working glossary organizing 48 Clean Transition concepts across six thematic categories and a five-tier conceptual architecture linking environmental modernization to rising living standards, productivity growth, and global economic convergence.",
+  "topics": [
+    "Clean Economic Convergence",
+    "The Clean Transition",
+    "Development Economics",
+    "Innovation Diffusion"
+  ],
+  "abstract": [
+    "The Clean Transition: H Heuristics Glossary organizes a structured 48-term working vocabulary connecting environmental improvement with economic development, technological diffusion, industrial modernization, infrastructure expansion, and global economic convergence. Built on the central research proposition that cleaner development and rising living standards are mutually reinforcing when technologies, capital, institutions, and infrastructure align with national absorptive capacities, the glossary establishes Clean Transition Economics as a cohesive analytical framework for twenty-first-century prosperity.",
+    "Across ten structured sections, the monograph defines 48 working terms (CT-01 through CT-48) grouped into six categories—Foundational Concepts; Economic Convergence & Development; Technology & Industrial Transition; Energy, Infrastructure & Environmental Systems; Transition Mechanisms & Economic Multipliers; and Outcomes & Long-Term Trajectories—and unites them into a Five-Tier Conceptual Architecture, ten priority concepts, three flagship contributions (Clean Economic Convergence, Clean Development Multiplier, and Clean Transition Optimization), and a strict Six-Step Originality Verification & Attribution Hygiene Protocol backed by 35 external scholarly and multilateral references."
+  ],
+  "findings": [
+    "Organizes 48 working terms (CT-01 to CT-48) into six balanced thematic categories and a Five-Tier Conceptual Architecture—connecting Clean Transition Economics (Tier 1) through core frameworks, enabling capacities, and economic transmission multipliers to measurable Clean Prosperity outcomes (Tier 5).",
+    "Elevates three flagship contributions for empirical modeling and sovereign policy application: Clean Economic Convergence (originated by Hunter Hughes, 2026), Clean Development Multiplier (tracing 2.0x–2.85x cumulative five-year economic and public-health spillovers under sound governance), and Clean Transition Optimization (multi-objective sequencing of scarce capital and grid infrastructure).",
+    "Demonstrates why hardware cost parity alone is insufficient for rapid catch-up: closing the diffusion lag in emerging economies depends on Clean Technology Absorption Capacity (CT-22), WACC compression (-300 to -450 bps via blended finance), and Transition Sequencing Economics (CT-36).",
+    "Establishes a transparent Six-Step Originality Verification Protocol and Three-Tier Attribution Hygiene Standard distinguishing verified phrase coinages (Tier A) from proposed economic subfields (Tier B) and pre-existing terms formalized with H Heuristics architecture (Tier C)."
+  ],
+  "keywords": [
+    "The Clean Transition",
+    "H Heuristics Glossary",
+    "Clean Transition Economics",
+    "Clean Economic Convergence",
+    "Clean Development Multiplier",
+    "Clean Transition Optimization",
+    "Clean Technology Absorption Capacity",
+    "Clean Technological Leapfrogging",
+    "Clean Industrial Convergence",
+    "Clean Prosperity"
+  ],
+  "method": "Systematic conceptual taxonomy, cross-framework architectural synthesis, and six-step prior-art verification protocol calibrated against 35 external peer-reviewed economic and multilateral empirical sources (IEA, IRENA, World Bank, IMF, UNIDO, UNEP, WHO, IPCC, OECD).",
+  "contents": [
+    "00. Glossary Overview, Purpose & Table of Contents",
+    "01. Category 1: Foundational Concepts (CT-01 to CT-08)",
+    "02. Category 2: Economic Convergence & Development (CT-09 to CT-16)",
+    "03. Category 3: Technology & Industrial Transition (CT-17 to CT-24)",
+    "04. Category 4: Energy, Infrastructure & Environmental Systems (CT-25 to CT-32)",
+    "05. Category 5: Transition Mechanisms & Economic Multipliers (CT-33 to CT-40)",
+    "06. Category 6: Outcomes & Long-Term Trajectories (CT-41 to CT-48)",
+    "07. Five-Tier Conceptual Architecture & Cross-Framework Integration",
+    "08. Ten Priority Concepts & Three Flagship Contributions",
+    "09. Attribution Hygiene, Audit Protocol & Master 48-Term Index",
+    "10. Scholarly References & Open-Access Colophon"
+  ],
+  "backmatter": [
+    "Master 48-Term Quick-Reference Registry",
+    "External Scholarly & Multilateral References (35 Citations)"
+  ],
+  "doi": "10.5281/zenodo.24744597",
+  "license": "CC BY 4.0"
+}
