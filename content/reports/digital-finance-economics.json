@@ -1,0 +1,61 @@
+{
+  "slug": "digital-finance-economics",
+  "title": "Digital Finance Economics",
+  "subtitle": "Theoretical Foundations, Structural Mechanisms, Empirical Evidence, and Macroeconomic Implications of Digitally Enabled Financial Systems",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "digital-finance-economics.pdf",
+  "pages": 28,
+  "dek": "A 28-page foundational monograph establishing Digital Finance Economics (DFE)—codifying the Five-Layer DFE Stack, Global Findex inclusion gains (unbanked adults cut from 49% to 21%), sub-1% programmable cross-border rails, ~$700B tokenization/stablecoin scale, 9x–15x DPI multipliers, and the H Heuristics Digital Finance Economics Index (DFEI).",
+  "topics": [
+    "Digital Finance Economics",
+    "Digital Public Infrastructure",
+    "Financial Inclusion",
+    "Capital Allocation"
+  ],
+  "abstract": [
+    "This monograph formally establishes Digital Finance Economics (DFE) as a distinct, rigorous subfield of economics originally conceptualized by Hunter Hughes, Founder of H Heuristics. Digital Finance Economics is defined as the systematic study of how digital technologies, financial infrastructure, platforms, and digitally enabled financial services transform economic activity, financial accessibility, capital allocation, productivity, and economic development. While traditional financial economics analyzes intermediation under legacy clearing constraints, the rapid global diffusion of mobile payment rails, Digital Public Infrastructure (DPI), algorithmic credit underwriting, stablecoins, DeFi, and tokenized real-world assets (RWAs) has created structural economic phenomena that transcend existing disciplinary boundaries.",
+    "Drawing upon transaction cost economics, information economics, two-sided platform theory, and endogenous growth modeling, this report constructs a unified analytical framework organized around a Five-Layer Digital Finance Economics Stack. Empirically, it synthesizes longitudinal evidence from the World Bank Global Findex Database (2011–2025), World Bank Remittance Prices Worldwide (Q3 2025), the IMF Global Financial Stability Report (2026), and landmark emerging-market deployments including India's UPI, Brazil's Pix, and Kenya's M-Pesa.",
+    "Across nine sections, five analytical figures, and five structured tables, the monograph balances transformative efficiency and inclusion gains against second-order systemic risks—platform monopolization, algorithmic rent extraction, stablecoin reserve fragility, procyclical liquidity amplification under 24/7 atomic settlement, and regulatory arbitrage—and introduces the H Heuristics Digital Finance Economics Index (DFEI) alongside a ten-year empirical research agenda (2026–2036)."
+  ],
+  "findings": [
+    "Digital financial infrastructure reduced global unbanked adult rates from 49% in 2011 to 21% in 2024 (World Bank Global Findex, 2011–2025), unlocking digital savings, household shock resilience, and embedded SME capital formation across emerging markets.",
+    "Programmable digital payment rails compress cross-border remittance and settlement frictions from 14.99% in traditional correspondent banking toward sub-1% settlement (World Bank Remittance Prices Worldwide, Q3 2025).",
+    "Broad on-chain asset tokenization and stablecoin rails have expanded to an approximately USD 700 billion ecosystem by 2026, enabling asset fractionalization, programmable capital markets, and higher-velocity repo settlement.",
+    "Open Digital Public Infrastructure (DPI) deployments—benchmarked across India's Unified Payments Interface (UPI), Brazil's Pix, and Kenya's M-Pesa—generate an estimated 9x to 15x economic multiplier return relative to baseline physical infrastructure.",
+    "Lowering transaction friction introduces second-order systemic risks—including platform monopolization, algorithmic rent extraction, stablecoin reserve fragility, procyclical 24/7 atomic-settlement shocks, and cross-border regulatory arbitrage—addressed through adaptive governance and the H Heuristics Digital Finance Economics Index (DFEI)."
+  ],
+  "keywords": [
+    "Digital Finance Economics",
+    "Digital Public Infrastructure",
+    "Transaction Cost Economics",
+    "Financial Inclusion",
+    "Asset Tokenization",
+    "Stablecoins",
+    "Algorithmic Credit",
+    "Capital Allocation",
+    "Digital Finance Economics Index",
+    "Cross-Border Payments"
+  ],
+  "method": "Foundational theoretical, formal modeling, and empirical synthesis spanning nine sections, five figures, and five tables (JEL: G20, G23, O16, O33, E42, L86, F36). Formalizes the Five-Layer DFE Stack, Coasean transaction cost models, Stiglitz-Weiss algorithmic credit screening, endogenous growth augmented with Digital Financial Capital (K_D), and the H Heuristics Digital Finance Economics Index (DFEI), anchored to World Bank Global Findex (2011–2025), Remittance Prices Worldwide (Q3 2025), IMF GFSR (2026), and UPI/Pix/M-Pesa benchmarks.",
+  "contents": [
+    "Abstract",
+    "1. Foundational Definition, Scope, and Epistemological Boundaries",
+    "2. Theoretical Architecture and Core Economic Mechanisms",
+    "3. Digital Financial Infrastructure, Inclusion, and SME Capital Formation",
+    "4. Cross-Border Payment Rails, Remittances, and Monetary Velocity",
+    "5. Asset Tokenization, DeFi, and Programmable Capital Markets",
+    "6. Macroeconomic Transmission, Growth Theory, and Empirical Case Studies",
+    "7. Systemic Risks, Market Concentration, and Governance Frameworks",
+    "8. Empirical Measurement, Research Agenda, and Methodological Roadmap",
+    "9. Conclusion & Foundational Bibliography"
+  ],
+  "backmatter": [
+    "Foundational Bibliography"
+  ],
+  "doi": "10.5281/zenodo.24851029",
+  "license": "CC BY 4.0"
+}
