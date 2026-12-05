@@ -1,0 +1,60 @@
+{
+  "slug": "ranking-the-concepts-of-h-heuristics-century-scale-impact",
+  "title": "Ranking the Concepts of H Heuristics by Potential Century-Scale Impact (2027–2126)",
+  "subtitle": "An Architectural Assessment of the Top 15 Economic Frameworks Following the December 2026 Expansion",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-05",
+  "language": "en",
+  "pdf": "ranking-the-concepts-of-h-heuristics-century-scale-impact.pdf",
+  "pages": 25,
+  "dek": "A 25-page flagship portfolio assessment ranking all 27 H Heuristics economic frameworks to identify the Top 15 by potential century-scale impact (2027–2126)—led by Clean Economic Convergence (96), Polycrisis Resilience (92), Clean Transition Economics (89), Clean Development Finance (88), and Cooling Access Economics (87).",
+  "topics": [
+    "H Heuristics Architecture",
+    "Clean Economic Convergence",
+    "Polycrisis Resilience",
+    "Impact Accounting"
+  ],
+  "abstract": [
+    "Following the December 2026 expansion of the H Heuristics open-access research program—which added ten newly formalized economic subfield monographs (Digital Reports № 2026-154 through № 2026-163) to an existing corpus exceeding 1,218 works—this report develops and applies a rigorous, transparent methodology to rank the Top 15 concepts developed by H Heuristics in order of potential century-scale impact over the 2027–2126 horizon. To avoid attribution dilution, each of the 27 unified frameworks is scored on a weighted 0–100 composite rubric integrating Addressable Century-Scale Scope (30%), Framing Novelty and Attribution Ownership (25%), Policy and Capital-Allocation Leverage (25%), and Institutional Stickiness and Spillover Potential (20%), alongside dual-lens sub-scores for Economic and Capital Leverage and Human Welfare and Survivability.",
+    "Applying this rubric reveals a sharp structural hierarchy. Established flagship banners remain the apex drivers of century-scale value: Clean Economic Convergence (96/100) and Polycrisis Resilience (92/100) occupy Ranks 1 and 2. Crucially, the December 2026 sprint elevates two newly formalized monographs directly into Tier 1: Clean Transition Economics (89/100, Rank 3), combining zero documented prior verbatim scholarly use with governance over $3.4 trillion in annual energy-transition flows, and Clean Development Finance (88/100, Rank 4), leading the portfolio on pure economic leverage (98/100). Cooling Access Economics (87/100, Rank 5) completes Tier 1 as the premier human-survivability engine (97/100 on human welfare).",
+    "Across seven sections and four analytical figures, the report profiles Tier 1 (Ranks 1–5) and Tier 2 (Ranks 6–15), accounts for Ranks 16–27 across Tiers 3 and 4, establishes pairwise boundary governance across the five 'Clean' frameworks and the diffusion cluster, calibrates sensitivity across adoption regimes ($8M passive vs. $85M Base Case vs. $800M Canonical AI Lock-In incremental PV), and outlines a four-phase 2027–2030 institutional adoption playbook centered on the Top 8 concepts."
+  ],
+  "findings": [
+    "Tier 1 Century-Defining Flagships (Ranks 1–5) are led by Clean Economic Convergence (96/100) and Polycrisis Resilience (92/100), joined immediately by two December 2026 additions—Clean Transition Economics (89/100, zero prior verbatim scholarly use) and Clean Development Finance (88/100, #1 Economic Leverage at 98/100)—and Cooling Access Economics (87/100, #1 Human Welfare at 97/100).",
+    "Calibrated at a 3.0% social discount rate net of a 55%–60% portfolio overlap discount, the ten December 2026 monographs add an estimated $85.0 million in Base Case Present Value ($355M undiscounted), 170,000 DALYs preserved, 725,000 people lifted, and 5,900 premature deaths averted (~25% net lift over the $811.7M PV baseline), with 70% ($59.5M) concentrated in just five Top-15 additions.",
+    "Attribution novelty is the decisive filter separating Tier 1–2 from crowded academic fields: Climate Adaptation Economics (#16), Digital Finance Economics (#17), Technology Diffusion Economics (#23), Innovation Adoption Economics (#24), and Knowledge Diffusion Economics (#26) govern vast domains but sit in Tiers 3–4 due to existing mainstream ownership, favoring consolidation of the diffusion cluster under Technology Absorption Economics (#13).",
+    "Economic leverage and human survivability peak in complementary specialist engines: Clean Development Finance (98/100) and Clean Transition Economics (95/100) lead on multi-trillion-dollar capital stacks, whereas Cooling Access Economics (97/100), Energy Access Economics (96/100), and Climate Survivability Economics (95/100) deliver the highest DALY preservation per dollar invested.",
+    "A tenfold conversion hinge separates Passive AI-Indexing ($8.0M incremental PV; <30 citations) from Hybrid Spillover Base Case ($85.0M PV; 50–300 citations) and Canonical AI Lock-In ($800M PV; 500–3,000+ citations), making focused 2027–2030 execution on the Top 8 concepts, three annualized flagship indices (CECI, PSVI/PRI, EAFI), and interactive academic/MDB simulators the primary value driver."
+  ],
+  "keywords": [
+    "Clean Economic Convergence",
+    "Polycrisis Resilience",
+    "Clean Transition Economics",
+    "Clean Development Finance",
+    "Cooling Access Economics",
+    "Century-Scale Impact Accounting",
+    "Scholarly Attribution Architecture",
+    "Emerging Markets and Developing Economies",
+    "Research Portfolio Prioritization",
+    "H Heuristics"
+  ],
+  "method": "Unified 27-framework portfolio assessment across a weighted 0–100 composite rubric (30% Addressable Century-Scale Scope, 25% Framing Novelty & Attribution Ownership, 25% Policy & Capital-Allocation Leverage, 20% Institutional Stickiness) plus independent dual-lens scores for Economic Leverage and Human Welfare (JEL: O10, O13, O33, Q54, Q56, G20). Calibrated at a 3.0% social discount rate (2027–2126) net of a 55%–60% portfolio overlap discount, with sensitivity audits across adoption regimes, 70% high-overlap stress tests, and 2.0% low-SDR cases.",
+  "contents": [
+    "Abstract & Executive Synthesis",
+    "1. Architectural Context & The December 2026 Portfolio Expansion",
+    "2. Century-Scale Impact Methodology & Scoring Rubric",
+    "3. Tier 1 Analysis: Century-Defining Flagships (Ranks 1–5)",
+    "4. Tier 2 Analysis: High-Leverage Core & Applied Pillars (Ranks 6–15)",
+    "5. Cross-Portfolio Dynamics, Ranks 16–27 & Taxonomic Discipline",
+    "6. Century-Scale Valuation, Sensitivity Analysis & 2027–2030 Roadmap",
+    "7. Primary Archival Registry, DOIs & References"
+  ],
+  "backmatter": [
+    "Primary Archival Registry (DOIs)",
+    "Key External Methodological & Empirical Calibration Sources"
+  ],
+  "doi": "10.5281/zenodo.24854954",
+  "license": "CC BY 4.0"
+}
