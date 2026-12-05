@@ -1,0 +1,68 @@
+{
+  "slug": "knowledge-diffusion-economics",
+  "title": "Knowledge Diffusion Economics",
+  "subtitle": "Foundational Theory, Institutional Architecture, Empirical Identification, and Macroeconomic Policy for the Economic Study of How Knowledge Moves Through Human and Market Systems",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "knowledge-diffusion-economics.pdf",
+  "pages": 32,
+  "dek": "A 32-page foundational monograph and subfield charter establishing Knowledge Diffusion Economics (KDE)—formalizing non-rivalry, structural stickiness, sigmoidal absorptive thresholds, strategic hoarding, recombinant frontier feedback, and the five-stage Knowledge Diffusion Value Chain.",
+  "topics": [
+    "Knowledge Diffusion Economics",
+    "Innovation Diffusion",
+    "Absorptive Capacity",
+    "Economic Convergence"
+  ],
+  "abstract": [
+    "Although economics has long recognized ideas as the primary engine of long-run growth, existing subdisciplines treat the movement of knowledge in fragmented silos: endogenous growth theory emphasizes aggregate R&D frontiers, industrial organization examines patent races and strategic spillovers, economic geography maps localized clusters, and development economics analyzes technology transfer and human capital deficits. Yet the defining economic paradox of the twenty-first century is not a scarcity of frontier invention, but the persistent, uneven, and socially costly friction governing the spread of already-existing knowledge.",
+    "This foundational monograph formally establishes Knowledge Diffusion Economics (KDE)—a unified economic subfield developed by Hunter Hughes, Founder of H Heuristics—dedicated to the systematic study of how knowledge is generated, codified, transmitted, distributed, absorbed, and applied across individuals, organizations, industries, economies, and societies, and how those dynamics govern economic development, productivity, innovation, technological advancement, inequality, and global economic convergence.",
+    "Across twelve sections and two formal appendices, the monograph synthesizes three distinctive properties of knowledge—non-rivalry, structural stickiness and transmission friction, and the dual dynamic of absorptive capacity versus strategic knowledge hoarding—into a dynamic mathematical model featuring sigmoidal absorptive thresholds, spatial decay, network topology, incumbent rent protection, and recombinant frontier feedback. It constructs a five-stage Knowledge Diffusion Value Chain, evaluates empirical identification strategies, examines how AI and digital infrastructure reshape diffusion elasticities, and outlines a multi-decade policy and curriculum agenda."
+  ],
+  "findings": [
+    "Productivity dispersion between frontier and laggard firms within the same narrow industries has widened over the past three decades while regional convergence stalled, demonstrating that downstream circulation and institutional absorption—not upstream frontier invention—constitute the binding constraint on broad-based prosperity.",
+    "Knowledge differs fundamentally from physical goods along three coupled axes: non-rivalry (allowing zero-marginal-cost replication once codified), structural stickiness and spatial/network transmission friction (especially for tacit operational know-how), and the tension between domestic absorptive capacity and strategic knowledge hoarding.",
+    "Absorptive capacity follows a non-linear sigmoidal threshold rather than scaling linearly from zero: without complementary human capital, organizational routines, and institutional readiness, exposure to frontier codified knowledge yields near-zero productive adoption—with tacit knowledge requiring a significantly higher capability threshold than codified blueprints.",
+    "Strategic hoarding by frontier incumbents—via defensive patent thickets, trade-secret litigation, and closed data ecosystems—acts as an explicit multiplicative tax on global catch-up and depresses cross-domain recombination, reducing long-run frontier R&D productivity itself.",
+    "Modeling diffusion through a five-stage Knowledge Diffusion Value Chain (Generation, Codification, Transmission, Absorption, and Application) alongside formal equilibrium proofs and AI-era diffusion elasticities enables policy to rebalance public investment from upstream R&D subsidies alone toward open knowledge infrastructure and absorptive capacity."
+  ],
+  "keywords": [
+    "Knowledge Diffusion Economics",
+    "Non-Rival Goods",
+    "Absorptive Capacity",
+    "Knowledge Stickiness",
+    "Strategic Hoarding",
+    "Technology Adoption",
+    "Spatial Spillovers",
+    "Network Topology",
+    "Total Factor Productivity",
+    "Economic Convergence",
+    "Institutional Capacity",
+    "Endogenous Growth"
+  ],
+  "method": "Foundational theoretical, formal mathematical, and institutional synthesis spanning twelve sections and two formal appendices (JEL: O30, O33, O40, D83, L14, R11, I25, F63). Formalizes a dynamic knowledge-gap and diffusion model incorporating sigmoidal absorptive-capacity thresholds, network weighting, spatial decay, strategic incumbent hoarding, and recombinant frontier feedback, paired with the five-stage Knowledge Diffusion Value Chain, empirical identification taxonomy, and graduate curriculum blueprint.",
+  "contents": [
+    "Abstract",
+    "1. Introduction and Foundational Definition of Knowledge Diffusion Economics",
+    "2. Intellectual Lineage and Epistemological Foundations",
+    "3. The Economic Nature of Knowledge: Non-Rivalry, Stickiness, Friction, and Hoarding",
+    "4. A Formal Theoretical Framework for Knowledge Diffusion Economics",
+    "5. Structural Mechanisms, Transmission Channels, and Institutional Architecture",
+    "6. Spatial Geography, Network Topology, and Localized Knowledge Clustering",
+    "7. Knowledge Disparities, Strategic Hoarding, and Inequality Dynamics",
+    "8. Macroeconomic Growth, Productivity Dispersion, and Global Convergence",
+    "9. Measurement, Econometrics, and Empirical Identification Strategies",
+    "10. Digital Infrastructure, Artificial Intelligence, and Modern Diffusion Regimes",
+    "11. Policy Architecture, Governance, and Institutional Design",
+    "12. A Multi-Decade Research Agenda and Concluding Synthesis"
+  ],
+  "backmatter": [
+    "Appendix A: Formal Mathematical Proofs, Equilibrium Conditions, and Parameter Glossary",
+    "Appendix B: Proposed Graduate Curriculum and JEL Taxonomy Integration",
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24850453",
+  "license": "CC BY 4.0"
+}
