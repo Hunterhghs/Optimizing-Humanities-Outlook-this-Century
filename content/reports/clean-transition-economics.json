@@ -1,0 +1,63 @@
+{
+  "slug": "clean-transition-economics",
+  "title": "Clean Transition Economics",
+  "subtitle": "Foundations, Theoretical Architecture, Empirical Drivers, and Institutional Frameworks for Studying the Economic Transformation Toward Cleaner, More Sustainable, and Resource-Efficient Economic Systems",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "clean-transition-economics.pdf",
+  "pages": 29,
+  "dek": "A 29-page foundational monograph and disciplinary charter establishing Clean Transition Economics—codifying five theoretical axioms, eight sectoral transformation domains, $2.2–$2.3T annual capital reallocation dynamics, the Clean Transition Economic Index (CTEI), and a 2026–2035 global research agenda.",
+  "topics": [
+    "Clean Transition Economics",
+    "Clean Economic Convergence",
+    "Energy Transition",
+    "Capital Allocation"
+  ],
+  "abstract": [
+    "The global economy is undergoing a structural reallocation of capital, technology, industrial capacity, and institutional governance away from carbon-intensive, extractive, and resource-depleting production systems toward cleaner, electrified, and resource-efficient alternatives. While adjacent disciplines—including environmental economics, energy economics, ecological economics, and development economics—illuminate discrete facets of this shift, none treats the economic mechanics of the transition itself as an integrated, multi-sectoral, general-equilibrium phenomenon.",
+    "This foundational research report formally establishes Clean Transition Economics—a conceptual framework developed by Hunter Hughes, Founder of H Heuristics—as a distinct subfield of economic inquiry. Clean Transition Economics studies the economic processes, policies, investment mechanisms, technological developments, institutional arrangements, and market transformations that facilitate the shift toward cleaner, more sustainable, efficient, and resilient economic systems while maintaining or accelerating growth, expanding development opportunities, and improving living standards.",
+    "Drawing on empirical data through 2026—including the crossing of $2.2–$2.3 trillion in annual global clean transition investment and multi-decade cost collapses of nearly 90% in solar photovoltaics and lithium-ion storage—this monograph codifies the subfield's formal ontology, five theoretical axioms, eight sectoral transformation domains, capital-market architecture, macroeconomic transmission channels, methodological toolkit, composite measurement index (CTEI), and ten-year research agenda."
+  ],
+  "findings": [
+    "Global clean energy transition investment reached a record $2.3 trillion in 2025 (up 8% YoY; IEA estimates ~$2.2 trillion annually vs. $1.2 trillion for fossil fuels), led by electrified transport ($893B), renewable power ($690B), and power grids ($483B, +17% YoY), while energy transition debt issuance climbed 17% to $1.2 trillion (BloombergNEF, 2026; IEA, 2026).",
+    "Governed by Wright's Law learning rates (~20%–24% for solar PV and ~18%–20% for lithium-ion batteries vs. ~0% for fossil extraction), global weighted-average utility-scale solar PV installed costs plunged 87% from $5,283/kW in 2010 to $691/kW in 2024, pushing solar LCOE to $43–$44/MWh (41% cheaper than least-cost fossil alternatives) and battery packs from over $1,100/kWh to $111–$117/kWh.",
+    "Because clean infrastructure substitutes upfront capital (70%–90% of lifetime cost) for near-zero marginal fuel expenditure, financing costs dominate competitiveness: a 4% WACC environment unlocks dramatically cheaper clean electricity than an identical resource facing a 12% WACC, while over 70% of global clean energy investment remains concentrated in China ($800B), the EU ($455B), and the United States ($378B).",
+    "Electrification drives a step-change in exergy efficiency: electric drivetrains (~80%–85% efficiency vs. 20%–30% for internal combustion engines) and heat pumps (COP 3.0–4.0) multiply systemic energy conversion efficiency and support national energy-productivity gains even amid surging AI data center demand.",
+    "The monograph introduces the Clean Transition Economic Index (CTEI) alongside five formal axioms, an eight-sector transformation matrix, and a methodological toolkit spanning endogenous-change IAMs, agent-based models, VALCOE/exergy accounting, CGE models, and structured decision heuristics."
+  ],
+  "keywords": [
+    "Clean Transition Economics",
+    "Technological Learning Curves",
+    "Capex-to-Opex Substitution",
+    "Electrification",
+    "Capital Allocation",
+    "Structural Transformation",
+    "Energy Productivity",
+    "Clean Transition Economic Index",
+    "Wright's Law",
+    "Exergy Efficiency"
+  ],
+  "method": "Foundational theoretical, empirical, and institutional synthesis spanning twelve sections (JEL: Q40, Q50, Q55, O33, O44, E60, G18, L52). Formalizes five axioms (Wright's Law learning, capex-to-opex substitution, exergy efficiency, path dependence, and dynamic comparative advantage), an eight-sector transformation matrix, WACC sensitivity analysis, and the Clean Transition Economic Index (CTEI), grounded in 2025–2026 empirical benchmarks from IEA, IRENA, BloombergNEF, and Lazard.",
+  "contents": [
+    "1. Executive Summary & Rationale for a Distinct Subfield",
+    "2. Formal Definition, Ontology, and Scope",
+    "3. Theoretical Foundations and Core Axioms",
+    "4. Core Economic Drivers of the Clean Transition",
+    "5. Multi-Sectoral Transformation Architecture",
+    "6. Capital Markets, Finance, and the Cost-of-Capital Divide",
+    "7. Macroeconomic Dynamics, Growth, Labor, and Distribution",
+    "8. Institutional Arrangements, Governance, and Market Design",
+    "9. Methodological Toolkit & Empirical Framework",
+    "10. Measurement Architecture & The CTEI Framework",
+    "11. The 2026–2035 Global Research Agenda",
+    "12. Conclusion & Foundational Bibliography"
+  ],
+  "backmatter": [
+    "Foundational Bibliography"
+  ],
+  "doi": "10.5281/zenodo.24849040",
+  "license": "CC BY 4.0"
+}
