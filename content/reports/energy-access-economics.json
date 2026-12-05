@@ -1,0 +1,64 @@
+{
+  "slug": "energy-access-economics",
+  "title": "Energy Access Economics",
+  "subtitle": "Foundational Framework, Theoretical Mechanisms, Empirical Synthesis, and Research Agenda for an Emerging Interdisciplinary Subfield of Economic Analysis",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "energy-access-economics.pdf",
+  "pages": 27,
+  "dek": "A 27-page foundational monograph formalizing Energy Access Economics—reframing modern energy access from a binary infrastructure target into a general-purpose productive input, integrating the Effective Energy Access Index (EEAI), macro-panel elasticities across 150+ nations, and a 10-year research agenda.",
+  "topics": [
+    "Energy Access Economics",
+    "Energy Access",
+    "Clean Cooking",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Modern economic prosperity is physically inseparable from the conversion of primary energy into useful work, heat, light, and information processing. Yet as of 2026, roughly 666 million people worldwide remain entirely without access to electricity—concentrated overwhelmingly in rural Sub-Saharan Africa—while approximately 2.1 billion people continue to rely on polluting solid biomass, charcoal, coal, or kerosene for daily cooking, alongside hundreds of millions trapped in 'under-the-grid' unreliability.",
+    "This foundational monograph formally establishes Energy Access Economics—a concept originated by Hunter Hughes, Founder of H Heuristics—as a distinct, rigorous subfield at the intersection of Development Economics, Energy Economics, and Environmental Economics. Aligned with H Heuristics' mission of Optimizing Humanity's Trajectory, the subfield advances a structural paradigm shift: treating modern energy access not merely as an engineering or public-infrastructure objective, but as a foundational, complementary economic input and general-purpose productivity multiplier that governs industrialization, human capital accumulation, digital inclusion, climate resilience, and long-term global convergence.",
+    "Across twelve sections, the monograph synthesizes macro-panel elasticities across more than 150 nations, micro-causal evidence from randomized and quasi-experimental electrification studies, and multi-tier measurement frameworks (including the ESMAP Multi-Tier Framework and the proposed Effective Energy Access Index, EEAI). It formalizes five core theses, mathematical models of complementary production and the firm reliability tax, spatial least-cost delivery across grids, mini-grids, and standalone solar, blended-finance policy architecture, and a ten-year research agenda (2026–2036)."
+  ],
+  "findings": [
+    "As of 2026, roughly 666 million people worldwide remain entirely without electricity—overwhelmingly in rural Sub-Saharan Africa—while approximately 2.1 billion rely on polluting solid biomass, charcoal, coal, or kerosene for daily cooking, alongside hundreds of millions facing chronic 'under-the-grid' blackouts and voltage instability.",
+    "Global panel evidence across more than 150 countries (2000–2020) links a 1% expansion in electricity access to a 1.65% increase in inclusive growth, and a 1% expansion in clean cooking access to a 0.39% increase.",
+    "Household air pollution from polluting cooking fuels drives roughly 3.2 million premature deaths annually and locks billions of hours into unpaid domestic labor, establishing universal clean cooking as a first-order macroeconomic human-capital investment.",
+    "Economic returns to electrification are sharply non-linear: binary connection metrics obscure the threshold between subsistence Tier 1 lighting and reliable Tier 3–5 high-capacity power, where microenterprise formation, cold-chain agriculture, and industrial output inflect sharply upward.",
+    "Randomized controlled trials and quasi-experimental studies show that standalone 'poles-and-wires' grid extension underperforms in low-density rural settings unless bundled with productive appliances, credit, digital connectivity, and least-cost spatial planning across grid extension, renewable mini-grids, and standalone solar home systems."
+  ],
+  "keywords": [
+    "Energy Access Economics",
+    "SDG 7",
+    "Effective Energy Access Index",
+    "Multi-Tier Framework",
+    "Clean Cooking",
+    "Productive Use of Energy",
+    "Renewable Mini-Grids",
+    "Energy Poverty",
+    "Development Economics",
+    "Global Convergence"
+  ],
+  "method": "Foundational theoretical, formal modeling, and empirical synthesis spanning twelve sections across Development, Energy, and Environmental Economics. Integrates macro-panel inclusive-growth elasticities across 150+ nations (2000–2020), micro-causal RCT and quasi-experimental electrification literature, the ESMAP Multi-Tier Framework (Tiers 0–5), the proposed Effective Energy Access Index (EEAI), Beckerian household time-allocation and firm reliability-tax models, and spatial least-cost delivery economics.",
+  "contents": [
+    "Executive Summary & Core Theses",
+    "1. Foundational Definition, Scope, and Epistemic Mandate",
+    "2. Disciplinary Positioning & Intellectual Lineage",
+    "3. The Global Empirical Landscape of Energy Poverty",
+    "4. Measurement Architecture: Beyond Binary Connections",
+    "5. Theoretical Foundations & Formal Economic Modeling",
+    "6. Sectoral Transmission Mechanisms & Empirical Evidence",
+    "7. Economics of Energy Access Delivery & Market Architecture",
+    "8. Energy Access, Decarbonization, and the Climate-Development Nexus",
+    "9. Long-Term Global Convergence & Optimizing Humanity's Trajectory",
+    "10. Policy Architecture, Blended Finance, and Institutional Design",
+    "11. Methodological Standards & The 10-Year Research Agenda",
+    "12. Conclusion"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24850364",
+  "license": "CC BY 4.0"
+}
