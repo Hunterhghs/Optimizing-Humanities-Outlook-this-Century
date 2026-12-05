@@ -1,0 +1,61 @@
+{
+  "slug": "technology-diffusion-economics",
+  "title": "Technology Diffusion Economics",
+  "subtitle": "Formalizing the Study of Technological Spread, Absorptive Capacity, Institutional Barriers, and Global Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "technology-diffusion-economics.pdf",
+  "pages": 35,
+  "dek": "A 35-page foundational monograph formalizing Technology Diffusion Economics (TDE)—codifying the Dual-Margin Decomposition (extensive arrival lags vs. intensive productive penetration), the Six-Pillar Diffusion Capacity Architecture, the H Heuristics Diffusion Readiness Index (HDRI), and a diffusion-centered policy playbook.",
+  "topics": [
+    "Technology Diffusion Economics",
+    "Innovation Diffusion",
+    "Absorptive Capacity",
+    "Economic Convergence"
+  ],
+  "abstract": [
+    "Modern economic science has devoted extraordinary theoretical and empirical energy to the origins of technological invention—modeling R&D expenditures, patent races, and the expansion of the global knowledge frontier. Yet a decisive empirical reality persists across centuries of economic history: the invention of a transformative technology is neither synonymous with, nor sufficient for, widespread economic progress. Cross-country empirical research spanning 166 nations demonstrates that historical adoption lags average approximately 45 years following commercial invention, and that differences in the timing and intensity of technological adoption account for at least 25 percent—and in multi-margin models, the majority—of per capita income disparities worldwide.",
+    "This foundational monograph—developed by Hunter Hughes, Founder of H Heuristics—formally establishes Technology Diffusion Economics (TDE) as a distinct, self-standing subfield of economics. Technology Diffusion Economics is defined as the systematic study of the economic processes, mechanisms, incentives, institutions, and structural conditions that determine how technologies spread throughout economies, industries, societies, and geographic regions—and how that spread translates into productive integration, aggregate productivity, and global economic convergence.",
+    "Across nine sections, the monograph codifies the subfield's formal definition, foundational thesis, and seven core axioms; integrates microeconomic threshold/epidemic diffusion models with vintage-capital growth and the General-Purpose Technology (GPT) Productivity J-Curve via the Dual-Margin Decomposition; introduces the H Heuristics Six-Pillar Diffusion Capacity Architecture and the H Heuristics Diffusion Readiness Index (HDRI); examines four longitudinal case studies (industrial electrification, Kenyan M-Pesa, the Green Revolution, and cloud/generative AI through 2026); and outlines a development-stage-calibrated policy architecture shifting institutional focus from frontier R&D subsidies alone to systemic diffusion infrastructure."
+  ],
+  "findings": [
+    "Across 166 nations and 1,278 technology-country pairs, historical adoption lags averaged approximately 45 years following commercial invention, with cross-country variation in adoption timing alone accounting for at least 25% of global per capita income disparities—and the majority of income divergence once intensive-margin penetration is included (Comin & Hobijn, 2010; Comin & Mestieri, 2018).",
+    "While extensive-margin arrival lags compressed dramatically across modern technologies, intensive-margin penetration has diverged—meaning technologies arrive rapidly in capital cities and elite firms while failing to integrate into the routine production functions of domestic enterprises and households.",
+    "Harmonized microdata across 24 OECD nations reveal a widening labor-productivity gulf since the early 2000s between the top 5% of globally connected frontier firms and non-frontier laggards, sharpest in service sectors where complementary organizational capital and ecosystem interoperability govern absorption (Andrews, Criscuolo, & Gal, 2016).",
+    "General-Purpose Technologies (GPTs)—from industrial electrification (which required a 40-year lag until factory reorganization in the 1920s) to contemporary cloud and generative AI—follow a Productivity J-Curve in which unmeasured complementary intangible investments initially understate productivity gains before unlocking compounding TFP growth.",
+    "The monograph introduces the Six-Pillar Diffusion Capacity Architecture (infrastructure, capital, human capital, institutional quality, market competition, and interoperability) and the H Heuristics Diffusion Readiness Index (HDRI) to guide public investment from frontier invention alone toward systemic technological absorption."
+  ],
+  "keywords": [
+    "Technology Diffusion Economics",
+    "Dual-Margin Decomposition",
+    "Absorptive Capacity",
+    "Adoption Lags",
+    "Productivity J-Curve",
+    "General-Purpose Technologies",
+    "Diffusion Readiness Index",
+    "Frontier-Laggard Divergence",
+    "Economic Convergence",
+    "Vintage Capital Growth"
+  ],
+  "method": "Foundational theoretical, mathematical, and empirical synthesis spanning nine sections (JEL: O33, O31, O41, O47, L16, F63). Formalizes the Dual-Margin Decomposition, Vintage-Capital TFP Lag Equation, Friction-Adjusted Logistic Diffusion Law, and Intangible-Adjusted Productivity J-Curve Identity; introduces the Six-Pillar Diffusion Capacity Architecture and H Heuristics Diffusion Readiness Index (HDRI); and synthesizes cross-country CHAT, OECD frontier-laggard microdata, and four longitudinal case studies.",
+  "contents": [
+    "Abstract & Executive Summary",
+    "1. Formal Definition, Foundational Thesis, and Disciplinary Scope",
+    "2. Intellectual Lineage and Theoretical Evolution",
+    "3. Mathematical and Analytical Architecture of TDE",
+    "4. The Six Pillars of Diffusion Capacity (The H Heuristics Framework)",
+    "5. Empirical Stylised Facts and Global Divergence Patterns",
+    "6. Longitudinal Case Studies in Technology Diffusion",
+    "7. Measurement, Econometrics, and the H Heuristics Diffusion Readiness Index",
+    "8. Policy Architecture and Institutional Design for Accelerated Diffusion",
+    "9. Research Agenda and Institutionalizing the Subfield"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24850242",
+  "license": "CC BY 4.0"
+}
