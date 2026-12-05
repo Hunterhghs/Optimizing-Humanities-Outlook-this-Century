@@ -1,0 +1,62 @@
+{
+  "slug": "climate-adaptation-economics",
+  "title": "Climate Adaptation Economics",
+  "subtitle": "Formally Establishing an Emerging Field of Economic Research Focused on Understanding, Measuring, and Optimizing the Economic Dimensions of Climate Adaptation",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "climate-adaptation-economics.pdf",
+  "pages": 31,
+  "dek": "A 31-page foundational monograph formalizing Climate Adaptation Economics—synthesizing Triple Dividend valuation ($10.50:$1 return), macro-fiscal sovereign risk channels, the $187B–$359B annual adaptation finance gap, five sectoral deep dives, and the H Heuristics Ten-Point Research Agenda.",
+  "topics": [
+    "Climate Adaptation Economics",
+    "Climate Resilience",
+    "Adaptation Finance",
+    "Development Economics"
+  ],
+  "abstract": [
+    "For more than three decades, climate economics has been dominated by the economics of mitigation—evaluating carbon pricing, optimal abatement trajectories, energy transition pathways, and integrated assessment models focused on greenhouse gas emissions. While mitigation remains indispensable for limiting long-term global warming, locked-in physical climate hazards—including extreme heat, intensifying floods, prolonged droughts, coastal storm surges, and compounding supply-chain disruptions—are already reshaping global capital stocks, labor productivity, sovereign fiscal balances, and human development trajectories.",
+    "This foundational research report formally establishes Climate Adaptation Economics as a distinct, rigorous, and unified sub-discipline of economic science. Developed by Hunter Hughes, Founder of H Heuristics, Climate Adaptation Economics is defined as the study of how economic systems, institutions, industries, communities, and infrastructure can allocate resources, develop capabilities, and implement strategies to reduce climate-related vulnerability, strengthen resilience, and sustain economic and human development under changing climatic conditions.",
+    "Across ten sections, five analytical figures, and eight structured tables, the monograph codifies the discipline's taxonomy (reactive vs. proactive, autonomous vs. planned, incremental vs. transformational, and maladaptation), formalizes intertemporal adaptive-capital optimization, real-options valuation under deep uncertainty, and Triple Dividend resilience valuation, diagnoses insurance and governance market failures, evaluates blended finance and resilience bonds, conducts five sectoral deep dives, and establishes the H Heuristics Ten-Point Research Agenda and institutional roadmap."
+  ],
+  "findings": [
+    "Proactive climate adaptation ranks among the highest-return public and private investments available: Triple Dividend valuation shows an average benefit of USD 10.50 per $1 invested (20%–27% annual IRR across sectors; WRI, 2025), and $1.8 trillion invested across five core adaptation pillars yields an estimated USD 7.1 trillion in global net benefits over 2020–2030 (GCA, 2019).",
+    "Developing countries face an annual adaptation finance need of USD 187B–$359B compared against just $28 billion in international public flows in 2022 (UNEP Adaptation Gap Report, 2024–25), leaving resilience chronically underfinanced due to market frictions, non-stationarity, institutional silos, and short-term fiscal myopia.",
+    "Macroeconomic evidence synthesizing 6,000+ empirical estimates across ~300 studies confirms that proactive adaptation lowers sovereign borrowing spreads, cushions fiscal balances, and preserves debt sustainability against physical climate shocks (LSE, 2026).",
+    "Conventional cost-benefit analysis systematically undervalues resilience by counting only avoided disaster losses while omitting the second and third dividends—unlocked economic productivity, induced private investment, and social/environmental co-benefits.",
+    "Closing the adaptation finance gap requires shifting from fragmented ex-post disaster relief toward ex-ante blended finance, resilience bonds, sovereign concessionality, locally led adaptation, and ministries-of-finance integration across infrastructure, agriculture, urban labor, water/nature-based solutions, and health systems."
+  ],
+  "keywords": [
+    "Climate Adaptation Economics",
+    "Physical Climate Risk",
+    "Triple Dividend of Resilience",
+    "Proactive vs. Reactive Adaptation",
+    "Maladaptation",
+    "Development Multipliers",
+    "Adaptation Finance Gap",
+    "Real Options",
+    "Sovereign Fiscal Stability",
+    "Distributional Equity"
+  ],
+  "method": "Foundational theoretical, valuation, and policy synthesis spanning ten sections, five figures, and eight tables (JEL: Q54, Q58, H41, O44, G28, R11). Formalizes an intertemporal adaptive-capital model (Eqs. 1–4), real-options valuation under deep uncertainty, Triple Dividend resilience valuation (Eq. 5), macro-fiscal sovereign transmission channels, and five sectoral deep dives anchored to WRI (2025), GCA (2019), UNEP AGR (2024–25), and LSE (2026) empirical syntheses.",
+  "contents": [
+    "Executive Summary & Empirical Headline Benchmarks",
+    "1. Defining Climate Adaptation Economics: Scope, Boundaries, and Intellectual Foundations",
+    "2. Conceptual Architecture: Taxonomy of Adaptation Decisions and Systemic Dynamics",
+    "3. Theoretical Foundations: Microeconomic and Macroeconomic Formalization",
+    "4. Valuation Methodologies: The Triple Dividend of Resilience and Development Multipliers",
+    "5. Market Failures, Institutional Frictions, and Public-Private Incentives",
+    "6. Climate Adaptation Finance: Bridging the Global Investment Gap",
+    "7. Sectoral Deep Dives: Infrastructure, Agriculture, Urban Systems, Water, and Health",
+    "8. Distributional Consequences, Equity, and the Political Economy of Resilience",
+    "9. Measurement, Metrics, and the Research Frontier of Climate Adaptation Economics",
+    "10. Conclusion and Institutional Roadmap"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24850740",
+  "license": "CC BY 4.0"
+}
