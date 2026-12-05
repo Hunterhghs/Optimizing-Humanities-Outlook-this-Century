@@ -1,0 +1,61 @@
+{
+  "slug": "innovation-adoption-economics",
+  "title": "Innovation Adoption Economics",
+  "subtitle": "Foundational Definition, Determinant Architecture, Formal Models, and Policy Frameworks for Accelerating Technological Diffusion and Global Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "innovation-adoption-economics.pdf",
+  "pages": 31,
+  "dek": "A 31-page foundational monograph establishing Innovation Adoption Economics (IAE)—formalizing an eight-determinant adoption engine, micro-meso-macro adoption models with switching costs and real-options waiting values, the Innovation Adoption Readiness Index (IARI), and a Pareto-ranked policy toolkit.",
+  "topics": [
+    "Innovation Adoption Economics",
+    "Innovation Diffusion",
+    "Absorptive Capacity",
+    "Economic Convergence"
+  ],
+  "abstract": [
+    "Modern economic science has devoted extraordinary theoretical and empirical energy to explaining how innovations are invented—analyzing R&D subsidies, patent regimes, venture capital markets, and frontier scientific breakthroughs. Yet the historical record of global economic development demonstrates a persistent paradox: invention defines the upper bound of what an economy can produce, while adoption determines what an economy actually produces. Welfare is realized only when innovations cross the chasm from laboratory prototype or early commercial niche into widespread, integrated, and economically meaningful use across firms, households, industries, and nations.",
+    "This foundational research report formally establishes Innovation Adoption Economics (IAE)—a dedicated branch of economic inquiry developed by Hunter Hughes, Founder of H Heuristics. Innovation Adoption Economics is defined as the branch of economics concerned with understanding, measuring, and optimizing the economic processes through which innovations are adopted, implemented, distributed, and integrated across economic and social systems. Synthesizing Schumpeterian dynamics, microeconomic decision theory, Everett Rogers's diffusion framework, institutional economics, endogenous growth theory, and development economics, IAE treats adoption as a primary economic engine governed by eight structural determinants: affordability, accessibility, institutional capacity, infrastructure, knowledge availability, technological readiness, incentives, and expected economic returns.",
+    "Across ten sections and five analytical figures, the monograph develops formal mathematical models across microeconomic (adoption thresholds with full switching costs and real-options waiting values), mesoeconomic (constrained S-curve diffusion with endogenous ceilings and velocity), and macroeconomic (adoption-efficiency-augmented convergence) scales; introduces the Innovation Adoption Readiness Index (IARI); examines cross-sector historical case studies from factory electrification to enterprise AI; and presents a Pareto-ranked policy intervention toolkit aligned with H Heuristics' mission of optimizing humanity's trajectory."
+  ],
+  "findings": [
+    "Invention defines the upper bound of what an economy can produce, whereas adoption determines what an economy actually produces: commercially viable technologies—from solar PV and vaccines to mobile finance and enterprise AI—generate zero macroeconomic value while confined to patent registries or elite early adopters.",
+    "Reinterpreting Everett Rogers's five adopter cohorts (Innovators ~2.5%, Early Adopters ~13.5%, Early Majority ~34.0%, Late Majority ~34.0%, Laggards ~16.0%) through an economic lens reveals an Adoption Chasm governed by upfront capital barriers, full switching costs, complementary organizational retraining, and real-options waiting values under price and performance uncertainty.",
+    "Eight coupled structural determinants govern adoption velocity and equilibrium ceilings across every sector: affordability, accessibility, institutional capacity, infrastructure, knowledge availability, technological readiness, incentives, and expected economic returns.",
+    "In adoption-efficiency-augmented growth accounting, while frontier economies are bounded by frontier growth (historically 1.5%–2.5% per year), emerging and lagging economies that compress adoption frictions can sustain rapid catch-up growth of 3%–6% annually by closing the gap to existing global technology frontiers.",
+    "The monograph introduces the Innovation Adoption Readiness Index (IARI) alongside a Pareto-ranked Policy Intervention Frontier to rebalance public investment toward market-shaping, high-leverage adoption infrastructure rather than upstream R&D subsidies alone."
+  ],
+  "keywords": [
+    "Innovation Adoption Economics",
+    "Technological Diffusion",
+    "S-Curve Dynamics",
+    "Adopter Cohorts",
+    "Total Factor Productivity",
+    "Global Economic Convergence",
+    "Institutional Capacity",
+    "Absorptive Capacity",
+    "General Purpose Technologies",
+    "Innovation Adoption Readiness Index"
+  ],
+  "method": "Foundational theoretical, formal modeling, and empirical synthesis spanning ten sections and five analytical figures (JEL: O30, O33, O38, O40, D02, D83, L16). Formalizes microeconomic adoption thresholds with switching friction and real-options waiting values, mesoeconomic constrained S-curve diffusion, macroeconomic adoption-efficiency convergence, the composite Innovation Adoption Readiness Index (IARI), and a Pareto-ranked policy intervention frontier across historical and contemporary case studies.",
+  "contents": [
+    "1. Executive Summary & Strategic Rationale",
+    "2. Formal Definition, Scope, and Epistemological Foundations",
+    "3. Intellectual Lineage and Multidisciplinary Literature Synthesis",
+    "4. The Eight Core Determinants of Innovation Adoption",
+    "5. Formal Mathematical Architecture and Theoretical Models",
+    "6. Measurement, Empirical Methodology, and the Adoption Readiness Index",
+    "7. Empirical Patterns, Historical Case Studies, and Cross-Sector Analysis",
+    "8. Macroeconomic Dynamics, Global Convergence, and Human Welfare",
+    "9. Policy Design, Institutional Engineering, and Optimization Frameworks",
+    "10. The H Heuristics Research Agenda and Future Directions"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24850592",
+  "license": "CC BY 4.0"
+}
