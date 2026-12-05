@@ -1,0 +1,62 @@
+{
+  "slug": "clean-development-economics",
+  "title": "Clean Development Economics",
+  "subtitle": "Formally Establishing an Integrated Subfield of Inclusive Growth, Clean Structural Transformation, and Global Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "clean-development-economics.pdf",
+  "pages": 29,
+  "dek": "A 29-page foundational monograph formalizing Clean Development Economics as an integrated subfield uniting inclusive growth, clean structural transformation, blended finance, and global economic convergence—featuring a two-sector clean transformation model and the five-pillar Clean Development Index (CDI).",
+  "topics": [
+    "Clean Development Economics",
+    "Clean Economic Convergence",
+    "Sustainable Industrialization",
+    "Development Finance"
+  ],
+  "abstract": [
+    "For more than half a century, economic theory and international policy have been constrained by an implicit trade-off between rapid economic development and environmental stewardship. Classical development economics prioritized capital accumulation and industrialization while treating ecological constraints as secondary externalities, whereas environmental and climate economics focused primarily on pricing negative externalities and minimizing abatement costs. In the twenty-first century, the collapse in clean technology costs, the electrification of industry and mobility, and the intensifying physical and fiscal risks of climate volatility have rendered this dichotomy analytically obsolete.",
+    "This foundational monograph formally establishes Clean Development Economics—a conceptual framework developed by Hunter Hughes at H Heuristics—as a distinct, rigorous subfield of economics. It defines Clean Development Economics as the study of how economies achieve sustained economic growth, structural transformation, poverty reduction, and improvements in human development while transitioning toward cleaner, more resource-efficient, environmentally sustainable systems, treating clean technologies, infrastructure, energy systems, industrial development, and innovation as primary engines of economic advancement.",
+    "Across ten sections, four figures, and four comparative tables, the monograph establishes five foundational axioms and a comparative disciplinary matrix; traces the field's lineage from classical structural transformation and the Kyoto Clean Development Mechanism (CDM) to Paris Agreement Article 6 and directed technical change; formalizes four core economic mechanisms, a two-sector Clean Structural Transformation Model, a Clean Development Convergence Function, and the five-pillar Clean Development Index (CDI); synthesizes empirical renewable-cost and cost-of-capital (WACC) benchmarks; and outlines a five-year, five-track H Heuristics research roadmap."
+  ],
+  "findings": [
+    "Global utility-scale solar PV LCOE fell nearly 90% from USD 417/MWh in 2010 to USD 44/MWh in 2024–2025 (reaching USD 33/MWh in China and USD 38/MWh in India), while onshore wind fell to USD 33/MWh and offshore wind to USD 78/MWh; 91% of newly commissioned utility-scale renewable projects in 2024 outperformed any fossil-fuel alternative (IRENA, 2025, 2026).",
+    "Global renewable energy deployment in 2024 avoided an estimated USD 467 billion in fossil fuel expenditures; in the United States alone, 1,057 TWh of renewable generation delivered USD 24.1 billion in avoided fuel costs and USD 21.5 billion in avoided air-pollution health damages (USD 45.6 billion total).",
+    "The Cost-of-Capital Trap is the primary distortion stalling clean convergence: utility-scale renewable WACC averaged 3.8% in Europe versus 12.0% in Africa (IRENA, 2025), raising the LCOE of an identical USD 800/kW solar asset by over 80%—from ~USD 32/MWh to USD 59/MWh—solely due to financial risk pricing.",
+    "Clean energy infrastructure and grid modernization generate 1.5 to 3.0 times more jobs per million dollars invested during construction and installation than comparable fossil-fuel capital expenditure, while Productive Use of Renewable Energy (PURE) cold-storage chains cut rural post-harvest agricultural spoilage by 30–50%.",
+    "Targeted blended-finance de-risking—including FX hedging facilities (eliminating 200–450 bps of currency risk premia), first-loss junior tranches (crowding in 4x–8x private institutional debt), partial risk guarantees, country platforms/JETPs, and sustainability-linked sovereign bonds—compresses WACC spreads to flip private investment equilibria toward self-sustaining clean industrialization."
+  ],
+  "keywords": [
+    "Clean Development Economics",
+    "Clean Economic Convergence",
+    "Clean Structural Transformation",
+    "Directed Technical Change",
+    "Clean Development Index",
+    "Cost-of-Capital Trap",
+    "Blended Finance",
+    "Green Industrial Policy",
+    "Environmental Kuznets Curve",
+    "Paris Agreement Article 6"
+  ],
+  "method": "Foundational theoretical, formal modeling, and empirical synthesis spanning ten sections (JEL: O10, O13, O33, O44, Q01, Q43, Q54, Q56). Formalizes five foundational axioms, a CES two-sector Clean Structural Transformation Model with Wright's Law learning-by-doing and WACC spreads, a reduced-form Clean Development Convergence Function, and the five-pillar Clean Development Index (CDI), anchored to empirical benchmarks from IRENA (2025, 2026), IEA (2026), and classical and modern structural-transformation literature.",
+  "contents": [
+    "Executive Summary and Abstract",
+    "1. Introduction: The Imperative for a New Economic Subfield",
+    "2. Formal Definition, Scope, and Epistemological Foundations",
+    "3. Historical Evolution and Intellectual Lineage",
+    "4. Core Economic Mechanisms of Clean Development",
+    "5. Analytical Framework and Formal Economic Modeling",
+    "6. Empirical Evidence and Sectoral Dynamics",
+    "7. Capital Allocation, Cost of Capital, and Institutional Architecture",
+    "8. Policy Design and Strategic Implementation",
+    "9. The H Heuristics Research Agenda and Methodological Roadmap",
+    "10. Conclusion and References"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24849944",
+  "license": "CC BY 4.0"
+}
