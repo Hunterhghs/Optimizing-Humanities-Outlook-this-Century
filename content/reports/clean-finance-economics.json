@@ -1,0 +1,62 @@
+{
+  "slug": "clean-finance-economics",
+  "title": "Clean Finance Economics",
+  "subtitle": "Formalizing the Economics of Capital Allocation, Financial Architecture, and Convergent Clean Transformation",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-04",
+  "language": "en",
+  "pdf": "clean-finance-economics.pdf",
+  "pages": 33,
+  "dek": "A 33-page foundational monograph formalizing Clean Finance Economics—codifying five core axioms, a micro-to-macro financing-constraint model, the $4.2T–$4.4T annual Clean Finance Gap, 3.0x–9.5x catalytic green-bank leverage, and policy architecture for Clean Economic Convergence.",
+  "topics": [
+    "Clean Finance Economics",
+    "Capital Allocation",
+    "Green Banks",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "Over the past decade, the unit costs of core clean technologies—utility-scale solar PV, wind turbines, lithium-ion storage, electric vehicles, and heat pumps—have fallen dramatically, rendering clean pathways technologically viable across nearly every major sector. Yet technological feasibility has not automatically translated into rapid, equitable global deployment: the binding constraint of the twenty-first-century Clean Transition is no longer engineering invention, but financial architecture.",
+    "This foundational research report formally establishes Clean Finance Economics—an emerging branch of economics developed by Hunter Hughes, Founder of H Heuristics. Clean Finance Economics examines the role, allocation, distribution, and mobilization of financial resources in facilitating clean economic development, accelerating sustainable technological adoption, expanding access to clean infrastructure, and supporting economically convergent development pathways. Moving beyond neoclassical assumptions of capital neutrality, it advances a central thesis: finance is an active institutional mechanism that governs the direction, geographic distribution, and velocity of economic transformation.",
+    "Drawing upon empirical evidence from the 2018–2026 global investment cycle across ten sections, the monograph formalizes five foundational axioms; develops a micro-to-macro analytical model linking firm-level financing constraints and balance-sheet transmission to aggregate clean capital accumulation; synthesizes four operational pillars (mitigation and adaptation capital, catalytic green banks and CDFIs, credit-constraint relief, and balance-sheet reallocation); and demonstrates how directed clean financial architecture can eliminate the developing-economy cost-of-capital penalty."
+  ],
+  "findings": [
+    "Global climate finance crossed USD 2.0 trillion for the first time in 2024 (up from USD 1.9 trillion in 2023) and global clean energy investment reached ~USD 2.2 trillion in 2025–2026 (double fossil fuel investment), while the broader sustainable finance market expanded toward USD 15 trillion by 2026—yet net-zero and resilience pathways require at least USD 6.3 trillion annually through 2030, leaving a persistent USD 4.2–$4.4 trillion annual Clean Finance Gap.",
+    "Because cleaner, newer capital equipment demands higher upfront expenditure than older, higher-emitting legacy assets, financially constrained SMEs and lower-income households remain locked into dirtier capital unless credit guarantees, green leasing, or concessional facilities relieve net-worth constraints.",
+    "Public-private catalytic institutions—including green banks, CDFIs, and blended finance facilities—compress project WACC and mobilize 3.0x to 9.5x in private capital per public dollar; regional U.S. green bank networks have mobilized over USD 25 billion since 2011, while federal policy volatility underscores the need for politically resilient, evergreen institutional designs.",
+    "Emerging markets and developing economies (EMDEs) face nominal clean-energy WACC rates of 9.6% to 13.8%, compared to 4.5% to 5.8% in OECD economies—inflating levelized clean energy costs by up to 92% and stalling Clean Economic Convergence.",
+    "The monograph establishes five foundational axioms (Directionality of Capital, Asymmetric Cost of Clean Capital, Institutional Catalytic Leverage, Balance-Sheet Transmission, and Convergent Inclusivity) alongside a micro-to-macro model, central-banking governance toolkit, and H Heuristics indicator suite."
+  ],
+  "keywords": [
+    "Clean Finance Economics",
+    "Capital Allocation",
+    "Clean Economic Convergence",
+    "Clean Development Economics",
+    "Green Banks",
+    "Blended Finance",
+    "Financing Constraints",
+    "Financed Emissions",
+    "Cost of Capital",
+    "Sustainable Financial Architecture"
+  ],
+  "method": "Foundational theoretical, formal modeling, and empirical synthesis spanning ten sections (JEL: G10, G20, G28, O11, O16, Q01, Q54, Q56). Formalizes five core axioms, a micro-to-macro model of firm net-worth financing constraints and balance-sheet transmission, catalytic leverage multipliers, and an institutional indicator suite anchored to 2018–2026 global climate and sustainable finance flows.",
+  "contents": [
+    "Abstract & Executive Summary",
+    "1. Introduction: The Imperative for Clean Finance Economics",
+    "2. Formal Definition, Epistemological Boundaries, and Disciplinary Taxonomy",
+    "3. Theoretical Architecture and Mathematical Foundations",
+    "4. The Empirical Landscape of Global Clean Finance (2018–2026)",
+    "5. The Four Core Pillars and Financial Mechanisms of Clean Finance Economics",
+    "6. Clean Financial Instruments, Market Infrastructure, and Risk Pricing",
+    "7. Clean Finance as an Engine of Clean Economic Convergence",
+    "8. Policy Architecture, Central Banking, and Institutional Governance",
+    "9. The H Heuristics Research Agenda, Indicator Suite, and Methodological Frontier",
+    "10. Conclusion: Finance as the Architect of the Clean Transition"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "doi": "10.5281/zenodo.24850930",
+  "license": "CC BY 4.0"
+}
