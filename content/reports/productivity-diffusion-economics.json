@@ -1,0 +1,63 @@
+{
+  "slug": "productivity-diffusion-economics",
+  "title": "Productivity Diffusion Economics",
+  "subtitle": "How Productivity Improvements Spread Between Firms, Industries, and Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "productivity-diffusion-economics.pdf",
+  "pages": 32,
+  "dek": "A 32-page comprehensive economic monograph formally establishing Productivity Diffusion Economics—synthesizing microeconomic firm dynamics (frontier vs. laggard divergence), General Purpose Technology (GPT) J-curves, 2022–2026 AI diffusion evidence, and international convergence mechanisms across seven analytical pillars.",
+  "topics": [
+    "Productivity Diffusion Economics",
+    "Technology Diffusion",
+    "Digital Productivity Economics",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Across advanced and emerging economies alike, the early twenty-first century has been defined by a striking macroeconomic puzzle: rapid breakthroughs at the technological frontier—spanning cloud computing, mobile broadband, industrial robotics, genomics, and generative artificial intelligence—have coexisted with subdued aggregate multifactor productivity (MFP) growth. Productivity Diffusion Economics emerges as a dedicated field of economic inquiry to resolve this paradox around a central premise: productivity-enhancing innovations do not realize their full economic potential at the moment of invention, but through the speed, breadth, and organizational depth with which they spread from frontier firms to the rest of the economy.",
+    "This 32-page foundational monograph synthesizes microeconomic firm dynamics, sectoral General Purpose Technology (GPT) cycles, artificial intelligence adoption, and cross-country convergence mechanisms across seven interconnected analytical pillars: Technology Diffusion, Innovation Adoption, Knowledge Diffusion, AI Productivity Diffusion, Digital Productivity, Interfirm Convergence, and International Convergence. Grounded in formal models—logistic/probit S-curves, Perla–Tonetti heterogeneous-firm innovation-vs.-adoption equilibria, Brynjolfsson–Rock–Syverson Productivity J-curves, and Hsieh–Klenow misallocation wedges—it pairs theory with 2024–2026 OECD and IMF micro-data.",
+    "Across nine chapters, five analytical figures, seven structured tables, and an extensive scholarly bibliography, the study examines structured management practices as a diffusible technology, documents early 2022–2026 AI productivity signals across 31 nations, contrasts shrinking cross-country arrival lags (<4 years) against persistent intensive-margin usage gaps, and outlines a six-domain policy matrix for broad-based productivity diffusion."
+  ],
+  "findings": [
+    "Innovation stretches the productivity distribution outward at the frontier, whereas imitation, organizational adaptation, and broad technology adoption compress dispersion from below and drive aggregate living-standards growth.",
+    "Across OECD economies, labor productivity expanded 1.2% in 2024 (led by the United States at +2.2%), while frontier firms in advanced Europe routinely operate at 4x–8x the productivity level of domestic laggards.",
+    "Adopting transformative General Purpose Technologies (IT, cloud, AI) requires complementary intangible investments (2.7x–4.1x direct hardware/software spend), structurally generating a Productivity J-Curve before measured TFP surges.",
+    "Structured management practices explain roughly 20%–30% of cross-firm and cross-country TFP differences, diffusing through supply chains, labor mobility, and SME extension services.",
+    "While cross-country technology arrival lags have collapsed from nearly 50 years in the nineteenth century to under 4 years today, persistent intensive-margin usage gaps explain up to 80% of modern international income divergence.",
+    "Cross-country industry regressions across 31 nations indicate that sectors with higher firm-level AI adoption achieved measurably faster labor productivity growth between 2022 and 2024, though economy-wide realization hinges on SME uptake."
+  ],
+  "keywords": [
+    "Productivity Diffusion Economics",
+    "Total Factor Productivity",
+    "Frontier vs. Laggard Firms",
+    "Productivity J-Curve",
+    "General Purpose Technologies",
+    "AI Productivity Diffusion",
+    "Management Practices",
+    "International Convergence",
+    "Intangible Capital"
+  ],
+  "method": "Synthesis of formal diffusion and growth-accounting models (logistic/probit S-curves, Perla–Tonetti heterogeneous-firm equilibria, J-curve intangible mismeasurement, Hsieh–Klenow misallocation) calibrated to 2024–2026 OECD, IMF, World Management Survey, and CHAT historical diffusion datasets.",
+  "contents": [
+    "Table of Contents & Structural Overview",
+    "Overview: Why Diffusion—Not Invention Alone—Governs Economic Prosperity",
+    "Chapter 1: Foundations of Productivity Diffusion Economics",
+    "Chapter 2: Theoretical Frameworks & Formal Models of Diffusion",
+    "Chapter 3: Interfirm Diffusion: Frontier Firms, Laggards, and Organizational Capital",
+    "Chapter 4: Cross-Industry Diffusion & General Purpose Technologies",
+    "Chapter 5: Digital Productivity & the Economics of AI Diffusion",
+    "Chapter 6: International Productivity Convergence & Cross-Country Diffusion",
+    "Chapter 7: Measurement Challenges & Empirical Methodology",
+    "Chapter 8: Policy Architecture for Broad-Based Productivity Diffusion",
+    "Chapter 9: Conclusion & Future Research Agenda",
+    "References & Foundational Literature"
+  ],
+  "backmatter": [
+    "References and Foundational Literature"
+  ],
+  "doi": "10.5281/zenodo.24891805",
+  "license": "CC BY 4.0"
+}

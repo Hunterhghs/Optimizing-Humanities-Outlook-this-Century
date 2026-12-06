@@ -1,0 +1,61 @@
+{
+  "slug": "clean-development-multipliers",
+  "title": "Clean Development Multipliers",
+  "subtitle": "How Clean Development Generates Secondary and Tertiary Benefits Across Economic Sectors",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "clean-development-multipliers.pdf",
+  "pages": 28,
+  "dek": "A 28-page empirical and theoretical monograph establishing Clean Development Multipliers (CDM)—quantifying how clean energy, sustainable infrastructure, clean transit, and climate-smart agriculture generate 1.2x–1.5x fiscal multipliers, 2.5x–4x job intensity, and compounding secondary and tertiary spillovers across economies.",
+  "topics": [
+    "Clean Development Multipliers",
+    "Clean Development Economics",
+    "Green Development Economics",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "For decades, economic policymaking treated environmental sustainability and rapid economic development as competing objectives in which emissions mitigation imposed deadweight compliance costs on industrial expansion. Contemporary macroeconomic evidence decisively overturns this assumption. Clean Development Multipliers (CDM) provides a rigorous analytical framework for understanding how investments in clean energy, sustainable infrastructure, low-carbon transportation, climate-smart agriculture, and green technologies generate secondary and tertiary economic, social, technological, and productivity benefits propagating far beyond their originating sector.",
+    "Synthesizing Keynesian fiscal multipliers, Leontief input-output and Hirschman backward/forward linkages, endogenous Wright's Law learning curves, and environmental co-benefits accounting, this 28-page monograph formalizes the Clean Development Multiplier equation and maps transmission across four core channels: Productivity, Innovation, Employment, and Human Development. Empirical evidence documents superior green fiscal multipliers (1.2x–1.5x vs. 0.5x–0.6x for fossil spending), global clean energy investment surpassing $2.0 trillion annually, 89% solar PV and battery cost deflation, 2.5x–4x higher job intensity per million dollars invested, and major urban health savings.",
+    "Across eight sections, six figures, seven analytical tables, and five empirical country and metropolitan case studies (Morocco, Kenya, India, Denmark, Barcelona, and Beijing), the report diagnoses structural leakage and cost-of-capital failure modes and introduces the six-dimensional Clean Development Multiplier Index (CDMI) to guide ministries of finance and development banks."
+  ],
+  "findings": [
+    "Public investment in renewable energy and green infrastructure yields short-to-medium-term fiscal multipliers of 1.2x–1.5x, substantially outperforming conventional fossil-fuel spending (0.5x–0.6x).",
+    "Global clean energy investment surpassed $2.0 trillion annually by 2024–2025 (climbing toward $2.18T)—nearly double the ~$1.14T allocated to fossil fuels—with fossil-fuel-importing nations driving 69% of the increase.",
+    "Wright's Law learning curves drove utility-scale solar PV LCOE down 89% (2010–2024) and lithium-ion battery pack costs down nearly 90%, unlocking downstream competitiveness across manufacturing, data centers, and rural agro-processing.",
+    "Clean energy, building retrofits, and sustainable infrastructure create 2.5x–4x more jobs per million dollars invested than fossil extraction, with clean energy roles exceeding 50% of the 65+ million global energy workforce.",
+    "Air-quality improvements from coal retirements and clean urban mobility deliver documented health savings exceeding $134 million annually per retired urban coal plant and up to 18% reductions in pollution-linked workplace sick leave.",
+    "The six-dimensional Clean Development Multiplier Index (CDMI) demonstrates that integrated cross-sector clean strategies (~8.9/10) vastly outperform siloed high-leakage clean projects (~5.0/10) and fossil investments (~3.3/10)."
+  ],
+  "keywords": [
+    "Clean Development Multipliers",
+    "Green Fiscal Multipliers",
+    "Cross-Sector Spillovers",
+    "Clean Development Multiplier Index",
+    "Wright's Law",
+    "Clean Economic Convergence",
+    "Blended Finance",
+    "Climate-Smart Agriculture",
+    "Development Economics"
+  ],
+  "method": "Cross-sector multiplier formulation combining Keynesian/IMF VAR fiscal multiplier evidence, Leontief–Hirschman input-output linkages, Wright's Law cost-deflation tracking (IEA, IRENA, BNEF), WHO health-economic valuation, five comparative empirical case studies (Morocco, Kenya, India, Denmark, Barcelona/Beijing), and the six-dimensional Clean Development Multiplier Index (CDMI).",
+  "contents": [
+    "Table of Contents & Structural Overview",
+    "Overview: Core Thesis, Quantitative Highlights & Strategic Imperatives",
+    "Section 1: Core Definition & Theoretical Foundations",
+    "Section 2: The Four Core Transmission Channels (Productivity, Innovation, Employment, Human Development)",
+    "Section 3: Cross-Sectoral Spillover Analysis",
+    "Section 4: Quantitative Evidence & Macroeconomic Dynamics",
+    "Section 5: Empirical Case Studies Across Economic Contexts (Morocco, Kenya, India, Denmark, Barcelona & Beijing)",
+    "Section 6: Structural Constraints, Leakage Risks & Failure Modes",
+    "Section 7: Policy Architecture & The Clean Development Multiplier Index (CDMI)",
+    "Section 8: Conclusion & Institutional/Academic References"
+  ],
+  "backmatter": [
+    "Institutional and Academic References"
+  ],
+  "doi": "10.5281/zenodo.24891821",
+  "license": "CC BY 4.0"
+}
