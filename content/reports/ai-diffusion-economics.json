@@ -1,0 +1,60 @@
+{
+  "slug": "ai-diffusion-economics",
+  "title": "AI Diffusion Economics",
+  "subtitle": "Formally Establishing the Economic Study of Artificial Intelligence Adoption Across Industries, Countries, and Stages of Economic Development",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "ai-diffusion-economics.pdf",
+  "pages": 22,
+  "dek": "A 22-page foundational monograph formally establishing AI Diffusion Economics—tracking how AI spreads from model builders into everyday firms, workers, and economies across 2026 empirical benchmarks (5.5% global reach, 28.8% vs. 16.2% North–South divide, 18%/32% U.S. Census BTOS firm adoption) and mapping a 2026–2040 global AI convergence roadmap.",
+  "topics": [
+    "AI Diffusion Economics",
+    "Artificial Intelligence",
+    "Digital Diffusion Economics",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "Frontier artificial intelligence models have achieved near-ceiling scores on standardized reasoning and coding benchmarks, yet macroeconomic living standards and global income convergence do not respond to laboratory benchmarks alone. They respond only when AI spreads from model builders into everyday firms, workers, public agencies, and developing economies—and when organizations reorganize workflows around machine intelligence.",
+    "This foundational monograph formally establishes AI Diffusion Economics as a dedicated H Heuristics economic subfield studying the mechanisms, conditions, incentives, barriers, and macroeconomic consequences of AI development, distribution, adoption, and productive integration across economic systems. Anchored in 2025–2026 empirical telemetry—including 5.5% global working-age generative AI reach, a widening 28.8% vs. 16.2% Global North–South divide (with high-income nations holding 57% of usage vs. 0.2% in low-income nations), and U.S. Census BTOS firm adoption of 18% (32% employment-weighted, with 57% applying AI to three or fewer functions)—it analyzes AI diffusion across industries, firm sizes, labor markets, and all four stages of economic development.",
+    "Across ten structured sections, nine custom visualizations, a 10-term canonical glossary, and fifty-seven external scholarly references, the monograph contrasts asymmetric compute, power, and linguistic bottlenecks and presents a four-pillar 2026–2040 convergence strategy capable of lifting Global South productive AI depth by +32 index points."
+  ],
+  "findings": [
+    "Global generative AI reach reached 5.5% of the working-age population in Q2 2026, yet usage is heavily skewed: 28.8% in the Global North vs. 16.2% in the Global South (widening from 9.8 pp to 12.6 pp), with high-income countries accounting for 57% of global usage vs. 0.2% in low-income nations.",
+    "U.S. Census Bureau BTOS data (NBER WP 35141) show 18% of firms (32% employment-weighted) using AI in late 2025–early 2026, concentrated in Information (41%), Professional Services (34%), and Finance (29%), with 57% of adopters deploying AI in three or fewer narrow functions.",
+    "Field experiments document a strong Skill-Compression Dividend: generative AI lifts novice and lower-baseline worker output by roughly +34% compared with +3.5% for top-quartile veterans, acting as a human-capital equalizer.",
+    "Binding AI barriers are structurally asymmetric: compute/cloud unit costs (76%), grid power (68%), and local-language model gaps (63%) dominate in developing economies, whereas governance/IP uncertainty (65%) and data/workflow readiness (62%) dominate in advanced economies.",
+    "Frugal offline-first public-sector AI delivers 4.2x–6.4x socioeconomic benefit-cost ratios in rural clinical triage, multilingual agri-advisory, and tax/customs auditing, while coordinated regional clean-compute and open-model policy can narrow the North–South AI depth gap by 80% by 2040."
+  ],
+  "keywords": [
+    "AI Diffusion Economics",
+    "Artificial Intelligence Adoption",
+    "North-South AI Divide",
+    "Workflow Reorganization",
+    "Skill Compression",
+    "Sovereign Inference",
+    "Frugal Edge AI",
+    "Economic Convergence"
+  ],
+  "method": "Empirical cross-country and cross-industry synthesis calibrated to 2025–2026 U.S. Census BTOS (NBER WP 35141), Microsoft Global AI Telemetry, IMF AI Preparedness Index, OECD, World Bank, and Stanford HAI, paired with stage-of-development modeling and 57 external peer-reviewed references.",
+  "contents": [
+    "Monograph Overview & Analytical Architecture",
+    "Section 01: Foundations & Formal Definition of AI Diffusion Economics",
+    "Section 02: Global Geography of AI Adoption & The Widening North–South Divide",
+    "Section 03: Cross-Industry Adoption Gradients & Functional Breadth",
+    "Section 04: AI Diffusion Across Four Stages of Economic Development",
+    "Section 05: Microeconomics of Enterprise Adoption & Workflow Reorganization",
+    "Section 06: Labor Markets, Task Complementarity & Skill Compression",
+    "Section 07: Asymmetric Compute, Energy & Local-Language Bottlenecks",
+    "Section 08: Public-Sector & Frugal Offline-First Edge-AI Multipliers",
+    "Section 09: Policy Architecture for Global AI Convergence (2026–2040)",
+    "Section 10: Research Agenda, Canonical Glossary & 57 External References"
+  ],
+  "backmatter": [
+    "Canonical Ten-Term Glossary of AI Diffusion Economics",
+    "Selected External References (57 Sources)"
+  ],
+  "license": "CC BY 4.0"
+}

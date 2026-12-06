@@ -1,0 +1,60 @@
+{
+  "slug": "digital-infrastructure-economics",
+  "title": "Digital Infrastructure Economics",
+  "subtitle": "Formalizing the Study of Capital, Network Effects, Compute, and Shared Digital Systems Driving Productivity and Global Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "digital-infrastructure-economics.pdf",
+  "pages": 22,
+  "dek": "A 22-page foundational monograph formally establishing Digital Infrastructure Economics as a dedicated subfield examining how capital, operating costs, network effects, and public policy shape the buildout of data centers, fiber, wireless networks, and shared digital public infrastructure across the estimated $19 trillion global investment horizon through 2040.",
+  "topics": [
+    "Digital Infrastructure Economics",
+    "Digital Economy",
+    "Clean Economic Convergence",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Digital infrastructure—encompassing fiber backbones, wireless towers, hyperscale and edge data centers, cloud computing, internet exchange points (IXPs), and shared digital public infrastructure (digital ID and instant payment rails)—has become the foundational physical substrate of twenty-first-century economic growth. Yet existing analyses remain fragmented across telecom regulation, real estate finance, electrical engineering, and enterprise IT, lacking a unified economic framework.",
+    "This foundational monograph formally establishes Digital Infrastructure Economics as a dedicated H Heuristics economic subfield examining the economic mechanisms, development effects, investment requirements, and systemic benefits associated with the provision, expansion, accessibility, and utilization of digital infrastructure. It analyzes the estimated $19 trillion global digital infrastructure investment need through 2040, the capital structure of modern AI-era data centers (where physical shells account for 30%–40% of CapEx while compute, power, and cooling dominate), capacity utilization gains, and transaction-cost spillovers across industries.",
+    "Across ten structured sections, nine custom visualizations, a 10-term canonical glossary, and forty-one external scholarly references, the report connects physical digital-infrastructure economics to productivity growth, energy-grid coupling, developing-country leapfrogging, and long-term human prosperity through 2040."
+  ],
+  "findings": [
+    "Meeting global demand for data creation, storage, AI compute, and secure connectivity requires roughly $19 trillion in cumulative digital infrastructure investment through 2040.",
+    "In modern AI-ready data center buildouts, physical shell construction accounts for 30%–40% of capital outlays, while GPU/TPU compute hardware, cooling, and power systems represent the majority of CapEx.",
+    "Utilization engineering—such as recovering ~750 MW of usable compute capacity annually via workload optimization—materially compresses capital intensity alongside physical construction.",
+    "Shared Digital Public Infrastructure (DPI) such as interoperable instant payment rails and verifiable digital identity lowers onboarding and transaction costs by 75%–97% across emerging economies.",
+    "Co-locating regional data centers and edge nodes with dedicated solar-plus-storage, hydro, or geothermal power aligns digital industrialization with Clean Economic Convergence."
+  ],
+  "keywords": [
+    "Digital Infrastructure Economics",
+    "Data Centers",
+    "Fiber Backbones",
+    "Digital Public Infrastructure",
+    "Network Effects",
+    "Compute Economics",
+    "Clean Economic Convergence",
+    "Broadband Access"
+  ],
+  "method": "Capital-structure and utilization-economics modeling combined with multilateral empirical synthesis (ITU, World Bank, OECD, IEA, GSMA), cross-layer infrastructure taxonomy, and a 2026–2040 global financing and policy roadmap backed by 41 external scholarly references.",
+  "contents": [
+    "Monograph Overview & Analytical Architecture",
+    "Section 01: Foundations & Formal Definition of Digital Infrastructure Economics",
+    "Section 02: The $19 Trillion Global Digital Infrastructure Horizon (2026–2040)",
+    "Section 03: Data Center CapEx, Compute Shifts & Utilization Economics",
+    "Section 04: Connective Tissue: Fiber Backbones, IXPs & Wireless Access",
+    "Section 05: Shared Digital Public Infrastructure (ID, Payments & Data Exchange)",
+    "Section 06: Lowering Transaction Costs & Cross-Industry Economic Spillovers",
+    "Section 07: The Energy–Compute Nexus & Clean-Power Coupling",
+    "Section 08: Bridging Developing-Economy Digital Infrastructure Deficits",
+    "Section 09: Policy, Spectrum, Permitting & Blended Financing Architecture",
+    "Section 10: Research Agenda, Canonical Glossary & 41 External References"
+  ],
+  "backmatter": [
+    "Canonical Ten-Term Glossary of Digital Infrastructure Economics",
+    "Selected External References (41 Sources)"
+  ],
+  "license": "CC BY 4.0"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "digital-diffusion-economics",
+  "title": "Digital Diffusion Economics",
+  "subtitle": "Arrival, Depth of Use, and the Economic Mechanics of Broad-Based Digital Spread Across People, Firms, and Sectors",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "digital-diffusion-economics.pdf",
+  "pages": 22,
+  "dek": "A 22-page foundational monograph formally establishing Digital Diffusion Economics—demonstrating why diffusion matters more than invention alone, separating market arrival from intensive-margin depth of use, and formalizing the three core channels of participation, firm productivity, and structural transformation.",
+  "topics": [
+    "Digital Diffusion Economics",
+    "Technology Diffusion",
+    "Digital Economy",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "Inventing a technological breakthrough is only the first step toward economic prosperity; real living-standards gains materialize only when digital tools—broadband, instant payment rails, cloud software, and AI—diffuse broadly into everyday work, enterprise workflows, and public institutions. Yet while cross-country hardware arrival lags have narrowed dramatically, intensive-margin depth of use remains deeply unequal across countries, firm sizes, and employment sectors.",
+    "This foundational monograph formally establishes Digital Diffusion Economics as a dedicated H Heuristics economic subfield studying the mechanisms, conditions, incentives, constraints, and development effects associated with the adoption and dissemination of digital technologies, infrastructure, platforms, and capabilities across economies. Grounded in the Comin–Mestieri distinction between arrival and intensity of use, it formalizes three core transmission channels: participation (inclusive connectivity and financial rails), productivity (closing the steep large-to-small firm adoption gradient), and structural transformation (extending digital depth into agriculture, retail, healthcare, and logistics).",
+    "Across ten structured sections, nine custom visualizations, a 10-term canonical glossary, and forty-nine external scholarly references, the report decomposes binding adoption frictions and sets out a phased 2027–2040 policy roadmap capable of lifting emerging-market digital depth by +29 index points."
+  ],
+  "findings": [
+    "Market arrival is no longer the primary bottleneck: intensive-margin depth of use explains 70%–80% of cross-country per-capita income divergence, making workflow integration the decisive macroeconomic lever.",
+    "Digital diffusion operates through three core channels: household participation, firm-level productivity (where large enterprises adopt advanced cloud/AI tools at 3x–5x the rate of small firms), and sectoral structural transformation.",
+    "Over 68% of global employment sits in high-employment, low-digital-depth sectors—agriculture, retail, construction, transport, health, and education—representing the largest untapped convergence dividend.",
+    "Binding SME and household diffusion frictions are led by digital workflow skills (64%), upfront device/integration costs (58%), power/broadband reliability (49%), local-language trust deficits (41%), and vendor lock-in (35%).",
+    "Coordinated diffusion policy combining open Digital Public Infrastructure, SME Digital Extension Centers, and multilingual voice-first AI can expand emerging-market digital depth by +29 index points by 2040 while proving fiscally self-financing."
+  ],
+  "keywords": [
+    "Digital Diffusion Economics",
+    "Arrival vs. Depth of Use",
+    "Technology Diffusion",
+    "Digital Public Infrastructure",
+    "SME Digitalization",
+    "Structural Transformation",
+    "Digital S-Curves",
+    "Economic Convergence"
+  ],
+  "method": "Dual-margin (extensive arrival vs. intensive depth) diffusion modeling calibrated to OECD, ITU, World Bank, GSMA, UNCTAD, and ILO datasets, integrating S-curve mechanics, behavioral friction decomposition, and 49 external peer-reviewed references.",
+  "contents": [
+    "Monograph Overview & Analytical Architecture",
+    "Section 01: Foundations & Formal Definition of Digital Diffusion Economics",
+    "Section 02: Arrival vs. Depth of Use: The Core Analytical Distinction",
+    "Section 03: Diffusion Mechanics, Digital S-Curves & Network Tipping",
+    "Section 04: Global Diffusion Lags & Cross-Country Intensity Gaps",
+    "Section 05: Channel 1 — Participation & Inclusive Digital Access",
+    "Section 06: Channel 2 — Firm-Size Gradients & SME Cloud Integration",
+    "Section 07: Channel 3 — Structural Transformation in High-Employment Sectors",
+    "Section 08: Empirical Decomposition of Binding Diffusion Frictions",
+    "Section 09: Accelerating Digital Diffusion: 2027–2040 Policy Architecture",
+    "Section 10: Research Agenda, Canonical Glossary & 49 External References"
+  ],
+  "backmatter": [
+    "Canonical Ten-Term Glossary of Digital Diffusion Economics",
+    "Selected External References (49 Sources)"
+  ],
+  "license": "CC BY 4.0"
+}

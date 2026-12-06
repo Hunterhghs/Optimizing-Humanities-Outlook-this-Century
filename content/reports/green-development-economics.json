@@ -1,0 +1,61 @@
+{
+  "slug": "green-development-economics",
+  "title": "Green Development Economics",
+  "subtitle": "Formally Establishing the Interdisciplinary Economic Study of Low-Carbon Growth, Resource Efficiency, Natural Capital, and Inclusive Prosperity",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "green-development-economics.pdf",
+  "pages": 22,
+  "dek": "A 22-page foundational monograph formally establishing Green Development Economics—integrating low-carbon and circular growth, blended green finance, high-multiplier green jobs (9–16.5 jobs/$1M), Inclusive Wealth natural-capital accounting, and sequenced pricing policies so emerging economies can tunnel beneath the Environmental Kuznets Curve.",
+  "topics": [
+    "Green Development Economics",
+    "Clean Economic Convergence",
+    "Sustainable Development",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Traditional development models treated environmental degradation and linear resource extraction as unavoidable side effects of industrialization—assuming nations would clean up pollution only after reaching high income. In the twenty-first century, plunging clean-technology costs, circular industrial processes, and mounting climate and ecological damages render that sequential pathway both unsustainable and economically inferior.",
+    "This foundational monograph formally establishes Green Development Economics as an interdisciplinary H Heuristics economic field studying the development pathways, policies, investment mechanisms, technological transformations, and institutional structures that enable countries to grow productivity, create dignified jobs, and raise living standards while cutting carbon emissions, protecting ecosystems, and lowering resource intensity. Structured around four core pillars—Low-Carbon & Resource-Efficient Growth, Green Finance & Clean Industrial Policy, Social Inclusion & Green Jobs, and Policy & Market Architecture—it demonstrates how emerging economies can tunnel beneath the historical Environmental Kuznets Curve.",
+    "Across ten structured sections, nine custom visualizations, a 10-term canonical glossary, and fifty-eight external scholarly references, the report quantifies Inclusive Wealth beyond raw GDP, details EMDE WACC compression via blended MDB stacks, evaluates 4.3x–7.2x BCR leapfrog sectors (clean e-cooking, watershed restoration, solar cold chains), and presents a phased 2026–2040 global convergence roadmap."
+  ],
+  "findings": [
+    "While global CO2 intensity per dollar of GDP declined 37% between 2000 and 2026, material intensity fell just 9%—demonstrating that circular resource efficiency must pair with clean energy (-89% solar PV, -85% battery cost drops).",
+    "Developing economies face a punishing 500–950 bps commercial WACC penalty on CapEx-heavy clean projects (9.6%–14.2% vs. 4.8% in OECD); blended MDB first-loss and FX-guarantee stacks compress EMDE WACC by 280–530 bps.",
+    "Green development investments create 3x–5x more full-time jobs per USD 1 million invested than fossil extraction (3.1 jobs)—led by ecosystem restoration (16.5), clean cooking/building retrofits (13.8), solar/clean transit (10.4), and circular recycling (9.2).",
+    "Renewable natural capital accounts for 23%–47% of total national wealth in low-income nations; accounting for Produced, Human, and Natural Capital via Inclusive Wealth reveals that extractive GDP growth often conceals net national wealth depletion.",
+    "Highest-return emerging-market green investments deliver 4.3x–7.2x 10-year socioeconomic Benefit-Cost Ratios—led by clean e-cooking & biochar loops (7.2x), mangrove/watershed restoration (6.5x), and solar-agri cold-chain microgrids (5.4x)."
+  ],
+  "keywords": [
+    "Green Development Economics",
+    "Circular Economy",
+    "Resource Efficiency",
+    "Green Finance",
+    "Inclusive Wealth",
+    "Natural Capital",
+    "Green Jobs",
+    "Environmental Kuznets Curve",
+    "Clean Economic Convergence"
+  ],
+  "method": "Augmented green-growth and Inclusive Wealth modeling synthesized with UNEP, World Bank, IEA, IRENA, ILO, IMF, and WHO empirical datasets, integrating four-pillar policy sequencing, Benefit-Cost Ratio sector prioritization, and 58 external peer-reviewed references.",
+  "contents": [
+    "Monograph Overview & Analytical Architecture",
+    "Section 01: Foundations & Tunneling Through the Environmental Kuznets Curve",
+    "Section 02: Decoupling Growth, Carbon Intensity & Circular Material Use",
+    "Section 03: Pillar 1 — Clean Energy Learning Curves & Industrial Eco-Parks",
+    "Section 04: Pillar 2 — Green Finance, Blended MDB Stacks & Industrial Policy",
+    "Section 05: Pillar 3 — Green Jobs Multipliers, Health & Just Transition",
+    "Section 06: Beyond GDP — Natural Capital & Inclusive Wealth Accounting",
+    "Section 07: Pillar 4 — Policy, Pricing, Subsidy Recycling & Ecosystem Payments",
+    "Section 08: High-Return EMDE Green Sectors & Multidimensional Cascades",
+    "Section 09: 2026–2040 Convergence Roadmap & Institutional Governance",
+    "Section 10: Research Agenda, Canonical Glossary & 58 External References"
+  ],
+  "backmatter": [
+    "Canonical Ten-Term Glossary of Green Development Economics",
+    "Selected External References (58 Sources)"
+  ],
+  "license": "CC BY 4.0"
+}

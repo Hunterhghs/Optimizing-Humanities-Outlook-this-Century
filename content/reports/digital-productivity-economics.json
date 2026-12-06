@@ -1,0 +1,59 @@
+{
+  "slug": "digital-productivity-economics",
+  "title": "Digital Productivity Economics",
+  "subtitle": "Formalizing the Study of How Software, Cloud, Platforms, AI, and Complementary Intangibles Convert Digital Adoption Into Sustained Output Growth",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "digital-productivity-economics.pdf",
+  "pages": 22,
+  "dek": "A 22-page foundational monograph formally establishing Digital Productivity Economics—resolving the Digital Productivity Paradox via installation-vs.-deployment J-curves, measuring intangible digital welfare beyond GDP, quantifying cloud learning curves and network effects, and mapping firm-level productivity catch-up through 2040.",
+  "topics": [
+    "Digital Productivity Economics",
+    "Productivity Growth",
+    "Digital Economy",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Economies worldwide have poured trillions of dollars into software, cloud computing, digital platforms, and artificial intelligence, yet headline aggregate productivity growth has often appeared sluggish or uneven. This apparent contradiction—the Digital Productivity Paradox—reflects both organizational deployment lags and severe blind spots in twentieth-century national accounting systems.",
+    "This foundational monograph formally establishes Digital Productivity Economics as an H Heuristics economic field investigating the mechanisms, conditions, and outcomes through which digital technologies and digital infrastructure improve productivity across firms, industries, labor markets, public institutions, and national economies. Rather than treating technology availability as synonymous with output growth, the field examines installation-versus-deployment J-curves, complementary intangible capital (data, workflow redesign, managerial fluency), non-price digital consumer welfare, and near-zero marginal cost network economics.",
+    "Across ten structured sections, nine custom visualizations, a 10-term canonical glossary, and forty-two external scholarly references, the monograph equips policymakers, corporate leaders, and scholars with an operational blueprint for converting digital investments into broad-based labor productivity and rising living standards."
+  ],
+  "findings": [
+    "The Digital Productivity Paradox stems primarily from installation-vs.-deployment J-curves: measurable total factor productivity (TFP) surges only after firms complete complementary intangible investments in workflow redesign, data hygiene, and worker skills.",
+    "Standard GDP accounting misses substantial digital welfare from zero-price apps, open-source software, and self-service digital tools—requiring complementary GDP-B and non-price willingness-to-accept valuation metrics.",
+    "Firm-level cloud computing and software panels confirm steep organizational learning curves: teams reduce idle capacity and tune workloads over time, enabling lagging SMEs to narrow productivity gaps with frontier leaders.",
+    "Near-zero marginal replication costs and platform network effects simultaneously amplify scale efficiency while creating market-concentration risks that require open APIs and data portability.",
+    "Coordinated SME workflow modernization, digital skills pipelines, and public-sector digitization can lift emerging- and advanced-economy TFP growth significantly through 2040."
+  ],
+  "keywords": [
+    "Digital Productivity Economics",
+    "Digital Productivity Paradox",
+    "Productivity J-Curve",
+    "Intangible Capital",
+    "Cloud Learning Curves",
+    "Digital Welfare Measurement",
+    "Total Factor Productivity"
+  ],
+  "method": "Productivity-accounting and J-curve intangible-capital modeling integrated with firm-level OECD, NBER, Federal Reserve, and World Bank microdata synthesis, complemented by a 10-term canonical glossary and 42 external peer-reviewed references.",
+  "contents": [
+    "Monograph Overview & Analytical Architecture",
+    "Section 01: Foundations & Formal Definition of Digital Productivity Economics",
+    "Section 02: Resolving the Digital Productivity Paradox & Installation Lags",
+    "Section 03: Measurement Blind Spots & Valuing Zero-Price Digital Welfare",
+    "Section 04: Complementary Intangibles, Management & Cloud Learning Curves",
+    "Section 05: Near-Zero Marginal Costs, Network Effects & Market Structure",
+    "Section 06: Firm-Level Dispersion: Frontier Leaders vs. SME Catch-Up",
+    "Section 07: Labor Markets, Digital Skills & Task-Level Productivity",
+    "Section 08: Public-Sector Digital Productivity & Institutional Capacity",
+    "Section 09: Policy Architecture for Broad-Based Productivity Convergence",
+    "Section 10: Research Agenda, Canonical Glossary & 42 External References"
+  ],
+  "backmatter": [
+    "Canonical Ten-Term Glossary of Digital Productivity Economics",
+    "Selected External References (42 Sources)"
+  ],
+  "license": "CC BY 4.0"
+}
