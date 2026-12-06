@@ -1,0 +1,61 @@
+{
+  "slug": "digital-green-economics",
+  "title": "Digital-Green Economics",
+  "subtitle": "Economic Interactions, Interdependencies, and Reinforcing Effects Between Digital Transformation and Environmental Sustainability",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "digital-green-economics.pdf",
+  "pages": 33,
+  "dek": "A 33-page interdisciplinary monograph formalizing Digital-Green Economics around its dual-pillar architecture—the Digitalization of Sustainability and the Sustainability of Digitalization—quantifying twin-transition abatement, 287-city carbon efficiency elasticities, AI data-center power demand, e-waste circularity, and rebound risks.",
+  "topics": [
+    "Digital-Green Economics",
+    "Twin Transition",
+    "Digital Transformation",
+    "Environmental Sustainability"
+  ],
+  "abstract": [
+    "This research report establishes a comprehensive theoretical, empirical, and policy-oriented synthesis of Digital-Green Economics—an emerging interdisciplinary field proposed by H Heuristics examining how digital transformation and environmental sustainability interact, reinforce, or undermine one another across industries, markets, and national economies. Rather than treating digitalization and decarbonization as parallel, independent transitions, the study analyzes their structural coupling across two symmetric pillars: (1) the Digitalization of Sustainability ('Greening by Digital'), wherein AI, smart sensors, IoT, digital twins, and green financial technologies accelerate resource efficiency, clean-tech innovation, and emissions abatement; and (2) the Sustainability of Digitalization ('Greening of Digital'), addressing the expanding electricity, water, critical mineral, and electronic waste footprints of digital infrastructure.",
+    "Digitalization is neither inherently green nor inherently brown: its net environmental impact is an endogenous economic outcome governed by relative factor prices, grid carbon intensity, market structure, rebound elasticities (the Digital Jevons Paradox), and institutional design. Formalizing an augmented Digital-Green production specification alongside Green Total Factor Productivity (GTFP) and information-asymmetry mechanisms, the monograph maps sectoral pathways across energy, manufacturing, mobility, buildings, precision agriculture, and circular supply chains.",
+    "Across nine chapters, five figures, ten structured tables, and a methodological appendix, the report synthesizes empirical benchmarks from the IEA (2025–2026), OECD (2024–2026), ITU/UNITAR (2024), World Economic Forum, European Commission (ESPR/DPP), and peer-reviewed DEA-SBM econometrics across 287 urban economies—concluding with an actionable multi-horizon governance and investment roadmap through 2035."
+  ],
+  "findings": [
+    "Scaling proven digital solutions across energy, materials, and mobility can deliver 4%–10% emissions reductions by 2030 and up to 20% by 2050 (~one-fifth of net-zero abatement), while digitalizing 15%–25% of global agriculture could boost food output by 300 million metric tonnes and save up to 150 billion cubic meters of water annually by 2030 (WEF & Accenture).",
+    "Econometric DEA-SBM evidence across 287 Chinese prefecture-level cities (2000–2021) shows that a 1% increase in the Digital Economy Index improves carbon emission efficiency by 0.148% overall, rising sharply to 3.624% in high-GDP regions with mature digital infrastructure plus an additional 0.47% indirect gain mediated through economic upgrading (Scientific Reports, 2025).",
+    "Global electricity consumption from data centers is projected to roughly double from ~485 TWh in 2025 to 945–950 TWh by 2030 (~3% of global electricity demand, and already 15%–25%+ of regional grid demand in major hyperscale hubs), underscoring the urgency of 24/7 Carbon-Free Energy procurement, liquid cooling, and grid-interactive compute (IEA, 2025–2026).",
+    "Global e-waste hit a record 62 million metric tonnes (Mt) in 2022 (+82% since 2010; projected to reach 82 Mt by 2030), with only 22.3% (13.8 Mt) formally collected and recycled—rising nearly 5x faster than formal recycling and meeting just 1% of global rare earth element demand, while closing the gap represents an estimated USD 38 billion net economic gain (ITU/UNITAR, 2024).",
+    "Global energy investment is projected to reach USD 3.4 trillion in 2026 (including USD 1.6T in electricity supply/grids and USD 2.0T with end-use electrification), while the EU's Central Digital Product Passport (DPP) Registry went live on July 20, 2026 ahead of mandatory Battery Passports on February 18, 2027—institutionalizing digital traceability alongside binding ecological guardrails needed to neutralize 20%–60%+ economy-wide rebound effects."
+  ],
+  "keywords": [
+    "Digital-Green Economics",
+    "Twin Transition",
+    "Green Total Factor Productivity",
+    "AI Data Center Energy",
+    "Digital Product Passports",
+    "Digital Jevons Paradox",
+    "Rebound Effects",
+    "E-Waste Circularity",
+    "Green FinTech",
+    "Digital MRV"
+  ],
+  "method": "Interdisciplinary theoretical, econometric, and policy synthesis spanning nine chapters, five figures, ten structured tables, and a composite-indicator appendix (GTFP/DEA-SBM carbon efficiency, OECD twin-transition patent share, PUE/WUE/CUE/24-7 CFE compute sustainability ratios, and Digital Circularity & Urban Mining Index). Grounded in IEA (2025–2026), OECD (2024–2026), ITU/UNITAR (2024), WEF, European Commission ESPR/DPP regulations, and 287-city DEA-SBM econometrics.",
+  "contents": [
+    "Executive Summary",
+    "Chapter 1: Foundations and Formal Definition of Digital-Green Economics",
+    "Chapter 2: Theoretical Mechanisms and Macroeconomic Dynamics",
+    "Chapter 3: Digitalization of Sustainability: Sectoral Pathways and Value Creation",
+    "Chapter 4: Empirical Evidence: Carbon Efficiency, Innovation, and Regional Heterogeneity",
+    "Chapter 5: Sustainability of Digitalization: Energy, Water, Minerals, and E-Waste",
+    "Chapter 6: Rebound Effects, Market Failures, and Economic Trade-Offs",
+    "Chapter 7: Digital Financial Systems, Green FinTech, and Capital Mobilization",
+    "Chapter 8: Governance, Regulation, and Institutional Architecture",
+    "Chapter 9: Strategic Synthesis and Policy Roadmap (2026–2035)"
+  ],
+  "backmatter": [
+    "Appendix A: Core Composite Indicators in Digital-Green Economics",
+    "References and Primary Data Sources"
+  ],
+  "license": "CC BY 4.0"
+}
