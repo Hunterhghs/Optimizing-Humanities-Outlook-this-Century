@@ -1,0 +1,61 @@
+{
+  "slug": "clean-productivity-diffusion",
+  "title": "Clean Productivity Diffusion",
+  "subtitle": "How the Broad Spread of Clean Technologies Compresses Operating Costs, Triggers Cross-Sector Spillovers, and Accelerates Global TFP Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "clean-productivity-diffusion.pdf",
+  "pages": 22,
+  "dek": "A 22-page foundational monograph formally establishing Clean Productivity Diffusion within Productivity Diffusion Economics—analyzing Wright's Law cost-curve compressions (18%–24% learning rates), 3x–5x thermodynamic efficiency leaps, cross-sector OpEx spillovers (-16% to -34%), outage uptime recovery, and interfirm/international TFP convergence through 2040.",
+  "topics": [
+    "Clean Productivity Diffusion",
+    "Productivity Diffusion Economics",
+    "Clean Economic Convergence",
+    "Green Development Economics"
+  ],
+  "abstract": [
+    "Conventional macroeconomic models long treated clean-technology deployment as a static environmental compliance cost that trades off against output per worker. Yet empirical evidence across energy, manufacturing, logistics, and agriculture reveals the opposite: modular clean technologies—solar PV, wind, utility and distributed batteries, heat pumps, electric vehicles, and smart microgrids—act as a deflationary, general-purpose productivity shock.",
+    "This foundational monograph formally establishes Clean Productivity Diffusion within H Heuristics' broader Productivity Diffusion Economics and Clean Economic Convergence architecture. It demonstrates how wide clean-technology adoption boosts total factor productivity (TFP) through three verifiable engines: Cost-Curve Compressions governed by Wright's Law (18%–24% learning rates in solar PV and LFP storage), Cross-Sector Spillovers (16%–34% unit OpEx compression across urban logistics, cold-chain agriculture, light manufacturing, and regional AI compute), and Resilience & System Efficiency (3x–5x useful work per unit of primary energy and 85%+ elimination of enterprise outage sales losses).",
+    "Across ten structured sections, nine custom visualizations, a 10-term canonical glossary, and sixty external scholarly references, the monograph maps both interfirm productivity convergence (disproportionate SME catch-up via zero-CapEx Energy-as-a-Service) and international energy-productivity convergence across all four development stages, culminating in a phased 2026–2040 policy roadmap."
+  ],
+  "findings": [
+    "Modular clean hardware exhibits steep Wright's Law learning rates—20%–24% for solar PV (-89% LCOE since 2010) and 18%–20% for LFP batteries (-85%)—creating positive-feedback deflation that lowers economy-wide energy input costs.",
+    "Clean electrification delivers a 3x–5x thermodynamic efficiency leap over fossil combustion (78% EV vs. 22% ICE, 320% heat-pump COP vs. 85% gas boiler, 84% e-cooking vs. 15% charcoal), cutting total primary energy demand by 35%–45% without sacrificing output.",
+    "Cheap, reliable clean power triggers substantial cross-sector operating-cost compression: -34% in electric urban logistics, -28% in cold-chain agriculture, -24% in regional AI/cloud data centers, -19% in light manufacturing, and -16% in commercial services.",
+    "Distributed solar-plus-battery microgrids eliminate 85%–87% of annual firm sales lost to grid outages in developing economies (down from 6.2%–8.4% in South Asia and Sub-Saharan Africa to under 1.1%).",
+    "Coordinated bottleneck removal—clearing grid interconnection queues, automating permits, compressing EMDE WACC, and scaling zero-CapEx SME EaaS/PAYGO financing—can lift emerging-market real TFP by +21.3 index points by 2040."
+  ],
+  "keywords": [
+    "Clean Productivity Diffusion",
+    "Productivity Diffusion Economics",
+    "Wright's Law",
+    "Total Factor Productivity",
+    "Clean Electrification",
+    "Interfirm Convergence",
+    "Energy Productivity",
+    "Clean Economic Convergence"
+  ],
+  "method": "Wright's Law learning-curve modeling, thermodynamic useful-work (exergy) efficiency benchmarking, World Bank Enterprise Survey outage-loss synthesis, and interfirm/international TFP convergence analysis calibrated to IRENA, IEA, OECD, and BNEF, backed by 60 external peer-reviewed references.",
+  "contents": [
+    "Monograph Overview & Analytical Architecture",
+    "Section 01: Foundations & Productivity Framing of Clean Productivity Diffusion",
+    "Section 02: Mechanism 1 — Wright's Law Cost-Curve Compressions (2010–2026)",
+    "Section 03: Thermodynamic & System Efficiency Leaps vs. Fossil Combustion",
+    "Section 04: Mechanism 2 — Cross-Sector Spillovers Across Adjacent Industries",
+    "Section 05: Mechanism 3 — Resilience, Uptime & Outage-Drag Elimination",
+    "Section 06: Interfirm Productivity Convergence & Zero-CapEx SME Catch-Up",
+    "Section 07: International Productivity Convergence Across Development Stages",
+    "Section 08: Asymmetric Bottlenecks Slowing Clean Productivity Diffusion",
+    "Section 09: 2026–2040 Policy Architecture & Global TFP Convergence Outlook",
+    "Section 10: Research Agenda, Canonical Glossary & 60 External References"
+  ],
+  "backmatter": [
+    "Canonical Ten-Term Glossary of Clean Productivity Diffusion",
+    "Selected External References (60 Sources)"
+  ],
+  "doi": "10.5281/zenodo.24891640",
+  "license": "CC BY 4.0"
+}
