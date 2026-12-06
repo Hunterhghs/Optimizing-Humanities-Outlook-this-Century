@@ -1,0 +1,65 @@
+{
+  "slug": "clean-cooking-economics",
+  "title": "Clean Cooking Economics",
+  "subtitle": "Formalizing the Study of Household Thermal Energy Transitions, Private-Social Return Divergences, Financing Architectures, and Human Vulnerability Reduction",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "clean-cooking-economics.pdf",
+  "pages": 31,
+  "dek": "A 31-page foundational monograph formally establishing Clean Cooking Economics as a rigorous subfield within Clean Development Economics, Energy Access Economics, and Human Vulnerability Reduction Economics—integrating welfare theory, $2.4T+ global cost-of-inaction valuation, e-cooking techno-economics, Article 6.4 carbon markets, and national policy evidence from India, Indonesia, and Kenya.",
+  "topics": [
+    "Clean Cooking",
+    "Energy Access Economics",
+    "Clean Development Economics",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Despite affecting roughly 2.1 billion people and imposing an estimated $2.4 trillion or more in annual global economic, health, gender, and environmental damages, the transition from traditional biomass and polluting cooking fuels to modern clean cooking services has historically lacked a unified economic discipline. Existing analyses remain fragmented across public health epidemiology, forestry conservation, engineering thermodynamics, and utility electrification models—none of which fully capture the distinctive microeconomic, behavioral, intra-household, and capital-allocation failures that perpetuate energy poverty at the domestic hearth.",
+    "This foundational research monograph formally establishes Clean Cooking Economics as a dedicated subfield within H Heuristics' broader intellectual architecture encompassing Clean Development Economics, Energy Access Economics, and Human Vulnerability Reduction Economics. Defined as the study of the economic systems, investment mechanisms, technologies, infrastructure, and development policies required to expand access to affordable, reliable, and environmentally sustainable cooking solutions, the monograph develops a formal welfare-economic model explaining the classic wedge between private household costs and broad social returns.",
+    "Across ten structured sections, five custom figures, and seven analytical tables, the report synthesizes global empirical evidence through late 2026—including International Energy Agency tracking, World Health Organization mortality assessments, Modern Energy Cooking Services (MECS) techno-economic benchmarks, and the October 2026 UNFCCC Article 6.4 cookstove carbon methodologies (A6.4-AMM-004 and A6.4-AMM-005)—evaluates cross-country policy experiments in India, Indonesia, Kenya, and institutional solar kitchens, and establishes a standardized analytical glossary and long-term empirical research agenda."
+  ],
+  "findings": [
+    "Roughly 2.1 billion people worldwide still rely primarily on polluting solid fuels or kerosene, imposing at least $2.4 trillion annually in global welfare losses ($1.4T in health and ~3.2M premature deaths/yr, $0.8T in lost female time and productivity, and $0.2T in climate and forest degradation).",
+    "Sub-Saharan Africa faces an acute 'demographic treadmill': although clean cooking access expanded to ~12 million new people in 2024 (a threefold increase since 2010), annual population growth of ~29 million caused the absolute population without access to rise by ~14 million.",
+    "Clean cooking investment in Sub-Saharan Africa reached $770 million in 2024 (~70% private and consumer spending), representing less than one-fifth of the $4.0 billion per year required through 2030 to achieve universal access.",
+    "Formal welfare modeling demonstrates the Private-Social Return Wedge (ΔW = NPV_S − NPV_P >> 0): high upfront appliance CapEx, 40%–100% informal private discount rates, intra-household bargaining asymmetries, and 'dynamic fuel stacking' render non-adoption privately rational despite massive social returns.",
+    "Modern insulated Electric Pressure Cookers (EPCs) consume 15x less energy than traditional charcoal and 4x less than LPG—cutting urban cooking costs below one-third of LPG and 20% of charcoal while insulating national treasuries from imported LPG and FX shocks.",
+    "The 2024–2026 carbon-market integrity transformation—anchored by Verra VM0050, ICVCM Core Carbon Principles, and the October 2026 UNFCCC Article 6.4 methodologies (A6.4-AMM-004 and A6.4-AMM-005) using MoFuSS fNRB and Stove Use Monitors (SUMs)—restores institutional confidence and unlocks $15–$30+/tCO2e compliance carbon finance."
+  ],
+  "keywords": [
+    "Clean Cooking Economics",
+    "Household Air Pollution",
+    "Private-Social Return Wedge",
+    "Dynamic Fuel Stacking",
+    "Electric Pressure Cooker",
+    "e-Cooking",
+    "Article 6.4 Carbon Markets",
+    "Levelized Cost of Cooking",
+    "Gender Time Dividend",
+    "Energy Access Economics"
+  ],
+  "method": "Formal welfare-economic modeling of Private vs. Social Net Present Value and the Stacking Penalty, combined with empirical global epidemiological and macroeconomic synthesis (WHO, IEA, ESMAP/World Bank, MECS, UNFCCC Article 6.4), comparative techno-economic Levelized Cost of Cooking (LCOC) analysis, cross-country policy evaluation (India PMUY, Indonesia Zero Kero, Kenya multi-pathway ecosystem, institutional solar kitchens), and a 10-term standardized subfield glossary.",
+  "contents": [
+    "Abstract, Monograph Overview & Table of Contents",
+    "Overview & Six Foundational Pillars of Clean Cooking Economics",
+    "Section 1: Defining and Establishing Clean Cooking Economics",
+    "Section 2: Global Empirical Landscape and the Persistent Access Deficit",
+    "Section 3: Theoretical Foundations: Private Cost vs. Social Return Divergence",
+    "Section 4: Quantifying Social Returns: Health, Gender, Climate & Macro Gains",
+    "Section 5: Techno-Economic Analysis of Clean Cooking Pathways & Last-Mile Supply Chains",
+    "Section 6: Financing Architectures, Capital Mobilization & High-Integrity Carbon Markets",
+    "Section 7: Empirical Country Case Studies: India, Indonesia, Kenya & Institutional Kitchens",
+    "Section 8: Policy Architecture, Governance Integration & Regulatory Standards",
+    "Section 9: Research Agenda, Methodological Frontiers & Standardized Analytical Glossary",
+    "Section 10: Concluding Synthesis and Comprehensive References"
+  ],
+  "backmatter": [
+    "Standardized Analytical Glossary of Clean Cooking Economics (Edition 1.0)",
+    "Comprehensive References"
+  ],
+  "doi": "10.5281/zenodo.24883649",
+  "license": "CC BY 4.0"
+}
