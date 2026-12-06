@@ -1,0 +1,59 @@
+{
+  "slug": "ai-development-economics",
+  "title": "AI Development Economics",
+  "subtitle": "The Economic Study of the Development, Deployment, Accessibility, and Productive Integration of Artificial Intelligence as a Driver of Economic Growth, Structural Transformation, Productivity Improvements, Technological Convergence, and Human Development Across Different Stages of Economic Development",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-06",
+  "language": "en",
+  "pdf": "ai-development-economics.pdf",
+  "pages": 27,
+  "dek": "A 27-page monograph establishing AI Development Economics—analyzing how 'Small AI', Digital Public Infrastructure (DPI), and the 'Adopt, Adapt, Advance' playbook can alleviate cognitive scarcity across 6.8 billion people in emerging and developing economies while avoiding >2x productivity divergence.",
+  "topics": [
+    "AI Development Economics",
+    "Artificial Intelligence",
+    "Digital Public Infrastructure",
+    "Development Economics"
+  ],
+  "abstract": [
+    "Artificial intelligence (AI) represents the defining general-purpose technology (GPT) of the twenty-first century, yet most economic research and capital allocation remain anchored in the institutional realities of high-income economies. AI Development Economics corrects this asymmetry as the systematic economic study of how the development, deployment, accessibility, and productive integration of artificial intelligence drive economic growth, structural transformation, productivity improvements, technological convergence, and human development across all stages of economic development—with particular rigor devoted to the 6.8 billion people living in emerging and developing economies.",
+    "The empirical record through late 2026 reveals a sharp paradox. While cross-border access lags have collapsed from ~80 years for steam power and ~40 years for electricity to ~2–5 years for mobile-delivered AI, the World Bank projects that AI's productivity gains will be more than twice as large in advanced economies as in developing nations under current readiness trajectories, while UNCTAD documents that roughly 100 firms control the bulk of global AI research, patents, and compute.",
+    "Across eight chapters, five analytical figures, and seven comparative tables, this monograph synthesizes the macro-productivity debate (Acemoglu vs. IMF vs. Goldman Sachs and 2026 NBER micro-surveys), cross-country labor exposure and the 'Zero-Support Baseline' principle, field case studies of 'Small AI' across Kenya, India, Sierra Leone, and Sub-Saharan Africa, 'data deserts' and Digital Public Infrastructure (DPI), upstream server-rack value capture (68% after-tax profit; 82% top-4 suppliers vs. 4.3% assembly labor), and the stage-specific 'Adopt, Adapt, Advance' policy playbook and 2035 convergence scenarios."
+  ],
+  "findings": [
+    "While 60% of jobs in advanced economies face high AI exposure (33% at displacement risk), only 26% of jobs in low-income countries are directly exposed, and 16.2% of jobs in developing economies can be meaningfully complemented by AI (nearly matching 18.7% in high-income nations) because AI alleviates cognitive scarcity against a zero-support baseline rather than displacing existing specialists (IMF SDN; World Bank WDR 2026).",
+    "Lightweight 'Small AI' tools delivered via smartphones, SMS, or WhatsApp—such as court backlog tools in Kenya, localized monsoon forecasting in India, acoustic tuberculosis cough-screening apps, and WhatsApp teacher assistants in Sierra Leone—deliver immediate human-development returns after a >90% three-year collapse in compact-model inference costs.",
+    "Ten-year macroeconomic AI forecasts span an order of magnitude—from Daron Acemoglu's +0.7% US TFP / +1.1%–1.8% GDP estimate to the IMF's +3.5%–4.0% and Goldman Sachs's +7% ($7T) global GDP projection—while 2026 NBER microdata show productivity hinges on deep organizational integration rather than raw adoption, leaving advanced economies poised for >2x larger gains without complementary investments.",
+    "Value capture in AI hardware is severely concentrated upstream: in an advanced AI server rack, 68.0% of value added accrues to after-tax profit and 82% is captured by just four supplier groups, whereas production and assembly workers receive 4.3%—making 'calibrated interdependence' and downstream service productivity superior to costly full AI autarky (UNCTAD TDR, 2026).",
+    "Fewer than one-third of developing nations (and only 12% of LDCs) have a national AI strategy amid a $4.3 trillion annual SDG financing gap, making disciplined 'Adopt → Adapt → Advance' sequencing—pairing Small AI and open-weight local-language adaptation with reliable electricity, DPI, and South-South cooperation—essential to achieve inclusive convergence through 2035."
+  ],
+  "keywords": [
+    "AI Development Economics",
+    "Small AI",
+    "General-Purpose Technologies",
+    "Digital Public Infrastructure",
+    "Adopt Adapt Advance",
+    "IMF AI Preparedness Index",
+    "AI Value Chains",
+    "Cognitive Scarcity Alleviation",
+    "Data Deserts",
+    "Economic Convergence"
+  ],
+  "method": "Comprehensive theoretical, empirical, and policy synthesis spanning eight chapters, five analytical figures, and seven structured tables. Synthesizes World Bank WDR 2026, IMF Annual Report 2026 and AIPI (174 economies), UNCTAD Trade and Development Report 2026, 2026 NBER micro-diffusion studies (BTOS AI Supplement, Campos 2026, Forecasting Consortium), Stanford GSB/HAI field evaluations, and three macroeconomic AI convergence scenarios through 2035.",
+  "contents": [
+    "Executive Summary",
+    "Chapter 1: Foundations of AI Development Economics",
+    "Chapter 2: Macroeconomic Dynamics, Productivity, and the Growth Debate",
+    "Chapter 3: Structural Transformation and Global Labor Markets",
+    "Chapter 4: Small AI, Local Adaptation, and Human Development",
+    "Chapter 5: Diffusion Gaps, 'Data Deserts,' and Complementary Infrastructure",
+    "Chapter 6: Global Value Chains, Value Capture, and Geoeconomics",
+    "Chapter 7: Policy Architecture — The 'Adopt, Adapt, Advance' Playbook",
+    "Chapter 8: Strategic Roadmap & Future Research Agenda for H Heuristics"
+  ],
+  "backmatter": [
+    "References & Selected Bibliography"
+  ],
+  "license": "CC BY 4.0"
+}
