@@ -1,0 +1,59 @@
+{
+  "slug": "technological-diffusion-as-a-driver-of-global-economic-convergence",
+  "title": "Technological Diffusion as a Driver of Global Economic Convergence",
+  "subtitle": "The Relationship Between Innovation Accessibility, Absorptive Capacity, and Long-Term Productivity Growth",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-07",
+  "language": "en",
+  "pdf": "technological-diffusion-as-a-driver-of-global-economic-convergence.pdf",
+  "pages": 34,
+  "dek": "A 34-page analytical monograph examining how technological diffusion narrows global productivity gaps through the multiplicative interaction of Innovation Accessibility, Absorptive Capacity, and Long-Term Productivity Growth—benchmarked against WIPO GII 2026, ITU 2026, UNCTAD TIR 2025, and IMF WEO 2026.",
+  "topics": [
+    "Technological Diffusion",
+    "Global Economic Convergence",
+    "Absorptive Capacity",
+    "Productivity Growth"
+  ],
+  "abstract": [
+    "Over the past two centuries, the global distribution of income and living standards has been shaped as profoundly by the geography of technological diffusion as by the geography of invention itself. With global growth projected at roughly 3.1%–3.3% in 2026 (IMF) and aggregate convergence slowing since the mid-2010s, this monograph investigates why some latecomer economies achieve rapid, sustained productivity catch-up while others stall in prolonged middle-income stagnation or diverge from the global frontier.",
+    "Structured across eight chapters, six analytical figures, and seven comparative tables, the report formalizes a multiplicative three-mechanism architecture linking Innovation Accessibility (extensive margin), Absorptive Capacity (intensive margin), and Long-Term Productivity Growth. Drawing on 2025–2026 empirical datasets (WIPO Global Innovation Index 2026, ITU Facts and Figures 2026, UNCTAD Technology and Innovation Report 2025, IMF WEO October 2026, Penn World Table, and CHAT), it examines global connectivity and deep-science financing divides, the 'dual face' of domestic R&D, firm-level managerial capital, and frontier general-purpose technologies including artificial intelligence and clean energy.",
+    "Testing this framework across seven comparative country trajectories—Republic of Korea, Singapore, China, India, Vietnam, Brazil, and Kenya—the study concludes with a stage-differentiated policy matrix and multilateral cooperation roadmap covering affordable broadband and power, interoperable Digital Public Infrastructure, applied SME extension centers, Series B/C commercialization finance, and shared regional AI compute commons."
+  ],
+  "findings": [
+    "Historical CHAT evidence reveals a striking 'Diffusion Paradox': while extensive-margin adoption lags collapsed from ~50–70 years for 19th-century steam and rail to 24–36 months for generative AI, intensive-margin utilization gaps have widened—accounting for roughly 70%–80% of cross-country per-capita income divergence over the past two centuries (Comin & Mestieri, 2018).",
+    "Global internet adoption reached 6.3 billion people (76%) in 2026, yet 2.0 billion remain offline, African penetration hovers near 41% (vs. >90% in Europe), and fixed broadband in low-income countries still exceeds 26% of monthly GNI per capita—over 13× the UN's 2% affordability target (ITU, 2026).",
+    "Over 30,000 deep-science startups funded since 2000 have reached a combined valuation of $7.6 trillion (+23% vs. 2024), with post-2020 venture creation growing fastest in Central & Southern Asia (+118%, led by India), Latin America & the Caribbean (+71%), and Sub-Saharan Africa (+65%)—yet the U.S. (12,752), China (3,466), and UK (2,133) hold >60% of firms, AI absorbs >50% of global VC, and emerging markets face a sharp Series B/C 'scale-up valley of death' (WIPO GII, 2026).",
+    "Between 1990 and 2026, PPP-adjusted labor productivity relative to the U.S. frontier surged in East Asian frontier convergers (~42% to ~83%), Emerging Europe (~34% to ~66%), Developing East Asia (~9% to ~44%), and South Asia (~7% to ~22%), while stagnating in Sub-Saharan Africa (~11% to ~11%) and retreating in Latin America & the Caribbean (~33% to ~28%); firm-level evidence shows high-performing adopters invest $3–$5 in complementary organizational redesign and training per $1 of digital hardware/software.",
+    "AI could affect roughly 40% of jobs worldwide (~60% in advanced economies, UNCTAD 2025), while East Asian clusters occupy six of the world's top ten science and technology clusters in WIPO GII 2026 (led by Shenzhen–Hong Kong–Guangzhou #1, Tokyo–Yokohama #2, and San Jose–San Francisco #3); structured management practices account for 25%–30% of cross-country TFP differences and resource misallocation depresses developing-economy manufacturing TFP by 30%–50%."
+  ],
+  "keywords": [
+    "Technological Diffusion",
+    "Global Economic Convergence",
+    "Innovation Accessibility",
+    "Absorptive Capacity",
+    "Intensive Margin",
+    "Total Factor Productivity",
+    "Deep-Science Startups",
+    "Artificial Intelligence",
+    "Digital Public Infrastructure",
+    "Industrial Clusters"
+  ],
+  "method": "Multidisciplinary mixed-methods analysis integrating endogenous growth, social capability, Schumpeterian distance-to-frontier, and intensive-margin diffusion models with late-2026 empirical datasets—WIPO Global Innovation Index 2026 (139 economies, top 100 clusters, 30,000+ deep-science startups), ITU Facts and Figures 2026, UNCTAD Technology and Innovation Report 2025, IMF WEO (October 2026), Penn World Table, and the CHAT historical adoption dataset—paired with seven comparative national case studies.",
+  "contents": [
+    "Executive Summary",
+    "Chapter 1: Introduction and Conceptual Framework",
+    "Chapter 2: Theoretical Foundations of Technological Diffusion and Convergence",
+    "Chapter 3: Mechanism I: Innovation Accessibility",
+    "Chapter 4: Mechanism II: Absorptive Capacity",
+    "Chapter 5: Mechanism III: Long-Term Productivity Growth and Structural Upgrading",
+    "Chapter 6: Frontier Technologies, Artificial Intelligence, and the New Convergence Landscape",
+    "Chapter 7: Comparative Country and Regional Case Studies",
+    "Chapter 8: Strategic Policy Framework and Actionable Roadmap"
+  ],
+  "backmatter": [
+    "References and Bibliography"
+  ],
+  "license": "CC BY 4.0"
+}
