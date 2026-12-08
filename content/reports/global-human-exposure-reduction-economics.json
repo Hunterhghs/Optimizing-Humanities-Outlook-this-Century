@@ -1,0 +1,61 @@
+{
+  "slug": "global-human-exposure-reduction-economics",
+  "title": "Global Human Exposure Reduction Economics",
+  "subtitle": "Assessing the Development Pathways Through Which Clean Air, Safe Water, Cooling, Disease Prevention, and Infrastructure Improve Human Survivability",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-08",
+  "language": "en",
+  "pdf": "global-human-exposure-reduction-economics.pdf",
+  "pages": 29,
+  "dek": "A 29-page H Heuristics systems assessment formalizing Global Human Exposure Reduction Economics across five survivability pillars—clean air, safe WASH, cooling, disease prevention, and resilient infrastructure—quantifying empirical benefit-cost ratios from 3:1 to 52:1 and a 2026–2040 policy roadmap.",
+  "topics": [
+    "Human Survivability",
+    "Exposure Reduction Economics",
+    "Public Health & WASH",
+    "Resilient Infrastructure"
+  ],
+  "abstract": [
+    "Human survivability is conventionally framed around clinical medicine, hospital capacity, and acute disaster relief—downstream interventions that treat symptoms while leaving hazardous everyday living environments intact. This report advances Global Human Exposure Reduction Economics, a systems-level paradigm grounded in the proposed H Heuristics research framework demonstrating that the largest, most cost-effective, and most equitable gains in human longevity and productivity arise from sustained structural reductions in everyday exposure to five foundational hazard domains: polluted air, unsafe water and sanitation (WASH), extreme thermal stress, preventable infectious diseases, and fragile built infrastructure.",
+    "Drawing on 2023–2026 empirical baselines from WHO, IHME GBD, HEI State of Global Air, World Bank Lifelines, Lancet Countdown, Gavi, Clean Air Fund, and SEforALL across ten chapters, six analytical figures, and six reference tables, the study formalizes a five-dimensional survivability production function capturing non-linear compounding multi-hazard mortality synergies. It documents how over 10 million preventable premature deaths and multi-trillion-dollar economic losses concentrate in low- and middle-income countries where protective deficits stack upon one another.",
+    "Comparing empirical benefit-cost ratios across all five pillars (from 3.0:1–6.0:1 for resilient lifelines to 21:1–52:1 for routine childhood immunization), diagnosing severe 58%–82% financing gaps amid 2025 ODA contractions, and mapping high-synergy cross-pillar bundles, the report concludes with a blended-finance architecture (Pigouvian health taxes, debt-for-survivability swaps, first-loss guarantees, and AMCs) and a phased 2026–2040 implementation agenda."
+  ],
+  "findings": [
+    "Preventable everyday exposures impose a massive human and macroeconomic toll: air pollution causes 7.9 million premature deaths annually (4.9M ambient PM2.5, 2.8M household air pollution, 470K ozone; ~5% of global GDP / ~$5.4T drag), unsafe WASH causes ~1.4M deaths (~$260B/yr; 2.1B lack safely managed water), extreme heat causes ~546,000 deaths/yr (+23% rate since the 1990s) and erased 640B labor hours ($1.09T output loss + $261B elder mortality in 2024), malaria inflicts 282M cases and 610,000 deaths/yr, and fragile lifelines cost LMICs $390B–$520B/yr.",
+    "Every exposure-reduction pillar clears standard public investment hurdles by wide margins: routine childhood immunization yields 21:1 (cost-of-illness) to 52:1 (full-income) BCRs (with Gavi-supported programs averting >23M deaths and generating >$308B in economic benefits since 2000), malaria prevention yields 12:1–28:1, clean cooking 6:1–15:1, ambient PM2.5 abatement 5:1–14:1, passive cooling and urban canopy 4.5:1–11:1, safely managed WASH 4.3:1–6.8:1, and resilient infrastructure 3:1–6:1 (+3% upfront capex delivering a $4.2T net LMIC lifecycle benefit).",
+    "Protective resource inequality is stark and widening: >90% of air pollution deaths and 94% of malaria cases occur in LMICs; 3.6 billion heat-exposed people lack cooling (AC penetration ~5% in Sub-Saharan Africa and ~24% in India vs. >85% in the U.S., Japan, and South Korea), and by 2050 ≥80% of the richest decile will have AC versus just 2%–23% of the poorest decile without intervention.",
+    "Cross-pillar bundling multiplies survivability returns: clean cooking eliminates 2.8M HAP deaths/yr while cutting ambient PM2.5 up to 20%, solar cold chains (71,000+ units via Gavi CCEOP) strengthen both vaccine delivery and thermal resilience, urban green-blue corridors cut heat 2°C–4°C while reducing PM2.5 and flood-borne sewage, and point-of-collection rural water chlorination costs under $0.50 per person annually.",
+    "Financing covers only 18%–42% of target requirements across core domains ($28.7B vs. $120B+ for LMIC air quality, with 89% delivered as debt; $3.9B vs. $9.3B for malaria amid a 21% ODA drop in 2024–2025; $55B vs. $140B for WASH; $12B vs. $65B for clean cooling), requiring Pigouvian health taxes, debt-for-survivability swaps, concessional first-loss guarantees, and Advance Market Commitments."
+  ],
+  "keywords": [
+    "Global Human Exposure Reduction Economics",
+    "Human Survivability",
+    "Clean Air Economics",
+    "WASH Economics",
+    "Thermal Stress & Cooling",
+    "Immunization & Vector Control",
+    "Resilient Infrastructure",
+    "Multi-Hazard Exposure",
+    "Benefit-Cost Ratio",
+    "Debt-for-Survivability Swaps"
+  ],
+  "method": "Systems-level development and survivability economics framework formalizing a five-dimensional survivability production function S(i,t) with compounding multi-hazard interaction terms (γ_kj > 0) and Marginal Survivability-Adjusted Return (MSAR) allocation rules. Integrates Value of a Statistical Life (VSL), DALYs, and full-income accounting across 2023–2026 primary datasets from HEI/IHME State of Global Air 2025, WHO/UNICEF JMP 2025, WHO World Malaria Report 2025 & Drinking-Water 2026, Lancet Countdown 2025–2026, Gavi 2026, Clean Air Fund 2026, SEforALL 2025, and World Bank Lifelines.",
+  "contents": [
+    "Executive Summary: Core Premise, Global Burden Synthesis, and Strategic Findings",
+    "Chapter 1: Conceptual Framework — The Economics of Everyday Exposure Reduction & H Heuristics",
+    "Chapter 2: Global Exposure Landscape & Compounding Risk Geography",
+    "Chapter 3: Pillar I: Clean Air Economics (Ambient PM2.5, Household Air Pollution & Ozone)",
+    "Chapter 4: Pillar II: Safe Water, Sanitation, and Hygiene (WASH) Economics",
+    "Chapter 5: Pillar III: Cooling, Thermal Stress, and Heat Resilience Economics",
+    "Chapter 6: Pillar IV: Disease Prevention, Immunization, and Vector Control Economics",
+    "Chapter 7: Pillar V: Resilient Infrastructure, Housing, and the Built Environment",
+    "Chapter 8: Cross-Pillar Synergies, Systems Integration, and Comparative Benefit-Cost Economics",
+    "Chapter 9: Financing Architecture, Governance, and Institutional Pathways",
+    "Chapter 10: Strategic Policy Roadmap & H Heuristics Implementation Agenda (2026–2040)"
+  ],
+  "backmatter": [
+    "References & Primary Empirical Sources"
+  ],
+  "license": "CC BY 4.0"
+}
