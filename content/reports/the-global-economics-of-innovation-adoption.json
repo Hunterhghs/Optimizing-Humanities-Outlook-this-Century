@@ -1,0 +1,60 @@
+{
+  "slug": "the-global-economics-of-innovation-adoption",
+  "title": "The Global Economics of Innovation Adoption",
+  "subtitle": "Understanding the Mechanisms Through Which Emerging Technologies Generate Productivity Gains Across Countries and Industries",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-07",
+  "language": "en",
+  "pdf": "the-global-economics-of-innovation-adoption.pdf",
+  "pages": 26,
+  "dek": "A 26-page macroeconomic and industrial policy analysis examining how emerging technologies—AI, industrial robotics, digital infrastructure, FinTech, and clean energy—translate into Total Factor Productivity gains through national absorption capacity, the Productivity J-Curve, and cross-sector spillovers.",
+  "topics": [
+    "Innovation Adoption",
+    "Technology Diffusion",
+    "Productivity Growth",
+    "Economic Convergence"
+  ],
+  "abstract": [
+    "Despite record global research and development expenditure reaching USD 2.87 trillion (2015 PPP, ~2.0% of global GDP) in 2024, aggregate multifactor productivity growth across advanced economies has remained subdued while cross-country and frontier-to-laggard firm performance gaps have widened sharply. This report investigates the macroeconomic, institutional, and sectoral mechanisms through which emerging general-purpose and domain-specific technologies are adopted, absorbed, and translated into measurable productivity improvements across countries and industries.",
+    "Drawing on 2024–2026 empirical datasets from the OECD, IMF, World Bank, WIPO, IFR, ITU, and IEA across nine chapters, five figures, and eight structured tables, the study demonstrates that global economic divergence over the coming decade will be governed less by where frontier inventions originate than by national differences in economic absorption capacity—an O-ring ecosystem spanning capital depth, physical and digital infrastructure, institutional agility, human capital and management quality, industrial readiness, and trade openness. It evaluates productivity transmission across artificial intelligence, industrial robotics, digital public infrastructure and FinTech, and clean energy systems.",
+    "Synthesizing these dynamics into three 2026–2035 global convergence scenarios—Broad-Based Accelerated Convergence, Bifurcated Frontier Divergence, and Fragmented & Politicized Diffusion—the report outlines a tiered national policy playbook shifting public strategy from invention-centric subsidies toward SME diffusion, open interoperable DPI, synchronized grid-and-compute planning, and continuous workforce transition systems."
+  ],
+  "findings": [
+    "Global R&D expenditure rose to USD 2.87 trillion in 2024 (2015 PPP, ~2.0% of global GDP, nearly triple 2000 levels), with Asia's share nearly doubling from ~23% to 45% (WIPO, 2025); yet OECD labour productivity diverged sharply in 2024 (+1.2% OECD average, +2.2% U.S., +0.2% EU rebounding to +1.4% in 2025E, with contractions in Germany -0.4%, UK -0.7%, Japan -1.3%, and Italy -1.4%).",
+    "AI-related technology investments added an estimated +0.5 percentage points to U.S. GDP growth in 2025 (IMF, 2026), and controlled field experiments document 15%–55% reductions in task completion time for scoped cognitive workflows (30%–50% faster software development cycles), though realizing firm-wide TFP gains requires traversing the Productivity J-Curve via data governance, workflow redesign, and management modernization (which explains 20%–30% of cross-country TFP differences).",
+    "Global industrial robot installations reached 542,076 units in 2024 (4.66 million operational stock; projected >700,000/yr by 2028), with extreme geographic concentration: the top 5 markets account for 80% of installations, Asia absorbs 74%, and China alone represents 54% of new installations and 43% of global operational stock (2.03 million units, IFR 2025).",
+    "While 5.8 billion+ people (71%) are online globally, structural quality divides persist: 5G covers 84% of high-income populations vs. 4% in low-income countries, high-income mobile users consume nearly 8× more mobile data per capita, and broadband remains unaffordable in ~60% of low- and middle-income countries (ITU, 2025); interoperable DPI and FinTech (UPI, Pix, M-Pesa) slash KYC onboarding costs by >80% and unlock cash-flow SME credit.",
+    "Global energy investment reached USD 3.3 trillion in 2025E with USD 2.2 trillion flowing to clean energy—precisely double the USD 1.1 trillion in fossil fuels (IEA, 2025)—as utility solar PV costs fell 85%–90% and lithium-ion battery packs nearly 90%; under Broad-Based Accelerated Convergence (2026–2035), global TFP rises +0.8–1.2 pp/yr above the 2010s trend, whereas Fragmented & Politicized Diffusion suppresses global TFP gains by 30%–50%."
+  ],
+  "keywords": [
+    "Innovation Adoption",
+    "Technology Diffusion",
+    "Absorption Capacity",
+    "Productivity J-Curve",
+    "Artificial Intelligence",
+    "Industrial Robotics",
+    "Digital Public Infrastructure",
+    "Clean Energy Investment",
+    "Total Factor Productivity",
+    "Economic Convergence"
+  ],
+  "method": "Macroeconomic and sectoral synthesis of 2000–2026 empirical datasets from WIPO Global Innovation Index (2025), OECD Compendium of Productivity Indicators (2026), IMF Annual Report (2026), World Bank Global Economic Prospects (2026), IFR World Robotics (2025), ITU Facts and Figures (2025), and IEA World Energy Investment (2025). Combines endogenous growth, GPT Productivity J-Curve, intensive-margin diffusion, and six-pillar absorption-capacity diagnostics with 2026–2035 convergence scenario analysis.",
+  "contents": [
+    "Executive Summary: Core Thesis, Empirical Benchmarks, and Key Takeaways",
+    "Chapter 1: Theoretical Foundations of Technology Diffusion and Economic Productivity",
+    "Chapter 2: Macroeconomic Dynamics: Innovation, R&D Intensity, and Global Productivity Divergence",
+    "Chapter 3: Structural Determinants of Economic Absorption Capacity",
+    "Chapter 4: Artificial Intelligence and Cognitive Automation: Mechanisms of Productivity Transmission",
+    "Chapter 5: Industrial Automation, Robotics, and Advanced Manufacturing",
+    "Chapter 6: Digital Infrastructure, Connectivity Divides, and Financial Technology",
+    "Chapter 7: Clean Energy Technologies, Electrification, and Green Productivity",
+    "Chapter 8: Cross-Sector Productivity Spillovers and Global Economic Convergence",
+    "Chapter 9: Strategic Policy Frameworks and Institutional Roadmaps"
+  ],
+  "backmatter": [
+    "References: Empirical Data Sources & Academic Literature"
+  ],
+  "license": "CC BY 4.0"
+}
