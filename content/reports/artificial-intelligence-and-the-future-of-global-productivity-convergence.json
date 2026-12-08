@@ -1,0 +1,59 @@
+{
+  "slug": "artificial-intelligence-and-the-future-of-global-productivity-convergence",
+  "title": "Artificial Intelligence and the Future of Global Productivity Convergence",
+  "subtitle": "Assessing the Distribution of AI-Driven Economic Gains Across Advanced, Emerging, and Developing Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-07",
+  "language": "en",
+  "pdf": "artificial-intelligence-and-the-future-of-global-productivity-convergence.pdf",
+  "pages": 31,
+  "dek": "A 31-page macroeconomic and technology-policy report assessing whether AI widens or narrows global productivity gaps across 165 economies—synthesizing IMF AIPI, World Bank Four Cs, BIS, ILO, and UNDP benchmarks across seven transmission mechanisms and three 2025–2040 convergence scenarios.",
+  "topics": [
+    "Artificial Intelligence",
+    "Productivity Convergence",
+    "Digital Infrastructure",
+    "Global Development Policy"
+  ],
+  "abstract": [
+    "The rapid maturation of foundation models, multimodal reasoning systems, and domain-specific machine learning marks the most consequential general-purpose technological transition since electrification and the commercial internet. Synthesizing empirical evidence through late 2026 from the IMF, World Bank, BIS, ILO, UNDP, and leading macroeconomic studies, this report evaluates whether artificial intelligence will reinforce existing productivity advantages among advanced economies or enable emerging market and developing economies (EMDEs) to compress decades of technological catch-up.",
+    "Across eight chapters, five analytical figures, and seven comparative tables, the study finds that under current trajectories AI is acting as a near-term engine of divergence—with high-income countries controlling 77% of co-location data center capacity, 97% of Top-500 HPC computing capacity, and ~50× higher per-user AI platform usage than low-income countries—exposing developing nations to a 'disruption without dividend' trap. Yet because GPT productivity gains unfold along a gradual J-Curve, EMDEs possess a decisive five-to-seven-year policy window to build absorptive readiness across the World Bank's Four Cs (Connectivity, Compute, Context, and Competency) and seven AI transmission mechanisms.",
+    "Evaluating sectoral pathways across agriculture, manufacturing, tradable IT-BPO services, healthcare, education, and public administration, the report models three 2025–2040 scenarios—The Next Great Divergence (EMDE relative productivity regressing from 28% to 22.5%), Bifurcated Convergence (36.0%), and Inclusive Global Convergence (45.2%)—and details a phased domestic and multilateral policy roadmap anchored in open-weight models, Digital Public Infrastructure, regional compute hubs, and labor-augmenting skill compression."
+  ],
+  "findings": [
+    "Near-term divergence is already measurable: AI-related technology investments added an estimated +0.5 percentage points to U.S. GDP growth in 2025 (IMF, 2026), and BIS (December 2025) analysis across 56 economies and 16 industries confirms disproportionately larger short-run value-added gains in advanced economies with high IMF AI Preparedness Index (AIPI) scores (G7 avg. 0.72, Singapore 0.80, U.S. 0.77 vs. global median 0.47 and LIC avg. 0.32).",
+    "Extreme concentration defines the global AI stack: high-income countries hold 77% of global co-location data center capacity (MW), 97% of Top-500 HPC computing capacity, and 91% of secure internet servers (vs. <0.1% data center capacity and <5% basic digital skills in LICs, World Bank 2025–2026), while per-user ChatGPT visits are ~50× higher in high-income countries than in low-income countries.",
+    "Credible 10-year macroeconomic forecasts diverge by more than an order of magnitude—from Acemoglu's +0.66% TFP (+0.93%–1.56% GDP) to Aghion & Bunel's +6.8% TFP, Goldman Sachs' +7.0% global GDP (~$7T), and McKinsey's >+15% cumulative range—while task-level experiments show generative AI delivers 14%–35% productivity gains (34% among novice customer-support agents), making labor-augmenting skill compression a powerful convergence lever.",
+    "Across three 2025–2040 scenarios for EMDE labor productivity relative to the advanced-economy frontier (starting at ~28% in 2025), The Next Great Divergence pulls EMDEs down to 22.5%, Bifurcated Convergence lifts aggregate EMDEs to 36.0% while leaving 60–70 LICs behind, and Inclusive Global Convergence—driven by open-weight models, DPI, and coordinated Four Cs investments—raises EMDE relative productivity to 45.2% while AI-modernized tax systems add 2%–4% of GDP in fiscal revenues.",
+    "Physical and institutional bottlenecks govern diffusion: a single generative AI query uses ~25× the electricity of a standard web search and server cooling evaporates ~0.5 L of water per 29–50 queries; escaping the 'disruption without dividend' trap requires shifting policy from prestige GPU megaprojects to no-regret Four Cs foundations, interoperable DPI, localized multilingual datasets, and a multilateral Global Compute Credit Facility."
+  ],
+  "keywords": [
+    "Artificial Intelligence",
+    "Global Productivity Convergence",
+    "IMF AI Preparedness Index",
+    "World Bank Four Cs",
+    "Skill Compression",
+    "Productivity J-Curve",
+    "Digital Public Infrastructure",
+    "Open-Weight Models",
+    "Compute Concentration",
+    "Disruption Without Dividend"
+  ],
+  "method": "Synthesizes cross-country empirical benchmarks through late 2026—including the IMF AI Preparedness Index (165 economies), World Bank Digital Progress and Trends Report 2025 and 2026 AI Atlas (Four Cs framework), BIS Working Paper 1321 (56 economies, 16 industries), ILO (2025–2026), UNDP (2025), and comparative 10-year macroeconomic models (Acemoglu, Aghion & Bunel, IMF, Goldman Sachs, McKinsey, Korinek & Suh)—paired with a seven-mechanism transmission taxonomy, four country archetypes, and 2025–2040 scenario modeling.",
+  "contents": [
+    "Executive Summary: Core Findings, Central Research Verdict, and Strategic Imperatives",
+    "Chapter 1: Introduction and Theoretical Foundations of Productivity Convergence",
+    "Chapter 2: Macroeconomic Evidence and Divergent Forecasts of AI Productivity Gains",
+    "Chapter 3: Mechanisms of AI-Driven Productivity Transmission",
+    "Chapter 4: The Global AI Divide: Structural Asymmetries Across Economy Tiers",
+    "Chapter 5: Sectoral Pathways and Comparative Development Archetypes",
+    "Chapter 6: Scenario Analysis: Convergence vs. 'The Next Great Divergence' (2025–2040)",
+    "Chapter 7: Policy Architecture and Strategic Roadmap for Inclusive Convergence",
+    "Chapter 8: Conclusion and References"
+  ],
+  "backmatter": [
+    "References"
+  ],
+  "license": "CC BY 4.0"
+}
