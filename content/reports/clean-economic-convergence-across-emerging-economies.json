@@ -1,0 +1,60 @@
+{
+  "slug": "clean-economic-convergence-across-emerging-economies",
+  "title": "Clean Economic Convergence Across Emerging Economies",
+  "subtitle": "The Economic, Technological, and Infrastructural Foundations of Sustainable Global Development",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-07",
+  "language": "en",
+  "pdf": "clean-economic-convergence-across-emerging-economies.pdf",
+  "pages": 28,
+  "dek": "A 28-page macroeconomic and policy monograph evaluating Clean Economic Convergence across 115 emerging and developing economies (2026–2050)—quantifying a $61.5T central cumulative GDP dividend (+1.4 to +2.2 pp/yr growth lift), 55%–68% carbon intensity reduction, and 400–650 bps multilateral WACC compression.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Emerging Economies",
+    "Green Industrial Policy",
+    "Development Finance"
+  ],
+  "abstract": [
+    "Emerging market and developing economies (EMDEs) account for roughly two-thirds of the global population, generate over 80 percent of projected global energy demand growth through 2050, and represent the decisive arena for both poverty eradication and climate stabilization. Yet traditional pathways of economic catch-up face simultaneous structural headwinds: premature deindustrialization, sovereign debt distress, volatile fossil-fuel import bills, and intensifying physical climate shocks. This report advances and empirically evaluates Clean Economic Convergence—the progressive narrowing of income, productivity, and living-standards disparities between advanced and developing economies through clean technology diffusion, sustainable structural transformation, resilient infrastructure, and institutional modernization.",
+    "Across nine chapters, four analytical figures, and seven structured tables spanning a 2000–2025 empirical baseline and 2026–2050 macroeconomic simulations across 115 EMDEs, the report operationalizes a Five-Pillar Clean Economic Convergence Architecture: ultra-low-cost clean power and grid integration, technological diffusion and absorptive capacity, green-complexity industrial policy, multilateral WACC compression (400–650 bps), and institutional modernization including Development-Adjusted ESG (D-ESG) alignment and Just Transition compacts.",
+    "The study demonstrates that Clean Economic Convergence outperforms both Stalled-Convergence Business-as-Usual and Fossil-Legacy Catch-Up by wide margins, profiles regional convergence archetypes across Asia (India, Vietnam, Indonesia), Latin America (Brazil, Chile), MENA (Morocco), and Sub-Saharan Africa (Kenya), and provides a phased 2026–2050 multi-stakeholder implementation roadmap."
+  ],
+  "findings": [
+    "Integrated macroeconomic modeling across 115 EMDEs (2026–2050) shows Clean Economic Convergence yields a cumulative EMDE GDP dividend of USD 45T–$78T (central estimate: USD 61.5T in constant 2025 USD; 3% real NPV of USD 36.4T) and +1.4 to +2.2 pp/yr real per-capita GDP growth vs. Stalled BAU—outperforming Fossil-Legacy Catch-Up (USD 28.4T) by USD 33.1 trillion while cutting carbon intensity by 55%–68% vs. BAU.",
+    "Global weighted-average LCOE fell 89% for utility-scale solar PV (to USD 44/MWh in 2025) and 69% for onshore wind (to USD 33/MWh) since 2010, with 91% of newly commissioned renewables outcompeting fossil alternatives and firm solar-plus-storage reaching USD 54–$82/MWh in high-resource EMDEs (IRENA, 2025–2026).",
+    "Financing costs—not technology—are the binding constraint: EMDEs outside China house two-thirds of humanity yet receive ~15% of global clean energy capital (USD 2.2T in 2026) and face 10%–16% utility-scale solar WACC vs. 5.5%–6.0% in advanced economies; compressing EMDE WACC by 100 bps saves USD 150B/yr, while a programmatic multilateral de-risking package (PRGs, FX hedging, PPA escrow, first-loss tranches) compresses WACC by 400–650 bps with 5x–8x private leverage.",
+    "Historical WDI data (2000–2025) show every rapid converger sustaining >4.5%/yr real per-capita GDP growth maintained gross capital formation above 28% of GDP and deep tradable manufacturing (China 40.5% / 24.7%, Vietnam 30.8% / 24.5%, Bangladesh 28.5% / 22.4%); moving from raw-ore exports to processed low-carbon intermediates multiplies domestic value capture 3x–8x.",
+    "Global grid investment is reaching ~USD 550B and battery storage >USD 100B in 2026 (IEA), while closing the universal energy access deficit (775M lacking electricity; 2.4B lacking clean cooking) requires ~USD 45B/yr (<2% of global clean energy outlays) alongside USD 2.2T–$2.8T/yr in total EMDE clean infrastructure investment by the early 2030s."
+  ],
+  "keywords": [
+    "Clean Economic Convergence",
+    "Emerging Economies",
+    "WACC Compression",
+    "Green Industrial Policy",
+    "Development-Adjusted ESG",
+    "Structural Transformation",
+    "Grid Modernization",
+    "Blended Finance",
+    "Energy Access",
+    "Just Transition"
+  ],
+  "method": "Empirical baseline analysis (2000–2025 WDI/IMF WEO) and 25-year macroeconomic scenario simulation (2026–2050) across 115 EMDEs contrasting Stalled-Convergence BAU, Fossil-Legacy Catch-Up, and Clean Economic Convergence (constant 2025 USD, 3% real NPV). Integrates IRENA (2025–2026) LCOE curves, IEA World Energy Investment & Outlook (2026) capital flows, structural WACC decomposition, Cornell D-ESG methodology, and four regional convergence archetypes.",
+  "contents": [
+    "Executive Summary",
+    "Chapter 1: Theoretical and Empirical Foundations of Clean Economic Convergence",
+    "Chapter 2: The Macroeconomics of Clean Convergence (2026–2050)",
+    "Chapter 3: Technological Diffusion and the Collapse of Clean Cost Curves",
+    "Chapter 4: Infrastructural Foundations: Power, Grids, Transport, and Urban Systems",
+    "Chapter 5: Green Industrial Policy and Sustainable Structural Transformation",
+    "Chapter 6: Financing Clean Convergence and Compressing the Cost of Capital",
+    "Chapter 7: Institutional Adaptation, Governance, and the D-ESG Paradigm",
+    "Chapter 8: Regional Convergence Pathways and Archetype Case Studies",
+    "Chapter 9: Strategic Policy Roadmap (2026–2050) and Implementation Matrix"
+  ],
+  "backmatter": [
+    "References & Primary Data Sources"
+  ],
+  "license": "CC BY 4.0"
+}
