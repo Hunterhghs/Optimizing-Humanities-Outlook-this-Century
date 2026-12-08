@@ -1,0 +1,60 @@
+{
+  "slug": "the-future-of-global-economic-convergence-2126",
+  "title": "The Future of Global Economic Convergence",
+  "subtitle": "Assessing the Role of Innovation Diffusion, Capital Formation, Infrastructure Development, and Institutional Adaptation Through 2126",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "published": "2026-12-07",
+  "language": "en",
+  "pdf": "the-future-of-global-economic-convergence-2126.pdf",
+  "pages": 29,
+  "dek": "A 29-page century-scale macroeconomic outlook (2026–2126) modeling global economic convergence across 165 economies through innovation diffusion, capital formation, productive infrastructure, and institutional adaptation—contrasting four pathways from Synchronized Convergence (Gini 0.18) to Fragmented Stagnation (Gini 0.61).",
+  "topics": [
+    "Global Economic Convergence",
+    "Innovation Diffusion",
+    "Capital Formation",
+    "Productive Infrastructure"
+  ],
+  "abstract": [
+    "After decades of rapid catch-up across parts of Asia, global economic convergence has stalled: World Bank baselines show emerging market and developing economy (EMDE) potential output growth decelerating from 5.9% in the 2000s to roughly 4.1% in the 2020s, net FDI inflows retreating to roughly 2% of GDP, and nearly one-third of low-income countries experiencing stagnant or declining per capita income relative to 2019. At the same time, general-purpose technologies—led by artificial intelligence, clean energy, and digital public infrastructure—are reshaping the global productivity frontier.",
+    "This flagship H Heuristics report evaluates the long-run trajectory of global economic convergence over the next century (2026–2126) across 165 economies in six regions. It develops an Integrated Four-Pillar Convergence Framework—Innovation Diffusion, Capital Formation, Productive Infrastructure Development, and Institutional Adaptation—and uses an augmented endogenous convergence growth-accounting model to quantify how structural headwinds (demographic divergence, climate heat stress, debt overhang, and geoeconomic fragmentation) interact with policy choices across near-term (2026–2040), mid-century (2040–2075), and late-century (2075–2126) horizons.",
+    "Contrasting four century-scale scenarios—Synchronized Convergence, Multi-Speed Regionalism, Technological Bifurcation, and Fragmented Stagnation—the study demonstrates that convergence is neither automatic nor foreclosed. Under Synchronized Convergence, median EMDE per capita GDP reaches 75%–92% of the frontier by 2126 and between-country Gini falls from 0.48 to 0.18; under Fragmented Stagnation, median EMDEs stall at 18%–30% of the frontier and Gini rises to 0.61. The report concludes with a phased policy roadmap targeting multilateral WACC compression, infrastructure multiplier sequencing, absorptive capacity, and institutional reform."
+  ],
+  "findings": [
+    "Across four century-scale pathways to 2126 (from a 2026 population-weighted between-country Gini of 0.48), Synchronized Convergence lifts median EMDE GDP per capita to 75%–92% of the frontier (Gini 0.18, 3.6%–4.2%/yr EMDE growth, extreme poverty <0.5% by 2055, warming 1.7°C–1.9°C), whereas Fragmented Stagnation stalls median EMDEs at 18%–30% of the frontier (Gini 0.61, 0.9%–1.4%/yr growth, extreme poverty 14%–20%, warming >3.2°C).",
+    "Under an 'Adopt, Adapt, Advance' diffusion regime, high-readiness EMDEs capture a cumulative 55% GDP per capita uplift from AI and digital complements by 2075—outpacing advanced economies' 48% baseline uplift—while broad AI diffusion can lift global productivity growth by 0.6–1.0 pp/yr over 2026–2039 (World Bank, 2026).",
+    "Closing the estimated $2.45 trillion annual productive infrastructure gap across EMDEs (ex-China) generates 10-year cumulative GDP output multipliers ranging from 1.9x for multimodal transport and ports to 2.4x for clean power and smart grids, 2.6x for water, irrigation, and cold chains (cutting post-harvest spoilage 30%–50%), 2.8x for health and education networks, and 3.1x for digital public infrastructure and broadband.",
+    "Developing economies face 400–900 bps higher weighted-average cost of capital (11%–18% nominal vs. 4%–6% in advanced economies) and a $5 trillion annual SME credit gap; scaling multilateral leverage from <$0.70 to 3:1–4:1 via first-loss guarantees (200–350 bps WACC reduction), FX hedging (150–250 bps), domestic pension bonds (100–200 bps), and digital domestic resource mobilization (+4–6 pp tax-to-GDP over a decade) unlocks the 28%–40% GFCF rates of historical convergers.",
+    "Structural headwinds will intensify through 2126: global population peaks near 10.3 billion in the mid-2080s (with Sub-Saharan Africa expanding toward 2.6B–3.8B while China loses over half its population by 2100), wet-bulb heat cuts outdoor labor productivity 10%–20% under 2.0°C–2.7°C warming, and severe geoeconomic fragmentation could reduce global GDP by 2%–7%."
+  ],
+  "keywords": [
+    "Global Economic Convergence",
+    "Century-Scale Outlook",
+    "Innovation Diffusion",
+    "Artificial Intelligence",
+    "Capital Formation",
+    "Cost of Capital",
+    "Productive Infrastructure",
+    "Institutional Adaptation",
+    "Emerging Economies",
+    "Demographic Transition"
+  ],
+  "method": "Augmented endogenous convergence growth-accounting model calibrated to 2024–2026 World Bank, IMF, and UN WPP baselines across 165 economies in six regions (capital share alpha = 0.33, human-capital/infrastructure parameter beta = 0.14, frontier TFP growth 1.2%–1.6%/yr plus a 0.4–0.8 pp AI wave across 2026–2060). Evaluates four century-scale scenarios (2026–2126) across near-term (2026–2040), mid-century (2040–2075), and late-century (2075–2126) horizons.",
+  "contents": [
+    "Executive Summary",
+    "1. Theoretical Foundations & Historical Arc (1820–2026)",
+    "2. The Integrated Four-Pillar Convergence Framework",
+    "3. Innovation Diffusion & General-Purpose Technologies",
+    "4. Capital Formation & Global Financial Architecture",
+    "5. Productive Infrastructure & Development Multipliers",
+    "6. Institutional Adaptation & Human Capital",
+    "7. Structural Headwinds & Binding Constraints Through 2126",
+    "8. Four Century-Scale Pathways to 2126",
+    "9. Strategic Policy Roadmap & Phased Sequencing"
+  ],
+  "backmatter": [
+    "Appendix: Methodological Notes, Growth Accounting Framework & Selected References"
+  ],
+  "license": "CC BY 4.0"
+}
