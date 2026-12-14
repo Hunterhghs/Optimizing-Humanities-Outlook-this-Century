@@ -1,0 +1,37 @@
+{
+  "slug": "ai-productivity-economics",
+  "title": "AI Productivity Economics",
+  "subtitle": "Production Efficiency, Labor Utilization, Capital Allocation, Innovation, and Long-Term Economic Development",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "language": "en",
+  "pdf": "ai-productivity-economics.pdf",
+  "cover": "ai-productivity-economics.jpg",
+  "pages": 20,
+  "dek": "AI Productivity Economics is the study of the economic effects, mechanisms, and distributional consequences of artificial intelligence adoption on productivity, production efficiency, labor utilization, capital allocation, innovation, and long-term economic development. Despite extraordinary gains in frontier algorithmic scaling, translating artificial intelligence into sustained aggregate total factor productivity (TFP) and broad-based living-standard growth remains governed by deep microeconomic and macroeconomic trade-offs. Synthesizing growth accounting, general-purpose technology (GPT) theory, task-based labor models, randomized workplace trials, corporate capital-allocation panels, and endogenous-growth R&D studies, this monograph establishes a rigorous analytical framework for AI Productivity Economics. We show how AI lowers the marginal cost of prediction while raising the returns to human judgment and unmeasured intangible capital—producing a near-term Productivity J-Curve alongside a striking distributional duality: generative AI compresses skill disparities within adopting firms (+14% to +35% novice worker lifts) even as data-scale feedback loops widen productivity dispersion across enterprises. Extending the framework to scientific R&D (\"invention of a method of inventing\") and developing-economy convergence, we quantify how tax neutrality, intangible-capital investment, pro-competitive data governance, and open-weight AI access shape long-term economic development through 2060.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Technology & Innovation",
+    "Emerging Markets",
+    "Macroeconomic Policy"
+  ],
+  "abstract": [
+    "AI Productivity Economics is the study of the economic effects, mechanisms, and distributional consequences of artificial intelligence adoption on productivity, production efficiency, labor utilization, capital allocation, innovation, and long-term economic development. Despite extraordinary gains in frontier algorithmic scaling, translating artificial intelligence into sustained aggregate total factor productivity (TFP) and broad-based living-standard growth remains governed by deep microeconomic and macroeconomic trade-offs. Synthesizing growth accounting, general-purpose technology (GPT) theory, task-based labor models, randomized workplace trials, corporate capital-allocation panels, and endogenous-growth R&D studies, this monograph establishes a rigorous analytical framework for AI Productivity Economics. We show how AI lowers the marginal cost of prediction while raising the returns to human judgment and unmeasured intangible capital—producing a near-term Productivity J-Curve alongside a striking distributional duality: generative AI compresses skill disparities within adopting firms (+14% to +35% novice worker lifts) even as data-scale feedback loops widen productivity dispersion across enterprises. Extending the framework to scientific R&D (\"invention of a method of inventing\") and developing-economy convergence, we quantify how tax neutrality, intangible-capital investment, pro-competitive data governance, and open-weight AI access shape long-term economic development through 2060."
+  ],
+  "keywords": [
+    "AI Productivity Economics",
+    "Production Efficiency & TFP",
+    "Labor Utilization & Skill Compression",
+    "Capital Allocation & Intangibles",
+    "Innovation & R&D Production",
+    "Long-Term Economic Development",
+    "Clean Economic Convergence"
+  ],
+  "doi": "10.5281/zenodo.25205997",
+  "license": "CC BY 4.0"
+}
