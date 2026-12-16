@@ -1,0 +1,37 @@
+{
+  "slug": "solar-energy-economics",
+  "title": "Solar Energy Economics",
+  "subtitle": "Cost Dynamics, System Value, Capital Allocation, Market Design, and Economic Development Pathways for Photovoltaics, Concentrating Solar Power, and Solar-Coupled Storage",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "language": "en",
+  "pdf": "solar-energy-economics.pdf",
+  "cover": "solar-energy-economics.jpg",
+  "pages": 26,
+  "dek": "Solar Energy Economics is the branch of economics concerned with the production, financing, deployment, distribution, adoption, and macroeconomic implications of solar energy technologies—particularly photovoltaic (PV) systems, concentrating solar power (CSP), and solar-coupled energy storage. Treating solar energy simultaneously as a cost-declining manufactured technology (-90% utility-scale PV LCOE since 2010 to USD 44/MWh; -93% BESS installed costs to USD 192/kWh) and a structural development lever, this monograph synthesizes empirical evidence across five pillars: cost and learning dynamics, system value and flexibility (VALCOE, capture-price cannibalization, firm solar-plus-storage), capital allocation and WACC compression in EMDEs, policy and market design, and development welfare multipliers through 2100.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Energy & Climate",
+    "Emerging Markets",
+    "Macroeconomic Policy"
+  ],
+  "abstract": [
+    "Solar Energy Economics is the branch of economics concerned with the production, financing, deployment, distribution, adoption, and macroeconomic implications of solar energy technologies—particularly photovoltaic (PV) systems, concentrating solar power (CSP), and solar-coupled energy storage. Treating solar energy simultaneously as a cost-declining manufactured technology (-90% utility-scale PV LCOE since 2010 to USD 44/MWh; -93% BESS installed costs to USD 192/kWh) and a structural development lever, this monograph synthesizes empirical evidence across five pillars: cost and learning dynamics, system value and flexibility (VALCOE, capture-price cannibalization, firm solar-plus-storage), capital allocation and WACC compression in EMDEs, policy and market design, and development welfare multipliers through 2100."
+  ],
+  "keywords": [
+    "Solar Energy Economics",
+    "Photovoltaics & LCOE",
+    "Solar-Coupled Storage",
+    "VALCOE & System Value",
+    "WACC & Blended Finance",
+    "Clean Economic Convergence",
+    "Energy Access & PURE"
+  ],
+  "doi": "10.5281/zenodo.25309554",
+  "license": "CC BY 4.0"
+}
