@@ -1,0 +1,66 @@
+{
+  "slug": "clean-energy-economics",
+  "title": "Clean Energy Economics",
+  "subtitle": "Capital Reallocation, Learning Curves, System Costs, Carbon Pricing, Fossil Subsidies, Grids, Clean Firm Power, and Industrial Decarbonization",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "language": "en",
+  "pdf": "clean-energy-economics.pdf",
+  "cover": "clean-energy-economics.jpg",
+  "pages": 20,
+  "dek": "A 20-page monograph on the economics of the energy transition: $2.2 trillion of clean-energy capital versus $1.2 trillion for fossil fuels in 2026, Wright\u2019s Law cost collapses, the gap between levelized cost and system cost, wholesale price cannibalization, carbon pricing, fossil subsidies, transmission queues, and clean firm power.",
+  "topics": [
+    "Energy & Climate",
+    "Clean Economic Convergence",
+    "Macroeconomic Policy"
+  ],
+  "abstract": [
+    "Clean energy economics has moved from subsidy-driven niche advocacy into the core of global capital allocation. The International Energy Agency\u2019s World Energy Investment 2026 projects $3.4 trillion of global energy investment in 2026, with $2.2 trillion flowing to clean energy and $1.2 trillion to oil, gas, and coal. Solar projects alone draw roughly $365 billion a year.",
+    "This monograph evaluates that shift across ten chapters: capital reallocation, Wright\u2019s Law learning curves and directed technical change, the gap between levelized cost and system cost, wholesale price cannibalization, carbon pricing and border adjustment, fossil-fuel subsidies, transmission and interconnection queues, storage and clean firm power, hard-to-abate industry and critical minerals, and an integrated least-cost policy playbook.",
+    "IRENA records a 90 percent decline in utility-scale solar PV LCOE from 2010 to 2024, from $0.460 to $0.043/kWh, and a 93 percent fall in battery storage costs, from $2,571 to $192/kWh. The World Bank\u2019s 2026 carbon-pricing stocktake covers 29 percent of global greenhouse gases under 87 direct instruments. The IMF puts explicit fossil subsidies at $0.73 trillion in 2024. Lawrence Berkeley National Laboratory counts 2,061 GW and 8,244 active requests in the U.S. interconnection queue at the end of 2025. The policy result follows Acemoglu, Aghion, Bursztyn, and Hemous (2012): a least-cost transition pairs credible carbon pricing and subsidy reform with directed research, permitting reform, grid investment, and clean firm power."
+  ],
+  "findings": [
+    "IEA World Energy Investment 2026 projects $3.4 trillion of global energy capital spending in 2026: $2.2 trillion for clean energy and $1.2 trillion for oil, gas, and coal. Solar PV alone draws about $365 billion a year.",
+    "Utility-scale solar PV LCOE fell 90 percent from 2010 to 2024, from $0.460 to $0.043/kWh, and battery storage costs fell 93 percent, from $2,571 to $192/kWh (IRENA, 2025).",
+    "Ember\u2019s Global Electricity Review 2026 finds solar supplied 75 percent of 2025 demand growth (+636 TWh) and that low-carbon generation covered the entire increase in electricity demand.",
+    "Direct carbon pricing covered 29 percent of global greenhouse gases in 2025 across 87 policies, raising more than $107 billion, at an average price near $21 per tonne (World Bank, 2026). Explicit fossil-fuel subsidies were $0.73 trillion in 2024 (IMF).",
+    "The U.S. interconnection queue held 2,061 GW and 8,244 active requests at the end of 2025 (Lawrence Berkeley National Laboratory, 2026). Grid investment, about $550 billion in 2026, is now a binding constraint on deployment.",
+    "Neither a carbon price alone nor a subsidy alone delivers a least-cost transition. The monograph\u2019s policy playbook pairs price signals and subsidy reform with directed R&D, faster permitting, transmission, storage, and clean firm power."
+  ],
+  "keywords": [
+    "Clean Energy Economics",
+    "Wright's Law",
+    "Levelized cost of energy",
+    "System cost",
+    "Price cannibalization",
+    "Carbon pricing",
+    "Fossil fuel subsidies",
+    "Clean firm power",
+    "Transmission interconnection",
+    "Industrial decarbonization"
+  ],
+  "method": "Synthesis of institutional energy statistics and the energy-economics literature through December 2026, including IEA World Energy Investment 2026, IRENA Renewable Power Generation Costs in 2024, Ember Global Electricity Review 2026, World Bank State and Trends of Carbon Pricing 2026, IMF fossil-fuel subsidy estimates, and LBNL Queued Up 2026. The ten chapters connect those benchmarks to directed technical change (Acemoglu et al., 2012), system cost rather than standalone LCOE (Joskow, 2011; Lazard LCOE+), and clean firm power (Sepulveda et al., 2018). Figures in the archival PDF are the report\u2019s charts with no change to the text.",
+  "contents": [
+    "Executive Summary and Clean Energy Economics Scorecard",
+    "1. The Global Capital Reallocation and Macro Energy Transition",
+    "2. Wright\u2019s Law, Learning Curves, and Directed Technical Change",
+    "3. LCOE versus System Cost: Firming, Capacity, and Dispatchability",
+    "4. Wholesale Value Deflation and Merit-Order Cannibalization",
+    "5. Carbon Pricing Architecture: Taxes, ETSs, and Border Adjustments",
+    "6. Fossil Fuel Subsidies: Explicit Fiscal versus Implicit Externalities",
+    "7. Grids, Interconnection Queues, and Transmission Economics",
+    "8. Energy Storage, Clean Firm Power, and Multi-Day Balancing",
+    "9. Hard-to-Abate Industry and Critical-Mineral Supply Chains",
+    "10. Integrated Policy Playbook for a Least-Cost Transition"
+  ],
+  "backmatter": [
+    "References and Publication Colophon"
+  ],
+  "doi": "10.5281/zenodo.25342319",
+  "license": "CC BY 4.0"
+}
