@@ -1,0 +1,67 @@
+{
+  "slug": "clean-cooking-finance",
+  "title": "Clean Cooking Finance",
+  "subtitle": "Capital-Stack Engineering, Unit Economics, High-Integrity Carbon Markets, and Blended Risk-Sharing for Universal Modern Cooking",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-19",
+  "updated": "2026-12-19",
+  "language": "en",
+  "pdf": "clean-cooking-finance.pdf",
+  "cover": "clean-cooking-finance.jpg",
+  "pages": 24,
+  "dek": "A 24-page monograph on financing clean cooking for the 2.0 to 2.1 billion people still without it: sub-Saharan Africa attracted $770 million in 2024 against a $4 billion annual need, while carbon-credit revenue is both essential and fragile.",
+  "topics": [
+    "Clean Cooking",
+    "Energy Access",
+    "Blended Finance",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "More than 2.0 to 2.1 billion people still cook over open fires or inefficient stoves, according to the 2026 Tracking SDG7 assessment and WHO baselines. Developing Asia has cut its deficit by roughly 57 percent since 2010, led by India's LPG expansion, while sub-Saharan Africa's deficit has climbed about 26 percent to roughly 997 million people. Household air pollution causes about 3.2 million deaths a year, including more than 237,000 children under five (WHO).",
+    "This monograph argues that clean cooking should be treated as an asset-heavy, working-capital-intensive retail infrastructure business in low-income, currency-volatile markets, not as episodic grant-giving. Tracked investment in sub-Saharan Africa was $770 million in 2024, about 70 percent from private capital and household cash outlays, against $4 billion a year needed regionally under the IEA's $8 billion global benchmark through 2030. Nearly $740 million of the $2.2 billion pledged at the 2024 Paris Summit had been disbursed by July 2026, and the December 2026 G20 Doral Declaration endorsed a technology-neutral, merit-based financing posture.",
+    "Voluntary carbon markets, the sector's main non-customer revenue source, came under stress. Clean-cooking credit issuance fell 15 percent in 2025 to 48.5 million, prices compressed from about $12 to about $6 per tonne, and the February 2026 collapse of Koko Networks showed the fragility of single-channel, carbon-dependent business models. The report maps bankable capital stacks, PAYG receivables vehicles, metered Article 6.2 frameworks and FX-hedged transition pathways."
+  ],
+  "findings": [
+    "Capital-stack mismatch: about 70 percent of Africa's $770 million of 2024 clean-cooking investment came from private capital and household cash outlays. Scaling to $4 billion a year needs senior debt, cylinder working-capital lines and FX guarantees, not equity alone.",
+    "Integrity bifurcation: legacy default-baseline credits trade at $4-8 per tonne, while metered Gold Standard and Article 6.2 credits clear at $18-35. Clean-cooking credit issuance fell 15 percent in 2025 to 48.5 million, the first contraction in the industry's history.",
+    "Regulatory concentration risk: any business model that needs carbon proceeds for positive cash contribution faces binary sovereign-authorization risk, as the February 2026 Koko Networks shutdown showed.",
+    "Electric cooking leapfrog: electric pressure cookers (0.143 kWh per person per meal) outperform induction and LPG on final energy efficiency and can anchor utility load growth in lifeline-tariff markets.",
+    "Fuel-price shock exposure: the 2026 Strait of Hormuz disruption affected 30 percent of global seaborne LPG trade, making domestic storage (at least 250 kt under construction in sub-Saharan Africa) and diversified fuel portfolios core financial-stability assets."
+  ],
+  "keywords": [
+    "Clean cooking finance",
+    "Clean cooking",
+    "Energy access",
+    "Carbon markets",
+    "Article 6.2",
+    "Blended finance",
+    "PAYG receivables",
+    "Household air pollution",
+    "Results-based financing",
+    "Unit economics"
+  ],
+  "method": "Synthesis of 34 external scholarly and institutional sources, including Tracking SDG7 2026, IEA clean-cooking investment tracking (July 2026), WHO household air pollution estimates, SEforALL, the Gold Standard and peer-reviewed audits of cookstove carbon credits (Gill-Wiehl, Kammen and Haya, 2024), through the December 2026 G20 Doral Declaration. Capital-stack and unit-economics illustrations are analytical syntheses.",
+  "contents": [
+    "Executive Summary and Contents",
+    "Overview: Methodology, Data Architecture and Analytical Scope",
+    "1. The Clean Cooking Finance Imperative and Capital-Stack Architecture",
+    "2. Investment Gaps, Summit Pledges and the December 2026 G20 Shift",
+    "3. Enterprise Unit Economics Across Clean Cooking Technologies",
+    "4. Working-Capital Cycles, PAYG Smart Meters and Receivables Finance",
+    "5. Carbon-Credit Integrity, Pricing and Paris Agreement Article 6.2 ITMOs",
+    "6. Household Stacking, Affordability Curves and Retail Distribution Finance",
+    "7. Blended Instruments, Results-Based Financing and Cost of Capital",
+    "8. FX Risk, Fuel-Price Shocks and Sovereign Energy Security (2026 Hormuz Case)",
+    "9. Monetizing Health, Gender and Deforestation Co-Benefits",
+    "10. Regional Transition Pathways and 2026-2040 Strategic Roadmap"
+  ],
+  "backmatter": [
+    "References and Publication Colophon"
+  ],
+  "doi": "10.5281/zenodo.25431025",
+  "license": "CC BY 4.0"
+}
