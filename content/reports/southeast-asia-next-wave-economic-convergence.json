@@ -1,0 +1,67 @@
+{
+  "slug": "southeast-asia-next-wave-economic-convergence",
+  "title": "Southeast Asia and the Next Wave of Economic Convergence",
+  "subtitle": "Industrial Upgrading, Global Supply Chains, Digital Economies, and Clean Technology (2025–2050+)",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "language": "en",
+  "pdf": "southeast-asia-next-wave-economic-convergence.pdf",
+  "cover": "southeast-asia-next-wave-economic-convergence.jpg",
+  "pages": 28,
+  "dek": "A 28-page report on whether Southeast Asia can keep converging with advanced economies to 2050: regional productivity is about 45 percent of the U.S. level, intra-ASEAN trade is only 23.5 percent of the total, and the best near-term opportunity pairs clean technology with supply-chain diversification.",
+  "topics": [
+    "Economic Convergence",
+    "Southeast Asia",
+    "Industrial Upgrading",
+    "Emerging Economies"
+  ],
+  "abstract": [
+    "This report examines whether Southeast Asia can sustain income convergence with advanced economies through 2050 amid simultaneous restructuring in industrial upgrading, global supply chains, digitalization, artificial intelligence, and clean technology. Drawing on data from the ADB, World Bank, ASEAN Secretariat, UNCTAD, IMF, IEA, IRENA, OECD, ILO, WTO, BIS, and peer-reviewed literature, it evaluates eight core dimensions: manufacturing value-added transitions, China+1 FDI diversion and regional production networks, digital-economy value, AI absorptive capacity and automation risks, solar, battery, and EV deployment, human capital and skills, financial development and infrastructure financing, and ASEAN integration.",
+    "Singapore, Malaysia, and Vietnam are best positioned to benefit from the next wave of convergence, leveraging established industrial bases, digital infrastructure, and FDI attraction, whereas Cambodia and Laos face acute constraints from debt distress, low human capital, and limited manufacturing depth. Indonesia and Thailand must navigate middle-income-trap risks through downstream mineral processing and productivity gains, while automation threatens low-skill assembly employment in Vietnam and Cambodia without urgent reskilling.",
+    "Achieving sustained convergence by 2050 requires coordinated action across industrial strategy, education reform, financial deepening, green investment, and the reduction of non-tariff barriers to deepen regional production networks."
+  ],
+  "findings": [
+    "ASEAN has a combined GDP of about $3.6 trillion and 675 million people, with average GDP per capita near $7,500. Singapore exceeds $82,800 while Vietnam and Indonesia sit at roughly $4,000 to $4,700.",
+    "Regional labor productivity is roughly 45 percent of the U.S. level, and informal employment is about 65 percent of the total.",
+    "Intra-ASEAN trade is only 23.5 percent of total trade, and the annual infrastructure investment gap is estimated at $200 billion.",
+    "FDI into Southeast Asia was about $220 billion in 2022, with greenfield investment up 12 percent, reflecting the China+1 diversification strategy. Internet-economy value is projected to reach $600 billion by 2030.",
+    "The digital skills gap affects roughly 40 percent of the workforce and government debt averages 55 percent of GDP, limiting fiscal space. Singapore, Malaysia and Vietnam are best placed; Cambodia and Laos face the sharpest constraints.",
+    "The synergy between clean-technology adoption and supply-chain restructuring is the largest near-term FDI opportunity. Priorities: close the infrastructure gap, expand technical and vocational education, deepen intra-ASEAN integration and align green industrial policy with investment criteria."
+  ],
+  "keywords": [
+    "Southeast Asia",
+    "ASEAN",
+    "Economic Convergence",
+    "Industrial Upgrading",
+    "China+1",
+    "Global Supply Chains",
+    "Digital Economy",
+    "Artificial Intelligence",
+    "Clean Technology",
+    "Electric Vehicles",
+    "Human Capital",
+    "Financial Development"
+  ],
+  "method": "Synthesis of verified multilateral and peer-reviewed sources (ADB, World Bank, ASEAN Secretariat, UNCTAD, IMF, IEA, IRENA, OECD, ILO, WTO, BIS), each claim traced to an inline source ID. Long-run projections to 2050 and beyond are conditional scenarios, not forecasts.",
+  "contents": [
+    "Abstract and Publication Metadata",
+    "1. Executive Summary and Core Findings",
+    "2. Industrial Upgrading and Productivity Transformation",
+    "3. Global Supply Chains, FDI, and Regional Production Networks",
+    "4. Digital Economies, Fintech, and Digital Infrastructure",
+    "5. Artificial Intelligence, Automation, and Technological Absorption",
+    "6. Clean Technology, Energy Transition, and Sustainable Manufacturing",
+    "7. Human Capital, Financial Development, and Economic Integration",
+    "8. Country Positioning, Structural Constraints, and 2050 Outlook"
+  ],
+  "backmatter": [
+    "References and Verified Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25464898",
+  "license": "CC BY 4.0"
+}
