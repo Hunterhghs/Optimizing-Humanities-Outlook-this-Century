@@ -1,0 +1,65 @@
+{
+  "slug": "emerging-economy-convergence-through-2100",
+  "title": "The Future of Emerging Economy Convergence Through 2100",
+  "subtitle": "Income, Productivity, Technology, Clean Energy, Institutions, and Human Living Standards Across the 21st Century",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "language": "en",
+  "pdf": "emerging-economy-convergence-through-2100.pdf",
+  "cover": "emerging-economy-convergence-through-2100.jpg",
+  "pages": 27,
+  "dek": "A 27-page report on whether emerging economies can converge with advanced economies by 2100: convergence is not automatic, the middle-income trap is the main barrier, and institutions and human development are the strongest predictors of success.",
+  "topics": [
+    "Economic Convergence",
+    "Emerging Economies",
+    "Long-Run Outlook",
+    "Human Development"
+  ],
+  "abstract": [
+    "This report examines whether emerging economies can progressively converge toward advanced-economy benchmarks in income, productivity, technology, institutions, infrastructure, and living standards through 2100. It analyzes ten integrated research dimensions: income and household prosperity; labor productivity and capital efficiency; technological adoption and innovation; industrial upgrading and value-chain participation; clean energy transitions; financial market development; digital connectivity and inclusion; institutional and regulatory capacity; human development; and physical infrastructure.",
+    "Drawing on multilateral and peer-reviewed sources including the World Bank, IMF, UN DESA, UNDP, OECD, IEA, IRENA, the Penn World Table and the Maddison Project, the study evaluates the structural conditions under which the development gap may close or widen over the rest of the twenty-first century. Convergence is not automatic and remains contingent on deliberate, sequenced policy intervention.",
+    "Three scenarios are plausible: accelerated convergence, stalled convergence, and divergent development. Policy priorities should be sequenced, strengthening institutions first, then human capital, infrastructure and technology, supported by international cooperation on financing and technology transfer."
+  ],
+  "findings": [
+    "About 75 percent of the world's population lives in middle-income countries, yet average annual growth in emerging markets has moderated to 3.8 percent, against 1.7 percent in advanced economies in 2024.",
+    "In 2022 global GDP per capita (PPP) was USD 18,382, while Sub-Saharan Africa averaged USD 4,123 and East Asia and Pacific USD 17,234. The global HDI is 0.739, against 0.895 for very high and 0.521 for low human development countries.",
+    "The middle-income trap is the primary barrier to sustained income convergence; institutional quality and human development are the strongest predictors of long-term success.",
+    "Informal employment in emerging markets is about 60 percent, global secondary enrollment is 76 percent, and clean energy investment runs near USD 1.8 trillion a year, with renewables at 30 percent of electricity generation.",
+    "The baseline scenario, stalled convergence, is rated most likely, at 3.8 percent average EMDE growth with a partial escape from the middle-income trap; divergence is rated low-to-moderate, driven by institutional decay, unfunded climate shocks and persistent informality.",
+    "Policy should come in sequence: institutions first, then human capital, infrastructure and technology adoption, backed by concessional climate and infrastructure finance, technology transfer and trade governance reform. Developing economies already account for 38 percent of world trade."
+  ],
+  "keywords": [
+    "Economic Convergence",
+    "Emerging Economies",
+    "2100 Outlook",
+    "Income Convergence",
+    "Productivity Convergence",
+    "Clean Economic Convergence",
+    "Technological Convergence",
+    "Institutional Development",
+    "Human Development",
+    "Global Economic Hierarchy"
+  ],
+  "method": "Synthesis of verified multilateral and peer-reviewed sources (World Bank, IMF, UN DESA, UNDP, OECD, IEA, IRENA, Penn World Table, Maddison Project), each claim traced to an inline source ID. Scenarios to 2100 are conditional illustrations, not forecasts.",
+  "contents": [
+    "Abstract and Publication Metadata",
+    "1. Executive Summary and Core Findings",
+    "2. Theoretical Framework and Historical Precedents",
+    "3. Income and Productivity Convergence",
+    "4. Technological and Industrial Convergence",
+    "5. Clean Economic and Infrastructure Convergence",
+    "6. Financial, Digital, and Institutional Convergence",
+    "7. Human Development and Living Standards Convergence",
+    "8. Scenarios, Policy Implications, and Conclusion"
+  ],
+  "backmatter": [
+    "References and Verified Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25465042",
+  "license": "CC BY 4.0"
+}
