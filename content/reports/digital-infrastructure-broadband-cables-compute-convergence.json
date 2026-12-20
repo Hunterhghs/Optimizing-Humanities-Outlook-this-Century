@@ -1,0 +1,64 @@
+{
+  "slug": "digital-infrastructure-broadband-cables-compute-convergence",
+  "title": "Digital Infrastructure and Economic Convergence",
+  "subtitle": "Broadband, Submarine Cables, Compute, Digital Payments, and Complementary Foundations for Global Catch-Up Growth",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "language": "en",
+  "pdf": "digital-infrastructure-broadband-cables-compute-convergence.pdf",
+  "cover": "digital-infrastructure-broadband-cables-compute-convergence.jpg",
+  "pages": 22,
+  "dek": "A 22-page report on whether broadband, mobile networks, cables, data centers and digital payments drive catch-up growth: a 10-point rise in broadband penetration is associated with about 1.2 to 1.4 points higher GDP growth in developing countries, but only with complementary education, electricity and institutions.",
+  "topics": [
+    "Digital Infrastructure",
+    "Economic Convergence",
+    "Technology Diffusion",
+    "Emerging Economies"
+  ],
+  "abstract": [
+    "This report examines digital infrastructure as a determinant of long-term economic convergence across ten interconnected dimensions: broadband penetration, mobile connectivity, digital infrastructure investment, international connectivity, digital financial inclusion, AI infrastructure, firm-level productivity, technology diffusion, rural connectivity and digital trade. Drawing on multilateral and peer-reviewed sources including the World Bank, ITU, UNCTAD, OECD, GSMA, IMF, BIS, WTO and IEA, it evaluates whether broadband, mobile networks, data centers, cloud computing, digital payments and submarine cables facilitate catch-up growth in developing economies.",
+    "A 10 percentage point increase in broadband penetration is associated with roughly 1.2 to 1.4 percentage points higher GDP growth in developing countries. Mobile connectivity drives economic participation where fixed infrastructure is limited, with more than 200 million mobile money accounts in Sub-Saharan Africa alone. Yet developing economies hold only 20 percent of global data center capacity while accounting for 25 percent of digitally delivered services exports, and low-income countries face the lowest AI job exposure (26 percent) alongside the least infrastructure readiness.",
+    "The report's central conclusion is that digital infrastructure is a necessary but insufficient condition for convergence. Absorptive capacity, shaped by education, electricity access, institutional quality, digital skills and regulatory competition, moderates the returns to connectivity. Policy should sequence infrastructure with complementary investment in human capital and institutions, and pursue international cooperation on submarine cables, data governance and digital trade rules."
+  ],
+  "findings": [
+    "Global internet penetration reached 67 percent in 2023, but only 27 percent in low-income countries; in Sub-Saharan Africa 36 percent of people were online in 2022, against 45 percent in South Asia (ITU; World Bank).",
+    "A 10 percentage point rise in broadband penetration is associated with about 1.35 percentage points higher GDP per capita growth in developing countries (World Bank), with estimates of 1.38 for low- and middle-income and 1.21 for high-income countries. OECD research finds 0.9 points.",
+    "Mobile broadband reached 85 subscriptions per 100 people in 2023, there were 5.6 billion unique mobile subscribers, mobile technologies contributed $5.7 trillion to global GDP, and 200 million mobile money accounts were active in Sub-Saharan Africa in 2022.",
+    "The rural-urban internet-use gap was 20 percentage points in 2023, and Africa had just 2.5 fixed broadband subscriptions per 100 inhabitants in 2022.",
+    "Developing economies account for only 20 percent of global data center capacity but 25 percent of digitally delivered services exports. About 60 percent of jobs in advanced economies are exposed to AI, against 40 percent in emerging markets and 26 percent in low-income countries (IMF).",
+    "Connectivity alone does not guarantee convergence: returns depend on complementary human capital, reliable electricity and accountable institutions. Policy should prioritize last-mile and rural connectivity, treat submarine cables and backhaul as strategic infrastructure, and bundle spending with skills and governance."
+  ],
+  "keywords": [
+    "Digital infrastructure",
+    "Economic convergence",
+    "Broadband penetration",
+    "Mobile connectivity",
+    "Submarine cables",
+    "Cloud computing",
+    "Digital financial inclusion",
+    "AI infrastructure",
+    "Rural connectivity",
+    "Digital trade"
+  ],
+  "method": "Synthesis of verified multilateral and peer-reviewed sources (World Bank, ITU, UNCTAD, OECD, GSMA, IMF, BIS, WTO, IEA and academic literature), each claim traced to an inline source ID. The report relies on macroeconomic associations and complementarity conditions rather than sector-specific adoption case studies, so growth estimates are associations, not causal effects.",
+  "contents": [
+    "Abstract and Publication Metadata",
+    "1. Executive Summary and Core Findings",
+    "2. Theoretical Framework and Conceptual Dimensions",
+    "3. Connectivity Foundations: Broadband, Mobile, and Rural Access",
+    "4. International Connectivity and Global Market Integration",
+    "5. Digital Finance, AI Infrastructure, and Productivity",
+    "6. The Complementarity Caveat: When Connectivity Is Not Enough",
+    "7. Policy Recommendations and Conclusion"
+  ],
+  "backmatter": [
+    "References and Verified Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25464759",
+  "license": "CC BY 4.0"
+}
