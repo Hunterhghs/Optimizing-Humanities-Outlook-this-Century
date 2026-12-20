@@ -1,0 +1,64 @@
+{
+  "slug": "ai-emerging-economy-development",
+  "title": "Artificial Intelligence and Emerging Economy Development",
+  "subtitle": "Productivity, Technological Leapfrogging, Structural Transformation, and Global Economic Convergence (2025–2100)",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "language": "en",
+  "pdf": "ai-emerging-economy-development.pdf",
+  "cover": "ai-emerging-economy-development.jpg",
+  "pages": 26,
+  "dek": "A 26-page report on whether AI can speed development in emerging economies: AI is a conditional convergence engine, bottlenecked by broadband and electricity, with productivity gains arriving on a J-curve and innovation concentrated in a few countries.",
+  "topics": [
+    "Artificial Intelligence",
+    "Technology Diffusion",
+    "Emerging Economies",
+    "Global Economic Convergence"
+  ],
+  "abstract": [
+    "This report examines whether artificial intelligence can function as a consequential development accelerator for emerging and developing economies between 2025 and 2100, with attention to productivity growth, technological leapfrogging, structural transformation and global economic convergence. Drawing on evidence from the IMF, World Bank, ILO, UNCTAD, OECD, IEA and Stanford HAI, it evaluates how digital infrastructure, electricity access, human capital, financing, institutional capacity, technological absorption and domestic AI diffusion interact to determine long-term development trajectories.",
+    "Its central argument is that AI is a potential but not automatic convergence engine. Broadband and electricity deficits are the primary binding constraints on diffusion, while frugal edge AI in health, agriculture and finance offers conditional leapfrog pathways where absorptive capacity exists. Productivity gains follow a J-curve that requires complementary intangible investment before total factor productivity effects appear, and AI innovation remains highly concentrated, creating divergence risks between producers and adopters.",
+    "Convergence requires deliberate diffusion policy, blended public finance to de-risk infrastructure and locally adapted data governance. Without these complements, AI may accelerate poverty reduction for some while entrenching structural exclusion for others through 2050 and 2100. The report closes with long-term scenarios, a research agenda and an explicit limitations section: scenario outputs are conditional illustrations, not forecasts."
+  ],
+  "findings": [
+    "AI exposure is uneven across development levels: about 60 percent of jobs in advanced economies are exposed, against 40 percent in emerging markets and 26 percent in low-income countries (IMF). Lower exposure reflects limited digital penetration: only 25 percent of people in low-income countries used the internet in 2022, against 66 percent globally (World Bank).",
+    "Automation potential differs by income group: 5.5 percent of jobs in high-income countries have high automation potential from generative AI, against 0.4 percent in low-income countries (ILO). Clerical work is most exposed, at 24 percent of clerical jobs globally.",
+    "Productivity dividends lag: general-purpose technologies have historically taken about 15 years to show up in productivity, and AI's estimated contribution to total factor productivity growth by 2030 is about 0.5 percentage points globally.",
+    "Leapfrogging is possible but conditional: frugal, edge-based AI in agriculture, mobile financial services and off-grid energy can bypass legacy infrastructure where absorptive capacity exists.",
+    "Innovation is concentrated: the United States and China hold about 80 percent of global AI patents, the United States accounts for about 52 percent of AI investment, and training a frontier model such as GPT-4 costs roughly $100 million, beyond most emerging-economy firms and governments.",
+    "Five priority policies: expand affordable broadband and electricity; build digital and AI-relevant human capital; establish data governance and algorithmic accountability; mobilize public and private finance for digital infrastructure; and design labor-market policies for exposed sectors."
+  ],
+  "keywords": [
+    "Artificial intelligence",
+    "Emerging economies",
+    "Economic development",
+    "Global economic convergence",
+    "AI diffusion",
+    "Technological absorption",
+    "Digital infrastructure",
+    "Energy access",
+    "Human capital",
+    "21st-century development economics"
+  ],
+  "method": "Synthesis of 24 verified multilateral and peer-reviewed sources (IMF, World Bank, ILO, UNCTAD, OECD, IEA, Stanford HAI and academic literature), each claim traced to an inline source ID. AI metrics move quickly, definitions of exposure and automation differ across sources, and long-run projections to 2100 carry substantial uncertainty, so scenario outputs are conditional illustrations rather than forecasts.",
+  "contents": [
+    "Abstract and Publication Metadata",
+    "1. Executive Summary and Core Findings",
+    "2. The Development Context: Infrastructure, Energy, and Human Capital",
+    "3. AI Diffusion, Productivity, and the Absorption Challenge",
+    "4. Structural Transformation and Sectoral Pathways",
+    "5. Global Convergence, Divergence Risks, and Geopolitical Concentration",
+    "6. Financing, Governance, and Policy Frameworks",
+    "7. Long-Term Scenarios, Living Standards, and Research Agenda"
+  ],
+  "backmatter": [
+    "References and Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25464541",
+  "license": "CC BY 4.0"
+}
