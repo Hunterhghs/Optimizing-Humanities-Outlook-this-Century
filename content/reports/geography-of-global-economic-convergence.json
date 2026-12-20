@@ -1,0 +1,67 @@
+{
+  "slug": "geography-of-global-economic-convergence",
+  "title": "The Geography of Global Economic Convergence",
+  "subtitle": "Regional Trajectories Across Africa, Southeast Asia, South Asia, Latin America, Central Asia & the Caucasus, and Eastern Europe Through 2100",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "language": "en",
+  "pdf": "geography-of-global-economic-convergence.pdf",
+  "cover": "geography-of-global-economic-convergence.jpg",
+  "pages": 24,
+  "dek": "A 24-page report on why global convergence to 2100 will be geographically uneven: manufacturing-led catch-up is fastest, services converge slowly, and institutions and capital allocation decide which regions escape the middle-income trap.",
+  "topics": [
+    "Economic Convergence",
+    "Economic Geography",
+    "Regional Development",
+    "Emerging Economies"
+  ],
+  "abstract": [
+    "This report examines why global economic convergence through 2100 will be geographically uneven, analyzing regional trajectories across Africa, Southeast Asia, South Asia, Latin America, Central Asia and the Caucasus, and Eastern Europe. Grounded in conditional convergence theory and Rodrik's unconditional convergence benchmark for manufacturing, it evaluates how industrialization, technological diffusion, demographic transitions, institutional capacity, infrastructure development, capital allocation, and clean energy adoption shape income and productivity catch-up with advanced economies.",
+    "It draws on multilateral and peer-reviewed sources including the World Bank, IMF, UN DESA, ADB, EBRD, ECLAC, OECD, IEA, IRENA, ILO, WTO and Eurostat. Manufacturing-driven convergence offers the fastest productivity catch-up path, while service-led transitions converge more slowly. Institutional quality and capital allocation efficiency emerge as the strongest predictors of escaping the middle-income trap, with implications for targeted infrastructure investment, regional trade integration and innovation policy."
+  ],
+  "findings": [
+    "Manufacturing converges unconditionally at about 3.5 percent a year, while services converge at 0.5 percent or less, so the share of manufacturing in a region's growth shapes its catch-up path.",
+    "South Asia grew 6.2 percent in 2024, led by India at 7.0 percent, against 3.0 percent in Sub-Saharan Africa, 1.8 to 1.9 percent in Latin America and about 1.7 percent in advanced economies. Manufacturing TFP gaps of roughly 45 percent relative to the United States signal large catch-up potential if capital misallocation falls.",
+    "Africa's population reached 1.48 billion in 2024, with 230 million aged 15 to 24 and labor-force growth of 3.2 percent a year, the world's largest labor-force growth frontier, but manufacturing value added remains below global averages.",
+    "Informal employment is 58 percent in emerging markets and the global youth NEET rate is 22.4 percent; misallocation of capital and labor accounts for up to 30 to 50 percent of output losses relative to the frontier.",
+    "Latin America's 62 percent clean-energy electricity share offers a green production advantage, Southeast Asia's supply-chain integration supports upgrading beyond assembly, and Central Asia and the Caucasus depend on connectivity and logistics infrastructure.",
+    "Eastern Europe is at roughly 72 percent of the EU average GDP per capita; closing the gap now depends on R&D, digital adoption and human capital retention amid demographic aging, more than on further institutional alignment."
+  ],
+  "keywords": [
+    "Global Economic Convergence",
+    "Economic Geography",
+    "Africa",
+    "Southeast Asia",
+    "South Asia",
+    "Latin America",
+    "Central Asia",
+    "Caucasus",
+    "Eastern Europe",
+    "Industrialization",
+    "Demography",
+    "Clean Energy",
+    "2100 Outlook"
+  ],
+  "method": "Synthesis of verified multilateral and peer-reviewed sources (World Bank, IMF, UN DESA, ADB, EBRD, ECLAC, OECD, IEA, IRENA, ILO, WTO, Eurostat), each claim traced to an inline source ID. Projections to 2100 are conditional illustrations, not forecasts.",
+  "contents": [
+    "Abstract and Publication Metadata",
+    "1. Executive Summary and Core Findings",
+    "2. Theoretical Framework and Measurement Approach",
+    "3. Africa: The Long-Term Convergence Frontier",
+    "4. Southeast Asia: Industrial and Technological Upgrading",
+    "5. South Asia: Demographic and Productivity Convergence",
+    "6. Latin America: Productivity and Structural Transformation",
+    "7. Central Asia and the Caucasus: Connectivity and Integration",
+    "8. Eastern Europe: Institutional and Income Convergence"
+  ],
+  "backmatter": [
+    "References and Verified Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25465250",
+  "license": "CC BY 4.0"
+}
