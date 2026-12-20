@@ -1,0 +1,38 @@
+{
+  "slug": "economic-diffusion",
+  "title": "Economic Diffusion",
+  "subtitle": "Transmission Mechanisms, Multi-Scale Dynamics, Empirical Architecture, and Policy Design for Broad-Based Living-Standards Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "language": "en",
+  "pdf": "economic-diffusion.pdf",
+  "cover": "economic-diffusion.jpg",
+  "pages": 20,
+  "dek": "This monograph formalizes Economic Diffusion—the transmission and dissemination of economic capabilities, innovations, productivity improvements, resources, opportunities, and development outcomes across economic agents, sectors, geographic regions, and national economies—as a unifying macroeconomic heuristic for advancing living standards and Humanity's outlook this century. Operating across seven complementary transmission channels (trade integration, foreign direct investment, embodied technology adoption, tacit knowledge networks, labor mobility, financial integration and payment rails, and institutional standards) and six analytical layers, the framework shows that diffusion is not an automatic wave but a path-dependent process governed by absorptive capacity, WACC wedges, infrastructure bottlenecks, and multi-scale feedback loops. Linking directly to Clean Economic Convergence, the monograph develops an empirical measurement architecture (velocity, breadth, depth; HDRI and KDI), maps 2nd-, 3rd-, and 4th-order spillover cascades, and outlines a sequenced policy playbook for broad-based catch-up growth.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Technology & Innovation",
+    "Emerging Markets",
+    "Macroeconomic Policy"
+  ],
+  "abstract": [
+    "This monograph examines Economic Diffusion as the process by which economic capabilities, innovations, institutional practices, productivity improvements, and capital allocations propagate across heterogeneous agents, sectors, geographic regions, and national economies. Rather than treating diffusion as an exogenous residual or a uniform wave, the framework models it as a path-dependent process mediated by seven complementary transmission channels—trade and global value chains, foreign direct investment, embodied technology adoption, tacit knowledge transfer, labor mobility and diaspora networks, financial integration and payment rails, and institutional and regulatory standards—and governed by local absorptive capacity, network topology, and institutional complementarities.",
+    "Tracing multi-scale feedback dynamics from micro-level household utility and firm frontier–laggard dispersion to sectoral structural transformation, spatial core–periphery divergence, and national leapfrogging, the analysis establishes a direct link to Clean Economic Convergence. It provides an empirical measurement architecture distinguishing velocity, breadth, and depth alongside identification strategies for the H Heuristics Diffusion Readiness Index (HDRI) and Knowledge Diffusion Index (KDI), evaluates multidimensional 2nd-, 3rd-, and 4th-order spillover cascades and maladaptation guardrails, and presents a sequenced policy playbook—enabling conditions, absorptive capacity, WACC compression, and open-standards digital public infrastructure—for broad-based living-standards convergence."
+  ],
+  "keywords": [
+    "Economic Diffusion",
+    "Clean Economic Convergence",
+    "Absorptive Capacity",
+    "Technology & Knowledge Diffusion",
+    "Digital Public Infrastructure",
+    "WACC Compression",
+    "Living-Standards Convergence"
+  ],
+  "doi": "10.5281/zenodo.25463914",
+  "license": "CC BY 4.0"
+}
