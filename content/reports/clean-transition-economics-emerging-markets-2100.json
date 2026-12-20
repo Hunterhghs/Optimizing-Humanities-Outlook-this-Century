@@ -1,0 +1,65 @@
+{
+  "slug": "clean-transition-economics-emerging-markets-2100",
+  "title": "Clean Transition Economics in Emerging Markets Through 2100",
+  "subtitle": "Industrial Transformation, Energy Access, Investment Mobilization, Technological Diffusion, and Long-Term Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-20",
+  "updated": "2026-12-20",
+  "language": "en",
+  "pdf": "clean-transition-economics-emerging-markets-2100.pdf",
+  "cover": "clean-transition-economics-emerging-markets-2100.jpg",
+  "pages": 22,
+  "dek": "A 22-page report arguing the clean transition in emerging markets is an engine of productivity and convergence, not just a cost: emerging markets capture only about 15 percent of global clean investment, and high capital costs are the biggest barrier.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Energy Transition",
+    "Emerging Economies",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This report establishes an economic framework for analyzing how emerging-market and developing economies (EMDEs) can achieve a clean economic transition while accelerating productivity, industrial development, and income convergence through 2100. It asks how EMDEs can reconcile decarbonization with sustained industrialization and improved living standards, integrating multi-sector clean capital reconfiguration across power, transport, industry, buildings and cooling, agriculture and clean cooking, critical minerals, storage and grids, and hydrogen and fuels.",
+    "The analysis draws on IEA, IRENA, World Bank, IMF, IPCC, OECD, UNIDO, UNCTAD, WHO, ILO and Climate Policy Initiative data, spanning energy access and reliability, weighted average cost of capital (WACC), blended finance, technology diffusion, manufacturing upgrading, labor and just-transition dynamics, macro-fiscal stability, and convergence scenarios to 2050 and 2100.",
+    "High WACC is the single largest barrier to clean energy deployment in EMDEs, frequently negating the advantage of falling renewable costs. Universal energy access is a prerequisite for industrialization, and blended finance and WACC reduction are the primary levers for mobilizing capital. A well-managed transition drives productivity growth and convergence, and requires coordination across energy, industrial and social policy, fossil-subsidy reform, carbon pricing to create fiscal space, and social protection for informal workers."
+  ],
+  "findings": [
+    "Global clean energy investment reached about USD 2 trillion in 2024, but emerging markets captured only about 15 percent. Climate finance to EMDEs was 18 percent of global flows in 2021/22, and the IMF estimates EMDEs need USD 1 trillion a year of clean investment by 2030.",
+    "685 million people lack electricity and 2.3 billion lack clean cooking; electricity access in Sub-Saharan Africa was 48 percent in 2022.",
+    "The average WACC for renewable projects in Africa is about 11 percent, against roughly 5 percent in Europe, enough to render otherwise viable projects uneconomic.",
+    "Carbon pricing covers only 24 percent of global emissions at an average of USD 32 per tonne, and roughly 8 percent in EMDEs; global fossil subsidies are about USD 7 trillion.",
+    "Informal employment is roughly 60 percent of jobs in EMDEs, so a just transition needs social protection alongside industrial reconfiguration. Multidimensional poverty affects 25 percent of the EMDE population.",
+    "Under the Accelerated Transition scenario the income gap with advanced economies narrows substantially by 2100, while the Baseline leaves convergence stalled; policy choices in the next decade matter more than factor endowments."
+  ],
+  "keywords": [
+    "Clean Transition Economics",
+    "Clean Economic Convergence",
+    "Emerging Markets",
+    "Energy Transition",
+    "Industrial Transformation",
+    "Energy Access",
+    "Blended Finance",
+    "Technology Diffusion",
+    "Decarbonization",
+    "Living Standards",
+    "2100 Outlook"
+  ],
+  "method": "Synthesis of verified multilateral and peer-reviewed sources (IEA, IRENA, World Bank, IMF, IPCC, OECD, UNIDO, UNCTAD, WHO, ILO, Climate Policy Initiative), each claim traced to an inline source ID. Scenarios to 2100 are conditional illustrations, not forecasts.",
+  "contents": [
+    "Abstract and Publication Metadata",
+    "1. Executive Summary and Core Findings",
+    "2. Energy Access, Reliability, and Multi-Sector Reconfiguration",
+    "3. Investment Mobilization, WACC, and Blended Finance",
+    "4. Technology Diffusion, Manufacturing Upgrading, and Industrial Transformation",
+    "5. Labor Markets, Just Transition, and Human Development",
+    "6. Macroeconomic Stability, Fiscal Frameworks, and Climate Risk",
+    "7. Long-Term Convergence Scenarios to 2050 and 2100"
+  ],
+  "backmatter": [
+    "References and Verified Source Ledger"
+  ],
+  "doi": "10.5281/zenodo.25465389",
+  "license": "CC BY 4.0"
+}
