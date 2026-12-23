@@ -1,0 +1,41 @@
+{
+  "slug": "climate-resilient-agriculture-food-security-21st-century",
+  "title": "Climate-Resilient Agriculture and Food Security in the 21st Century",
+  "subtitle": "Climate-Smart Agronomy, Solar Irrigation and Cold Chains, Stress-Tolerant Crops, Digital Advisories, and Smallholder Productivity Across Developing Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "language": "en",
+  "pdf": "climate-resilient-agriculture-food-security-21st-century.pdf",
+  "cover": "climate-resilient-agriculture-food-security-21st-century.jpg",
+  "pages": 22,
+  "dek": "This report evaluates how climate-smart agronomy, solar irrigation, cold chains, stress-tolerant crops, digital advisories, and parametric insurance can close the agricultural adaptation gap and secure food systems across developing economies through the 21st century.",
+  "topics": [
+    "Climate Adaptation",
+    "Clean Economic Convergence",
+    "Emerging Markets",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This report examines climate-resilient agriculture and global food security across the 21st century, focusing on Sub-Saharan Africa, South Asia, Southeast Asia, and Latin America. The core research question asks how targeted investments in climate-smart agronomy, solar irrigation, cold chains, stress-tolerant crops, digital advisories, and parametric insurance can close the adaptation gap and secure food systems amid rising demand. Grounded in FAO SOFI/SOFA, IFPRI, CGIAR, World Bank, IPCC AR6, WFP, IFAD, OECD-FAO, UNEP, GCA, and peer-reviewed literature, the analysis synthesizes hunger projections, yield vulnerability to heat and hydrological extremes, and the economics of adaptation across developing economies.",
+    "Headline findings indicate that climate change has reduced African agricultural productivity growth by 34% since 1961, with major cereal yields declining approximately 6% per 1°C of warming even as food demand rises 50% by 2050. Stress-tolerant maize varieties deliver 20% yield gains under stress, solar irrigation costs have fallen 80% since 2010, cold chains can cut post-harvest losses by up to 40%, and adaptation finance yields average benefit-cost ratios of 4:1. The report concludes that a triple-dividend framework—avoided losses, productivity gains, and broader development benefits—justifies approximately $260 billion in annual investment in climate-resilient agriculture, advancing Clean Economic Convergence and improving living standards throughout the century."
+  ],
+  "keywords": [
+    "Climate-Resilient Agriculture",
+    "Food Security",
+    "Climate Adaptation Economics",
+    "Stress-Tolerant Crops",
+    "Solar Irrigation",
+    "Post-Harvest Cold Chains",
+    "Soil Health",
+    "Parametric Crop Insurance",
+    "Water-Energy-Food Nexus",
+    "Clean Economic Convergence"
+  ],
+  "doi": "10.5281/zenodo.25550615",
+  "license": "CC BY 4.0"
+}

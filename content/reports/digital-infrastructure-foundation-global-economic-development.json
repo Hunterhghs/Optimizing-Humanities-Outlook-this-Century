@@ -1,0 +1,41 @@
+{
+  "slug": "digital-infrastructure-foundation-global-economic-development",
+  "title": "Digital Infrastructure as a Foundation for Global Economic Development",
+  "subtitle": "Broadband Connectivity, Digital Public Infrastructure, Active Financial Inclusion, Productivity Multipliers, and Inclusive Growth Across Developing Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "language": "en",
+  "pdf": "digital-infrastructure-foundation-global-economic-development.pdf",
+  "cover": "digital-infrastructure-foundation-global-economic-development.jpg",
+  "pages": 24,
+  "dek": "This report examines how physical connectivity stacks—subsea cables, fiber, 4G/5G, LEO satellite, IXPs, and regional data centers—combined with Digital Public Infrastructure drive productivity, SME formalization, and inclusive growth across developing economies.",
+  "topics": [
+    "Digital Infrastructure",
+    "Clean Economic Convergence",
+    "Emerging Markets",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This report examines digital infrastructure as a foundational pillar of global economic development across Sub-Saharan Africa, South Asia, Southeast Asia, and Latin America. The central research question asks how the physical connectivity stack—subsea cables, terrestrial fiber, 4G/5G mobile broadband, LEO satellite backhaul, IXPs, and regional data centers—combined with Digital Public Infrastructure (digital identity, instant payment rails, consent-based data exchange), drives productivity, SME formalization, and inclusive growth. Drawing on ITU, World Bank Digital Development, ID4D, Global Findex, GSMA, UNCTAD, OECD, UNDP, IMF, AfDB, ADB, and peer-reviewed development economics, the analysis establishes that every 10% increase in broadband penetration drives approximately 1.38% GDP growth in developing economies, while DPI adoption can yield potential GDP gains of 3.5% and instant payment rails reduce transaction costs by up to 90%.",
+    "Headline findings indicate that last-mile connectivity and affordability remain primary barriers to rural and gender inclusion, while IXP localization and open-access wholesale models reduce latency, costs, and infrastructure duplication. Clean energy-digital co-deployment is shown essential for sustainable data center and telecom expansion, with digital technologies enabling up to 20% emissions reductions across other sectors. Policy implications emphasize efficient Universal Service Fund disbursement, regulatory harmonization on data protection, and blended finance mechanisms to align digital development with climate objectives. The report concludes that coordinated investment in physical and digital infrastructure constitutes the foundation for clean economic convergence and improved living standards across developing economies this century."
+  ],
+  "keywords": [
+    "Digital Infrastructure Economics",
+    "Digital Public Infrastructure",
+    "Broadband Connectivity",
+    "Instant Payment Rails",
+    "Active Financial Inclusion",
+    "SME Productivity",
+    "Data Centers",
+    "Energy-Digital Co-Deployment",
+    "Clean Economic Convergence",
+    "Global Development"
+  ],
+  "doi": "10.5281/zenodo.25550607",
+  "license": "CC BY 4.0"
+}

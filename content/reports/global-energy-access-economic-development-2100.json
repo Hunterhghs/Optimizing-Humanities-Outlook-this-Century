@@ -1,0 +1,41 @@
+{
+  "slug": "global-energy-access-economic-development-2100",
+  "title": "Global Energy Access and Economic Development Through 2100",
+  "subtitle": "Multi-Tier Electrification, Productive-Use Infrastructure, Clean Convergence, and Century-Scale Growth Across Developing Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "language": "en",
+  "pdf": "global-energy-access-economic-development-2100.pdf",
+  "cover": "global-energy-access-economic-development-2100.jpg",
+  "pages": 20,
+  "dek": "This report examines the structural relationship between reliable modern energy access and long-run economic development across Sub-Saharan Africa, South Asia, Southeast Asia, and Latin America through 2100. Applying the Multi-Tier Framework (Tiers 0–5), it analyzes electrification pathways, productive-use infrastructure, clean cooking and cooling transitions, and WACC compression to advance Clean Economic Convergence and rising living standards.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Energy Access",
+    "Infrastructure & Energy",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This report examines the structural relationship between reliable modern energy access and long-run economic development across Sub-Saharan Africa, South Asia, Southeast Asia, and Latin America through 2100. Grounded in data from the IEA, World Bank ESMAP, IRENA, SEforALL, UN DESA, AfDB, ADB, OECD, and IPCC, the study applies the Multi-Tier Framework (Tiers 0–5) to analyze electrification pathways, productive-use infrastructure, clean cooking and cooling transitions, and the comparative economics of decentralized solar-battery microgrids versus utility grid expansion. The central research question asks how universal clean energy access can drive Clean Economic Convergence, labor productivity gains, and improved living standards amid century-scale demographic expansion and binding 1.5°C carbon constraints.",
+    "Headline findings indicate that Sub-Saharan Africa and South Asia face the most acute access deficits, with Sub-Saharan Africa projected to account for 50% of global population growth from 2024 to 2100. Productive-use energy—including solar-powered irrigation and agricultural cold chains—can raise incomes by up to 30% and prevent up to 40% of post-harvest food loss, while transitioning 2.3 billion people to clean cooking could avert approximately 3.2 million premature deaths annually. Achieving universal electricity access by 2030 requires roughly $45 billion in annual investment, necessitating WACC compression through blended finance and risk-mitigation instruments to mobilize private capital. The report concludes that coordinated integration of grid extension, mini-grids, and off-grid solutions is essential for developing economies to escape the middle-income trap, and that universal clean energy access by 2100 is both achievable and indispensable for optimizing humanity's long-term outlook."
+  ],
+  "keywords": [
+    "Energy Access Economics",
+    "Clean Economic Convergence",
+    "Multi-Tier Electrification",
+    "Productive-Use Infrastructure",
+    "Solar Mini-Grids",
+    "Clean Cooking",
+    "Cooling Access",
+    "WACC Compression",
+    "Developing Economies",
+    "2100 Outlook"
+  ],
+  "doi": "10.5281/zenodo.25550592",
+  "license": "CC BY 4.0"
+}
