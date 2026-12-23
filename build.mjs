@@ -1070,7 +1070,6 @@ function sitemap(reports) {
     { loc: `${SITE}/reports/`, pri: '0.9', freq: 'weekly', lastmod: latest },
     { loc: `${SITE}/about/`, pri: '0.4', freq: 'yearly' },
     ...reports.map((r) => ({ loc: r.absUrl, pri: '0.8', freq: 'monthly', lastmod: r.updated })),
-    ...reports.map((r) => ({ loc: r.pdfAbsUrl, pri: '0.7', freq: 'yearly', lastmod: r.updated })),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
