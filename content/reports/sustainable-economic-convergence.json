@@ -1,0 +1,45 @@
+{
+  "slug": "sustainable-economic-convergence",
+  "title": "Sustainable Economic Convergence",
+  "subtitle": "Accelerating Global Prosperity, Productivity, and Human Development Without Environmental Overshoot",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "language": "en",
+  "pdf": "sustainable-economic-convergence.pdf",
+  "cover": "sustainable-economic-convergence.jpg",
+  "pages": 24,
+  "dek": "Develops Sustainable Economic Convergence as an integrated analytical and policy framework uniting classical convergence empirics, clean-technology cost curves, WACC compression, institutional governance, and multidimensional human development to accelerate living standards across emerging economies inside planetary guardrails.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Technology & Innovation",
+    "Emerging Markets",
+    "Development Finance"
+  ],
+  "abstract": [
+    "For most of the past two centuries, modern economic growth widened disparities between rich and poor nations while relying on carbon-intensive energy, extractive materials, and fragile ecosystems. Rapidly falling costs for solar photovoltaics (−91% LCOE, 2010–2026), wind power, battery storage, and digital infrastructure now enable emerging markets and developing economies (EMDEs) to accelerate prosperity without repeating the high-emission industrialization pathways of the nineteenth and twentieth centuries.",
+    "This monograph develops Sustainable Economic Convergence as an integrated analytical and policy framework uniting five mutually reinforcing levers: innovation diffusion, clean technology, infrastructure investment, institutional development, and productivity growth. Synthesizing neoclassical and post-1995 unconditional convergence empirics (Barro & Sala-i-Martin, 1992; Patel, Sandefur & Subramanian, 2021; Kremer, Willis & You, 2022; Rodrik, 2013), clean-tech Wright’s Law learning curves (Way et al., 2022), the $1 trillion/year external EMDC climate-development finance benchmark (IHLEG), polycentric commons governance (Ostrom, 1990), and capabilities-based wellbeing (Sen, 1999; UNDP), it identifies the absorptive-capacity and cost-of-capital wedges that hold back catch-up growth. Three illustrative 2025–2050 scenarios highlight an estimated +$18.1k/capita EMDE PPP income dividend under high-diffusion, low-WACC clean convergence relative to baseline, paired with a sequenced 2026–2035 policy architecture and scorecard."
+  ],
+  "keywords": [
+    "Sustainable Convergence",
+    "Sustainable Economic Convergence",
+    "Economic Convergence",
+    "Clean Economic Convergence",
+    "Clean Technology Diffusion",
+    "WACC Compression",
+    "Blended Finance",
+    "Development Finance",
+    "Productivity Growth",
+    "Human Development",
+    "Decoupling",
+    "Planetary Boundaries",
+    "Emerging Markets",
+    "H Heuristics"
+  ],
+  "doi": "10.5281/zenodo.25612031",
+  "license": "CC BY 4.0"
+}
