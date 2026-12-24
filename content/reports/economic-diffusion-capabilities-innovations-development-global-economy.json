@@ -1,0 +1,43 @@
+{
+  "slug": "economic-diffusion-capabilities-innovations-development-global-economy",
+  "title": "Economic Diffusion",
+  "subtitle": "How Capabilities, Innovations, Technologies, Knowledge, Productivity, and Development Opportunities Spread Through the Global Economy",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "language": "en",
+  "pdf": "economic-diffusion-capabilities-innovations-development-global-economy.pdf",
+  "cover": "economic-diffusion-capabilities-innovations-development-global-economy.jpg",
+  "pages": 24,
+  "dek": "Formalizes Economic Diffusion as an integrated field spanning innovation diffusion, digital and AI scaling, firm-level productivity dispersion, and macroeconomic breadth tracking, showing why arrival of technology is not absorption and how policy can broaden shared prosperity through 2035.",
+  "topics": [
+    "Technology & Innovation",
+    "Economic Convergence",
+    "Macroeconomic Policy",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "Invention creates the frontier of economic possibility; economic diffusion determines how broadly that frontier improves living standards. This monograph formalizes Economic Diffusion as the process through which economic capabilities, innovations, technologies, knowledge, productivity, resources, and development opportunities spread across individuals, institutions, industries, regions, and national economies, bridging classical innovation theory, international economics, productivity dispersion, digital and AI scaling, and macroeconomic breadth tracking.",
+    "The analysis applies three lenses. Lens 1 draws on Griliches, Rogers, Bass, and Comin and Mestieri, who find a mean adoption lag of 42 years across 25 technologies but non-Western intensity of use at only 47% of Western levels, amplifying income dispersion by about 2.9 times. Lens 2 examines digital and AI diffusion, where PwC (2026) finds 20% of organizations capture 74% of AI-driven value and the IMF AI Preparedness Index runs from 0.68 in advanced economies to 0.32 in low-income countries. Lens 3 covers OECD frontier-versus-laggard dispersion, cross-border transmission through trade, FDI, and mobility, absorptive capacity, and diffusion indices. The monograph closes with a five-pillar policy architecture for 2026-2035 sequenced across income tiers."
+  ],
+  "keywords": [
+    "Economic Diffusion",
+    "innovation diffusion",
+    "technology diffusion",
+    "AI diffusion",
+    "productivity dispersion",
+    "absorptive capacity",
+    "economic complexity",
+    "productivity J-curve",
+    "digital public infrastructure",
+    "economic convergence",
+    "diffusion indices",
+    "H Heuristics"
+  ],
+  "doi": "10.5281/zenodo.25608413",
+  "license": "CC BY 4.0"
+}
