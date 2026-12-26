@@ -1,0 +1,43 @@
+{
+  "slug": "distributed-energy-economics",
+  "title": "Distributed Energy Economics: Formally Establishing the Field",
+  "subtitle": "Disciplinary Foundations, Value-Stack Mechanics, Speed-to-Power Premiums, Decentralized Financing, and Global Development Architecture",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-25",
+  "updated": "2026-12-25",
+  "language": "en",
+  "pdf": "distributed-energy-economics.pdf",
+  "cover": "distributed-energy-economics.jpg",
+  "pages": 21,
+  "dek": "Formally establishes Distributed Energy Economics as a structured economic subfield covering decentralized generation, storage, management, and localized distribution infrastructure—defining four core axioms, value-stack and speed-to-power mechanics, market coordination layers, and financing architectures advancing Clean Economic Convergence and living standards globally.",
+  "topics": [
+    "Clean Energy",
+    "Clean Economic Convergence",
+    "Development Finance",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report formally establishes Distributed Energy Economics as a structured economic subfield defined by the study of economic systems, technologies, financing mechanisms, and market structures governing energy generated, stored, managed, and distributed through decentralized infrastructure. Addressing the central question of how distributed energy systems transform energy from a centrally supplied utility into a locally productive, resilient infrastructure network, the analysis delineates disciplinary boundaries from utility regulation, Energy Access Economics, and Clean Transition Economics through four core axioms: modularity, locational value, consumer-producer agency, and speed-to-power as an economic variable. Empirical scope spans advanced and emerging economies, integrating techno-economic modeling, market-design analysis, and development-impact assessment grounded in IEA, IRENA, World Bank ESMAP, NREL, LBNL, DOE, FERC, and peer-reviewed sources.",
+    "Headline findings demonstrate that modular solar PV and battery storage have achieved levelized cost competitiveness across key behind-the-meter segments, while multi-year interconnection queues generate quantifiable speed-to-power premiums for distributed resources capable of faster deployment. Demand-charge management, time-of-use shifting, grid deferral value, and monetized resilience further establish value-stack mechanics distinct from traditional LCOE analysis. Virtual power plants, transactive energy, value-of-DER tariffs, and FERC Order 2222 wholesale-market access are evaluated as coordination layers for realizing distributed asset value. In the Global South, solar-battery mini-grids, productive-use agriculture and cold chains, PAYGO financing, and weighted-average-cost-of-capital compression are shown to advance Clean Economic Convergence by linking energy access to living standards and human development. Policy implications prioritize interconnection reform, location-specific compensation, grid-modernization investment, and innovative capital-stack architectures to optimize distributed energy economics this century."
+  ],
+  "keywords": [
+    "Distributed Energy Economics",
+    "Distributed Energy Resources",
+    "Microgrids",
+    "Virtual Power Plants",
+    "Battery Storage",
+    "Speed-to-Power Premium",
+    "Grid Deferral Value",
+    "Demand Charge Management",
+    "Energy Access",
+    "Clean Economic Convergence",
+    "WACC Compression",
+    "H Heuristics"
+  ],
+  "doi": "10.5281/zenodo.25644403",
+  "license": "CC BY 4.0"
+}
