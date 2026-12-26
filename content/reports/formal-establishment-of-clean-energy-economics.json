@@ -1,0 +1,43 @@
+{
+  "slug": "formal-establishment-of-clean-energy-economics",
+  "title": "The Formal Establishment of Clean Energy Economics",
+  "subtitle": "Foundations, Scope, Analytical Architecture, and Institutional Record of an Emerging Economic Subfield",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "language": "en",
+  "pdf": "formal-establishment-of-clean-energy-economics.pdf",
+  "cover": "formal-establishment-of-clean-energy-economics.jpg",
+  "pages": 24,
+  "dek": "Codifies Clean Energy Economics as a distinct applied economic subfield—uniting four functional mechanisms (development, diffusion, financing, and adoption) with four core outcome objectives (productivity, sustainability, energy accessibility, and long-term economic convergence) alongside JEL positioning and a 2026–2030 research agenda.",
+  "topics": [
+    "Clean Energy",
+    "Clean Economic Convergence",
+    "Development Finance",
+    "Macroeconomic Policy"
+  ],
+  "abstract": [
+    "Clean energy has crossed an irreversible macroeconomic threshold: according to the IEA World Energy Investment 2026, global energy investment is projected at $3.4 trillion in 2026, with $2.2 trillion flowing to clean energy technologies, grids, and storage compared with $1.2 trillion directed to oil, gas, and coal. This founding monograph formally establishes Clean Energy Economics as a distinct, coherent applied subfield defined by the study of the economic development, diffusion, financing, and adoption of clean energy systems to advance productivity, sustainability, energy accessibility, and long-term economic convergence.",
+    "Building on ninety years of foundational scholarship—from Hotelling (1931) and Wright (1936) through Nordhaus, Stern, Acemoglu et al. (2012), and Way et al. (2022)—and extending H Heuristics Research’s December 17, 2026 empirical monograph Clean Energy Economics (DOI: 10.5281/zenodo.25342934), the monograph sets out a canonical four-by-four architecture, explicit scope boundaries, cross-cutting JEL classification intersections (Q40–Q42, Q54–Q58, G12–G32, O13–O44, L52/L94), and a verified 1931–2026 institutional chronology. Synthesizing empirical benchmarks on Wright’s Law cost collapse (−90% utility solar PV LCOE, 2010–2025), system-cost escalation (VALCOE), WACC asymmetry (3.8% in Europe vs. 12.0% in Sub-Saharan Africa), transmission queues, clean firm power, and the 655 million unelectrified population (33.6 W vs. 1,224 W per capita), it concludes with four falsifiable hypotheses and a five-phase 2026–2030 research roadmap."
+  ],
+  "keywords": [
+    "Clean Energy Economics",
+    "Clean Economic Convergence",
+    "Energy Transition",
+    "WACC Asymmetry",
+    "Wright Law Learning Curves",
+    "System Cost",
+    "VALCOE",
+    "Energy Access",
+    "Blended Finance",
+    "Clean Firm Power",
+    "JEL Classification",
+    "H Heuristics"
+  ],
+  "doi": "10.5281/zenodo.25665199",
+  "license": "CC BY 4.0"
+}
