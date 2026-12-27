@@ -1,0 +1,43 @@
+{
+  "slug": "decarbonization-economics",
+  "title": "Decarbonization Economics",
+  "subtitle": "Costs, Investments, Policy Tools, Grid Reliability, and the Macroeconomic Foundations of Net-Zero Growth",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "language": "en",
+  "pdf": "decarbonization-economics.pdf",
+  "cover": "decarbonization-economics.jpg",
+  "pages": 24,
+  "dek": "Formalizes Decarbonization Economics as an integrated field examining the costs, investments, policy tools, grid reliability, and macroeconomic trade-offs of cutting greenhouse gas emissions toward net-zero targets while sustaining productivity, economic growth, and global convergence.",
+  "topics": [
+    "Clean Energy",
+    "Macroeconomic Policy",
+    "Development Finance",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "Decarbonization Economics examines the costs, investments, policy tools, and macroeconomic trade-offs of cutting greenhouse gas emissions toward net-zero targets while keeping grids reliable and economies growing. Global energy investment reached approximately $3.3 trillion in 2025, with clean energy ($2.2 trillion) attracting double the capital of fossil fuels ($1.1 trillion), yet reaching the ~$4.5 trillion annual 2030 clean-energy benchmark requires closing acute shortfalls in grids, firming capacity, low-emissions fuels, and emerging-market financing (IEA, 2025).",
+    "Positioned across five primary JEL codes (Q43, Q54, Q55, Q58, O44), this 24-page monograph synthesizes decoupling and the Kaya identity, static versus dynamic marginal abatement cost curves (IPCC AR6 WGIII), transmission bottlenecks and clean firm power above 50–60% variable renewable shares, directed technical change and hard-to-abate industrial pathways, and global carbon pricing (87 policies covering 29% of GHG emissions and raising $107B+ in 2025; World Bank, 2026) alongside EU CBAM and revenue recycling. It closes with an analysis of the 5–7 percentage-point EMDE WACC penalty, green industrialization without carbon lock-in, and a five-phase 2026–2030 research roadmap with four falsifiable hypotheses backed by 36 verified external references."
+  ],
+  "keywords": [
+    "Decarbonization Economics",
+    "Net-Zero Growth",
+    "Absolute Decoupling",
+    "Carbon Pricing",
+    "EU CBAM",
+    "Grid Reliability",
+    "Clean Firm Power",
+    "WACC Asymmetry",
+    "Blended Finance",
+    "Marginal Abatement Cost",
+    "Clean Economic Convergence",
+    "H Heuristics"
+  ],
+  "doi": "10.5281/zenodo.25672784",
+  "license": "CC BY 4.0"
+}
