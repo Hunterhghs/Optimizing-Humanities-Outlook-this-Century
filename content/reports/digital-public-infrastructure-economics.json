@@ -1,0 +1,40 @@
+{
+  "slug": "digital-public-infrastructure-economics",
+  "title": "Digital Public Infrastructure Economics: Formally Establishing the Field",
+  "subtitle": "Shared Digital Rails, Transaction-Cost Compression, Fiscal Multipliers, and Inclusive Economic Convergence Across Emerging and Advanced Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "language": "en",
+  "pdf": "digital-public-infrastructure-economics.pdf",
+  "cover": "digital-public-infrastructure-economics.jpg",
+  "pages": 22,
+  "dek": "Formally establishes Digital Public Infrastructure Economics (DPIE) as a distinct economic subfield analyzing shared, interoperable digital rails—digital identity, instant payments, data exchange, registries, digital government, and connectivity—that compress transaction costs, reduce fiscal leakage, prevent platform lock-in, and accelerate inclusive economic convergence.",
+  "topics": [
+    "Digital Infrastructure",
+    "Development Finance",
+    "Clean Economic Convergence",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report formally establishes Digital Public Infrastructure Economics (DPIE) as a distinct economic subfield concerned with the creation, financing, deployment, and maintenance of shared, interoperable digital rails—including digital identity, fast payment systems, data exchange, digital registries, digital government, and digital connectivity. The central research question examines how these public-good infrastructures compress transaction costs, reshape market competition by mitigating private platform lock-in, and redistribute fiscal burdens across governments, firms, and households. Drawing on empirical evidence from India Stack (Aadhaar/UPI), Brazil Pix, Estonia X-Road, Thailand PromptPay, World Bank ID4D, BIS fast payments, IMF fiscal transfer efficiency, and UNDP DPI Safeguards, the analysis demonstrates that DPI functions analogously to roads and power grids, generating non-rivalrous public goods with positive externalities that expand state capacity and fiscal multipliers.",
+    "Headline findings indicate that interoperable DPI significantly reduces fiscal leakage through formalization and direct transfers, accelerates the velocity of money, and formalizes informal economic activity to broaden the tax base. Case evidence confirms that zero-cost instant payments and digital registries drive rapid financial inclusion, improve gender equity, and lower administrative costs across emerging and advanced economies. The report concludes that DPI enables clean economic convergence by allowing emerging economies to bypass legacy analog institutional constraints, thereby translating digital productivity gains into higher living standards and reduced inequality. Policy implications emphasize the necessity of DPI safeguards and governance frameworks to protect privacy, inclusion, and public trust while establishing standardized metrics for cross-national comparison."
+  ],
+  "keywords": [
+    "Digital Public Infrastructure Economics",
+    "DPIE",
+    "Digital Identity",
+    "Fast Payment Systems",
+    "Data Exchange",
+    "Digital Registries",
+    "Digital Government",
+    "Clean Economic Convergence",
+    "Financial Inclusion"
+  ],
+  "doi": "10.5281/zenodo.25697271",
+  "license": "CC BY 4.0"
+}
