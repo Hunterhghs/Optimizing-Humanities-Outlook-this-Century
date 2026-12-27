@@ -1,0 +1,41 @@
+{
+  "slug": "distributed-energy-finance",
+  "title": "Distributed Energy Finance: Formally Establishing the Field",
+  "subtitle": "Capital Stacks, Portfolio Aggregation, Blended De-Risking, PAYGO & Securitization, and Financing Decentralized Energy Infrastructure Across Developing Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "language": "en",
+  "pdf": "distributed-energy-finance.pdf",
+  "cover": "distributed-energy-finance.jpg",
+  "pages": 23,
+  "dek": "Formally establishes Distributed Energy Finance as a structured subfield at the intersection of development economics, clean energy finance, and infrastructure development—addressing the $30B/yr electricity-access investment gap via portfolio aggregation, warehouse credit, green securitization, blended first-loss capital, and local-currency FX de-risking.",
+  "topics": [
+    "Clean Energy",
+    "Development Finance",
+    "Clean Economic Convergence",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report formally establishes Distributed Energy Finance as a structured subfield at the intersection of development economics, clean energy finance, and energy infrastructure development. Addressing the core research question of how financial resources can be mobilized and allocated to scale decentralized energy infrastructure in regions with limited or unreliable centralized grids, the study defines canonical boundaries distinguishing the field from Distributed Energy Economics, Clean Development Finance, and Clean Finance Economics. Empirically grounded in data from the IEA, World Bank ESMAP, IFC, SEforALL, IRENA, OECD, GOGLA, CPI, AfDB, ADB, and IMF, the analysis covers rooftop and community solar, battery storage, mini-grids, EV charging, and productive-use appliances across Sub-Saharan Africa, South Asia, Southeast Asia, and Latin America.",
+    "Headline findings indicate an annual investment gap of approximately $30 billion for electricity access, rising to $60 billion annually required for universal access by 2030, while distributed energy receives only 11% of tracked finance for electricity access in high-impact countries. The report identifies portfolio aggregation, warehouse credit facilities, and asset-backed securitization as necessary mechanisms to solve the small-ticket financing problem, and demonstrates that blended finance structures using concessional first-loss capital and DFI credit guarantees compress WACC to mobilize institutional capital. Policy implications emphasize regulatory enablers—including licensing, tariff structures, and FX hedging—and an empirical research agenda prioritizing PAYGO receivables performance and securitization track records to advance Clean Economic Convergence."
+  ],
+  "keywords": [
+    "Distributed Energy Finance",
+    "Portfolio Aggregation",
+    "Blended Finance",
+    "PAYGO Receivables",
+    "Mini-Grid Financing",
+    "WACC Compression",
+    "Results-Based Financing",
+    "Green Securitization",
+    "Counterparty Credit",
+    "Clean Economic Convergence"
+  ],
+  "doi": "10.5281/zenodo.25673794",
+  "license": "CC BY 4.0"
+}
