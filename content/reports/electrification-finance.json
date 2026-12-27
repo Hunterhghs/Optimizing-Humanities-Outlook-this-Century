@@ -1,0 +1,39 @@
+{
+  "slug": "electrification-finance",
+  "title": "Electrification Finance: Formally Establishing the Field",
+  "subtitle": "Capital Structures, Public Incentives, Risk-Sharing Mechanisms, and End-Use Financing Across Power Grids, Buildings, Transport, and Industry",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "language": "en",
+  "pdf": "electrification-finance.pdf",
+  "cover": "electrification-finance.jpg",
+  "pages": 22,
+  "dek": "Formally establishes Electrification Finance as a distinct economic and financial subfield covering four capital verticals—Power Grids & Storage, Buildings, Transport, and Industry—showing how WACC compression, blended risk-sharing, green bonds, and PAYGO/on-bill models close the multi-trillion-dollar electrification investment gap.",
+  "topics": [
+    "Clean Energy",
+    "Development Finance",
+    "Clean Economic Convergence",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report formally establishes Electrification Finance as a distinct economic and financial subfield dedicated to the capital structures, public incentives, and risk-sharing mechanisms required to mobilize capital for the shift from fossil fuels to electricity. Addressing the research question of how capital allocation frameworks can bridge the multi-trillion-dollar annual investment gap in electrification, the study synthesizes empirical evidence from the IEA, IRENA, World Bank (ESMAP), IMF, OECD, IFC, and Climate Policy Initiative. It defines four capital verticals—Power Grids & Storage, Buildings, Transport, and Industry—and analyzes the structural transition from operational expenditure (OpEx) on fuel to capital expenditure (CapEx) on infrastructure and equipment.",
+    "Headline findings indicate that WACC compression in Emerging Markets and Developing Economies (EMDEs) is the most critical financial lever for viability, as high costs of capital can increase the levelized cost of electricity (LCOE) for renewable projects by up to 40%. The report evaluates blended finance, FX and offtaker risk-sharing, green bonds, securitization, and end-use models such as on-bill financing and PAYGO. Policy implications emphasize that targeted WACC reduction and standardized institutional metrics are essential to catalyze private capital and achieve Clean Economic Convergence across grid modernization and end-use electrification."
+  ],
+  "keywords": [
+    "Electrification Finance",
+    "Grid Modernization Finance",
+    "Blended Finance",
+    "WACC Compression",
+    "Clean Economic Convergence",
+    "Energy Access Finance",
+    "Green Bonds",
+    "End-Use Electrification"
+  ],
+  "doi": "10.5281/zenodo.25699796",
+  "license": "CC BY 4.0"
+}
