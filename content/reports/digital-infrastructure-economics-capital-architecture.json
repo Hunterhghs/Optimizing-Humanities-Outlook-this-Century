@@ -1,0 +1,39 @@
+{
+  "slug": "digital-infrastructure-economics-capital-architecture",
+  "title": "Digital Infrastructure Economics: Capital Architecture, Compute Capacity, and Global Economic Convergence",
+  "subtitle": "Capital Architecture, Compute Capacity, Shared Digital Rails, and Global Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "language": "en",
+  "pdf": "digital-infrastructure-economics-capital-architecture.pdf",
+  "cover": "digital-infrastructure-economics-capital-architecture.jpg",
+  "pages": 20,
+  "dek": "Synthesizes Digital Infrastructure Economics across an interconnected three-layer substrate—physical compute and submarine cables, shared digital public infrastructure (DPI), and application-layer cloud spillovers—showing how AI-era CapEx (60–70% compute, power, and cooling) and blended finance advance Clean Economic Convergence.",
+  "topics": [
+    "Digital Infrastructure",
+    "Development Finance",
+    "Clean Economic Convergence",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report investigates how capital architecture, compute capacity, and shared digital rails are financed, deployed, and utilized to drive productivity and long-term economic convergence. Treating telecom, data centers, and software as an interconnected three-layer substrate—physical and compute infrastructure, shared digital public infrastructure (DPI), and application-layer services—the study synthesizes established Digital Infrastructure Economics to operationalize a framework spanning submarine cables, IXPs, hyperscale AI data centers, digital ID, real-time payments, and cloud platforms. Empirical analysis covers broadband affordability and deployment gaps in emerging economies, AI-era data center capital mechanics, and GDP/TFP spillovers across the substrate.",
+    "Headline findings indicate that AI-era data center CapEx is dominated by compute, power, and cooling (60–70%), with physical shells representing only 30–40% of capital outlay; a 10-percentage-point increase in broadband penetration is associated with 1.35% GDP growth in developing countries; and digital adoption contributes 0.5 percentage points to TFP growth in advanced economies, alongside a 30% productivity gap between digital leaders and laggards. The report concludes that blended infrastructure finance—combining public guarantees, universal service funds, and private capital—is essential to close capacity gaps, including Africa’s estimated 600 MW data center deficit requiring approximately $2 billion in investment. Policy implications prioritize coordinated cross-layer investment to advance Clean Economic Convergence and improve living standards this century."
+  ],
+  "keywords": [
+    "Digital Infrastructure Economics",
+    "Broadband Networks",
+    "Hyperscale Data Centers",
+    "Compute Capacity",
+    "Submarine Cables",
+    "Digital Public Infrastructure",
+    "Cloud Computing",
+    "Clean Economic Convergence"
+  ],
+  "doi": "10.5281/zenodo.25697600",
+  "license": "CC BY 4.0"
+}
