@@ -1,0 +1,44 @@
+{
+  "slug": "solar-energy-diffusion",
+  "title": "Solar Energy Diffusion",
+  "subtitle": "Photovoltaic Scaling, S-Curve Adoption, Industrial Supply Chains, Policy Design, Peer Effects, and Global Energy Convergence",
+  "authors": [
+    "Hunter R. Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "language": "en",
+  "pdf": "solar-energy-diffusion.pdf",
+  "cover": "solar-energy-diffusion.jpg",
+  "pages": 24,
+  "dek": "Examines how solar photovoltaics scale from early niches to global mass-market infrastructure—integrating Rogers and Bass S-curve adoption, Wright’s Law learning curves, China’s supply-chain concentration, policy sequencing, spatial peer effects (~11% marketing multiplier), WACC asymmetry, and storage co-diffusion across 24 pages.",
+  "topics": [
+    "Clean Energy",
+    "Technology Diffusion",
+    "Clean Economic Convergence",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "Solar Energy Diffusion is the study of how solar energy technologies, infrastructure, and adoption spread across economies, industries, geographic regions, and populations over time. Having crossed 1 TW of cumulative global capacity in 2022, 2 TW in 2024, and approaching 2.9 TW by end-2025—with a record 647 GW added in 2025 and 2,131 TWh generated in 2024 (+29% YoY)—solar PV has achieved the fastest sustained scaling trajectory in modern energy history.",
+    "This 24-page monograph treats solar diffusion as a coupled socio-technical system separating fast hardware diffusion (modules crossing oceans in weeks, ~99% four-decade cost collapse, factory-gate prices near $0.14–$0.25/W) from slow complementary diffusion (soft costs exceeding 50% in the U.S., interconnection queues, certified electrician workforces, and WACC spreads exceeding 400–800 bps in emerging markets). Anchored in Ember, IEA, IRENA, NREL, LBNL, and peer-reviewed diffusion literature, it examines China’s upstream manufacturing concentration (79% polysilicon, 97% wafers, 85% cells, 75% modules), demand-pull policy sequencing, causal spatial peer effects (~11% social multiplier of marketing; Bollinger & Gillingham, 2012), LFP battery storage co-diffusion (-93% project costs 2010–2024 to $192/kWh), and breakout emerging-market surges including Pakistan’s ~10 GW distributed solar expansion in 2025.",
+    "The monograph closes with a five-phase 2026–2030 implementation roadmap, standardized KPIs, and falsifiable empirical hypotheses designed to compress emerging-market WACC spreads, cut soft costs below 35%, expand storage attachment, and accelerate sustainable economic convergence."
+  ],
+  "keywords": [
+    "Solar Energy Diffusion",
+    "Photovoltaic Scaling",
+    "S-Curve Adoption",
+    "Wright's Law",
+    "Solar Supply Chains",
+    "Peer Effects",
+    "Policy Design",
+    "WACC Compression",
+    "Battery Storage",
+    "Grid Integration",
+    "PAYGO Solar",
+    "Clean Economic Convergence"
+  ],
+  "doi": "10.5281/zenodo.25673658",
+  "license": "CC BY 4.0"
+}
