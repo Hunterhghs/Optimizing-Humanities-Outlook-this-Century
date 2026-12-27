@@ -1,0 +1,42 @@
+{
+  "slug": "solar-energy-economics-establishing-the-field",
+  "title": "Solar Energy Economics: Formally Establishing the Field",
+  "subtitle": "Swanson's Law Learning Curves, Front-Loaded Capital Mechanics, Solar-Plus-Storage Integration, Global Supply Chains, and Clean Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "language": "en",
+  "pdf": "solar-energy-economics-establishing-the-field.pdf",
+  "cover": "solar-energy-economics-establishing-the-field.jpg",
+  "pages": 21,
+  "dek": "Formally establishes Solar Energy Economics as a structured economic subfield—distinguishing solar PV and CSP through front-loaded CapEx, near-zero marginal costs, Swanson’s Law (~20% per doubling), and irradiance-dependent geographic advantage, while addressing soft costs, value deflation, supply-chain concentration, and Global South WACC compression.",
+  "topics": [
+    "Clean Energy",
+    "Clean Economic Convergence",
+    "Macroeconomic Policy",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report formally establishes Solar Energy Economics as a structured economic subfield, defined as the study of economic systems, technologies, financing mechanisms, markets, and development pathways associated with solar energy production, distribution, adoption, and utilization. Addressing the question of how solar energy's unique cost structure drives macroeconomic transformation, the analysis distinguishes the field from general Energy Economics through core axioms of front-loaded capital expenditure, near-zero marginal operating costs, learning-curve-driven price declines, and irradiance-dependent geographic advantage. Empirically grounded in IEA, IRENA, NREL, and World Bank data, the report documents utility-scale solar LCOE declining to approximately $0.044–0.06/kWh, solar comprising roughly 66% of new U.S. generating capacity additions in 2024, and Swanson's Law implying approximately 20% price reductions per cumulative capacity doubling. Soft costs are shown to constitute up to 60% of residential system costs, while manufacturing concentration of 80–90% in China generates significant supply-chain and geopolitical exposure.",
+    "Further analysis examines solar value deflation and curtailment at rising penetration, the necessity of battery storage co-location and grid expansion, and the role of WACC compression through blended finance in capital-constrained Global South markets. High-irradiance regions across Sub-Saharan Africa, South Asia, MENA, and Latin America possess technical solar potential exceeding current electricity demand by orders of magnitude, positioning solar diffusion as a mechanism for electrification, productive use, and Clean Economic Convergence between advanced and developing economies. Policy implications include capital-stack architecture aligning concessional debt and risk-mitigation instruments with front-loaded CapEx, alongside a targeted empirical research agenda to consolidate Solar Energy Economics as a recognized academic and policy discipline."
+  ],
+  "keywords": [
+    "Solar Energy Economics",
+    "Swanson's Law",
+    "Photovoltaics",
+    "LCOE",
+    "Soft Costs",
+    "Solar-Plus-Storage",
+    "Value Deflation",
+    "WACC Compression",
+    "Energy Security",
+    "Supply Chain Concentration",
+    "Clean Economic Convergence"
+  ],
+  "doi": "10.5281/zenodo.25673587",
+  "license": "CC BY 4.0"
+}
