@@ -1,0 +1,46 @@
+{
+  "slug": "distributed-solar-economics",
+  "title": "Distributed Solar Economics",
+  "subtitle": "Rooftop Arrays, Community Solar, Microgrids, Behind-the-Meter Storage, Grid Deferral, and Decentralized Economic Convergence",
+  "authors": [
+    "Hunter R. Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-26",
+  "updated": "2026-12-26",
+  "language": "en",
+  "pdf": "distributed-solar-economics.pdf",
+  "cover": "distributed-solar-economics.jpg",
+  "pages": 24,
+  "dek": "Establishes Distributed Solar Economics as a structured framework examining how rooftop arrays, community solar, microgrids, and behind-the-meter storage compete on total cost, defer grid upgrades, lower soft costs, and drive decentralized economic convergence—anchored in NREL, LBNL, EIA, IEA, and ESMAP/World Bank benchmarks.",
+  "topics": [
+    "Clean Energy",
+    "Clean Economic Convergence",
+    "Infrastructure",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "Distributed Solar Economics is the study of the economic systems, financing mechanisms, technologies, and development pathways associated with generating solar electricity close to where it is consumed rather than relying exclusively on centralized power generation. Synthesizing empirical benchmarks from NREL, LBNL, EIA, IEA, and ESMAP/World Bank, this 24-page monograph evaluates how rooftop arrays, shared community solar, aggregated Virtual Power Plants (VPPs), and islandable microgrids compete against delivered retail tariffs, defer substation upgrades, and strengthen energy resilience.",
+    "Because global PV module prices have fallen roughly 90% over the past fifteen years, distributed solar competitiveness today hinges primarily on institutional execution—soft costs, permitting speed, interconnection rules, tariff design, and cost of capital—rather than panel physics. Under NREL’s 2024 U.S. residential benchmark ($3.25/W DC), PV modules represent only $0.40/W (~12%) while soft costs exceed 50%, whereas streamlined markets in Australia and Europe routinely install comparable systems at $1.20–$1.60/W. Pairing 1–2 kWh of battery storage per kW of solar lifts self-consumption to 63%–80%, buffers hourly avoided-cost export tariffs (e.g., NEM 3.0), and enables aggregated VPPs to compete directly against fossil peaking plants.",
+    "Across emerging markets and developing economies, distributed solar now scales organically as a rapid, modular hedge against weak monopoly grids—exemplified by Pakistan’s ~10 GW distributed solar expansion in 2025 (IEA, 2026) and ESMAP’s roadmap targeting 500 million people via third-generation solar-battery mini-grids by 2030. The monograph closes with standardized KPIs, four falsifiable 2026–2030 empirical hypotheses, and a five-phase policy roadmap centered on automated permitting, locational Value of Solar accounting, equitable fixed-charge reform, and blended off-grid finance."
+  ],
+  "keywords": [
+    "Distributed Solar Economics",
+    "Rooftop Solar",
+    "Community Solar",
+    "Microgrids",
+    "Mini-Grids",
+    "Behind-the-Meter Storage",
+    "Grid Deferral",
+    "Value of Solar",
+    "Virtual Power Plants",
+    "Net Energy Metering",
+    "PAYGO Solar",
+    "Soft Costs",
+    "Clean Economic Convergence",
+    "Energy Access"
+  ],
+  "doi": "10.5281/zenodo.25673491",
+  "license": "CC BY 4.0"
+}
