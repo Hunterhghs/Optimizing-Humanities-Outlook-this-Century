@@ -1,0 +1,39 @@
+{
+  "slug": "sustainable-development-economics",
+  "title": "Sustainable Development Economics: Formally Establishing the Field",
+  "subtitle": "Economic Mechanisms, Financing Structures, Clean Technologies, and Convergence Pathways for Achieving, Accelerating, and Distributing Sustainable Prosperity",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-27",
+  "updated": "2026-12-27",
+  "language": "en",
+  "pdf": "sustainable-development-economics.pdf",
+  "cover": "sustainable-development-economics.jpg",
+  "pages": 20,
+  "dek": "Formally establishes Sustainable Development Economics (SDE) as an integrated field uniting development, environmental, and financial economics to achieve, finance, accelerate, and distribute sustainable prosperity—addressing the ~$4 trillion annual SDG investment gap and enabling Clean Economic Convergence.",
+  "topics": [
+    "Sustainable Development",
+    "Development Finance",
+    "Clean Economic Convergence",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report formally establishes Sustainable Development Economics (SDE) as an integrated field uniting development, environmental, and financial economics to study how sustainable prosperity can be achieved, financed, accelerated, and distributed. Grounded in the Brundtland definition and anchored in multilateral evidence from the UN, World Bank, IMF, IEA, IRENA, UNDP, OECD, IPCC, and the Dasgupta Review, SDE addresses five core research questions concerning acceleration, development finance, clean technology diffusion, disparity reduction, and resilience to interconnected crises. Empirical findings indicate that only 15% of SDG targets are on track with 37% regressing, while developing economies confront an annual SDG investment gap of approximately $4 trillion and acute debt distress in Sub-Saharan Africa constrains fiscal space. The analysis demonstrates that clean energy cost declines and digital infrastructure expansion enable Clean Economic Convergence, allowing developing economies to leapfrog dirty industrialization through directed technical change and blended finance mobilization.",
+    "Headline implications emphasize that sustainable development requires coordinated policy pathways integrating natural capital accounting, climate economics, inclusive growth, and systemic resilience building to mitigate human exposure to climate, health, and biodiversity crises. Declines in global HDI and the SDG financing gap underscore the urgency of mobilizing private capital for public goods and protecting natural capital as the foundation of long-term economic resilience. SDE provides a rigorous operational framework for optimizing humanity's outlook this century by linking accelerated sustainable transformation with equitable distribution and reduced global economic disparities."
+  ],
+  "keywords": [
+    "Sustainable Development Economics",
+    "Clean Economic Convergence",
+    "Development Finance",
+    "Clean Technologies",
+    "Digital Infrastructure",
+    "Inclusive Growth",
+    "Systemic Resilience",
+    "SDG Financing Gap"
+  ],
+  "doi": "10.5281/zenodo.25703952",
+  "license": "CC BY 4.0"
+}
