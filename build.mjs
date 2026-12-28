@@ -318,6 +318,14 @@ ${isProduction && !noindex ? '' : '<meta name="robots" content="noindex, nofollo
 <link rel="stylesheet" href="/assets/styles.css?v=${CSS_VERSION}">
 ${head}<meta property="og:site_name" content="${esc(config.series)} · ${esc(config.org)}">
 <meta property="og:locale" content="en_GB">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XC363W4RQH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XC363W4RQH');
+</script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">Skip to content</a>

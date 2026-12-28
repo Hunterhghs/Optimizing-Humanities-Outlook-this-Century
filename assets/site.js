@@ -205,4 +205,58 @@
     targets.forEach(function (t) { observer.observe(t); });
     if (links[0]) links[0].classList.add('is-active');
   }
+
+  /* -------------------------------------------- GA4 downloads & referrals */
+  (function () {
+    var aiMap = [
+      ['chatgpt.com', 'chatgpt'],
+      ['chat.openai.com', 'chatgpt'],
+      ['claude.ai', 'claude'],
+      ['perplexity.ai', 'perplexity'],
+      ['gemini.google.com', 'gemini'],
+      ['copilot.microsoft.com', 'copilot'],
+      ['grok.com', 'grok'],
+      ['you.com', 'you'],
+      ['phind.com', 'phind']
+    ];
+    try {
+      var ref = document.referrer || '';
+      if (ref && typeof window.gtag === 'function') {
+        var host = new URL(ref).hostname.toLowerCase();
+        for (var i = 0; i < aiMap.length; i++) {
+          if (host === aiMap[i][0] || host.slice(-aiMap[i][0].length - 1) === '.' + aiMap[i][0]) {
+            window.gtag('event', 'ai_referral', {
+              ai_source: aiMap[i][1],
+              portal: location.hostname,
+              referrer_host: host,
+              page_path: location.pathname
+            });
+            break;
+          }
+        }
+      }
+    } catch (e) {}
+
+    document.addEventListener('click', function (e) {
+      var link = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!link || typeof window.gtag !== 'function') return;
+      var rawHref = link.getAttribute('href') || '';
+      var isPdf = /\.pdf(\?|$)/i.test(rawHref) || rawHref.indexOf('/pdf/') !== -1;
+      var isDoi = /doi\.org\/10\.5281\/zenodo\./i.test(rawHref);
+      if (!isPdf && !isDoi) return;
+      var eventName = isDoi ? 'doi_click' : (link.hasAttribute('download') ? 'pdf_download' : 'pdf_open');
+      var m = location.pathname.match(/^\/reports\/([^/]+)\/?/);
+      var reportSlug = m ? m[1] : location.pathname;
+      var cleanUrl = rawHref.split('?')[0];
+      var parts = cleanUrl.split('/').filter(Boolean);
+      var fileName = parts.length ? parts[parts.length - 1] : '';
+      window.gtag('event', eventName, {
+        portal: location.hostname,
+        report_slug: reportSlug,
+        file_name: fileName,
+        link_url: link.href,
+        page_path: location.pathname
+      });
+    });
+  })();
 })();
