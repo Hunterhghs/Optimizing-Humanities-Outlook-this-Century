@@ -1,0 +1,40 @@
+{
+  "slug": "the-closing-window-2026-2035",
+  "title": "The Closing Window (2026–2035): What Must Happen in the Next Five to Ten Years",
+  "subtitle": "What Must Happen in the Next Five to Ten Years to Front-Load Clean Infrastructure, Development Finance, AI Productivity, Human Capital, and the Global Industrial Handoff",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "language": "en",
+  "pdf": "the-closing-window-2026-2035.pdf",
+  "cover": "the-closing-window-2026-2035.jpg",
+  "pages": 21,
+  "dek": "Sets out a two-phase 2026–2035 execution architecture—front-loading grid modernization (>$800B/yr), EMDE clean infrastructure ($1.4–1.9T/yr), development finance to compress WACC, AI/robotics productivity gains, human capital expansion (+560M educated youth), and a managed global industrial handoff.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Development Finance",
+    "Grid Modernization",
+    "Global Development"
+  ],
+  "abstract": [
+    "This report examines the strategic imperative for global economic restructuring between 2026 and 2035 to avert a post-2035 squeeze driven by demographic contraction, sovereign debt burdens, and Earth-system tipping points. Grounded in verified demographic and macroeconomic data, the analysis identifies a narrowing window of action characterized by peak East Asian manufacturing capacity and Western capital surpluses. Headline findings indicate that the global support ratio will decline from 6.5 workers per senior in 2026 to 3.9 by 2050, while the IMF projects a -1.1 percentage point demographic drag on global GDP growth by 2040. Concurrently, the educated prime-age workforce in South Asia and Sub-Saharan Africa is projected to grow by 560 million by 2050, creating a critical opportunity for a managed global industrial handoff.",
+    "The report proposes a two-phase execution architecture: Phase I (2026–2031) focuses on acceleration and foundation-building, while Phase II (2031–2035) targets structural transformation and resilience. Five non-negotiable milestones for 2027–2031 are identified: reducing EMDE cost of capital through scaled development finance, doubling annual grid investment to over $800 billion by the early 2030s, establishing a concrete adaptation baseline at COP32, expanding secondary and technical education in the Global South, and deploying AI and robotics for 2x–4x productivity acceleration in key sectors. Policy implications emphasize that delays in infrastructure lock-in and human capital investment compound non-linearly due to long lead times, rendering the 2026–2031 period decisive for preserving post-2035 option space."
+  ],
+  "keywords": [
+    "Closing Window 2026-2035",
+    "Demographic Squeeze",
+    "Clean Economic Convergence",
+    "Grid Modernization",
+    "Development Finance",
+    "Industrial Handoff",
+    "AI Productivity",
+    "Human Capital",
+    "COP32 Adaptation"
+  ],
+  "doi": "10.5281/zenodo.25734459",
+  "license": "CC BY 4.0"
+}
