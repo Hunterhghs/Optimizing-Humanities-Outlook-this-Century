@@ -1,0 +1,39 @@
+{
+  "slug": "development-economics-finance",
+  "title": "Development Economics Finance",
+  "subtitle": "Financial Systems, Capital Formation, Investment Allocation, and Resource Mobilization for Emerging Economy Transformation",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-28",
+  "updated": "2026-12-28",
+  "language": "en",
+  "pdf": "development-economics-finance.pdf",
+  "cover": "development-economics-finance.jpg",
+  "pages": 21,
+  "dek": "Formally establishes Development Economics Finance across five analytical pillars—domestic resource mobilization, domestic capital markets, MDB architecture, blended finance, and capital absorption—to compress the EMDE WACC gap and convert financial flows into rising living standards.",
+  "topics": [
+    "Development Finance",
+    "Capital Formation",
+    "Clean Economic Convergence",
+    "Emerging Markets"
+  ],
+  "abstract": [
+    "This report formally establishes Development Economics Finance as the study of financial systems, capital formation, investment mechanisms, and resource mobilization that enable, accelerate, and sustain economic development, structural transformation, and rising living standards across emerging and developing economies (EMDEs). Addressing the central research question of how financial resources are effectively converted into development outcomes, the analysis spans domestic resource mobilization, domestic capital markets and banking depth, international development finance and multilateral development bank architecture, private capital and blended finance mechanisms, and capital absorption and expenditure sequencing. Drawing on World Bank, IMF, BIS, OECD, UNCTAD, and peer-reviewed literature, the report identifies a structural EMDE weighted average cost of capital gap—sovereign spreads of approximately 350 basis points versus 75 basis points in advanced economies—as a primary constraint on productive investment.",
+    "Headline empirical findings include EMDE tax-to-GDP ratios of roughly 15 percent compared with 34 percent in advanced economies, credit-to-GDP ratios of 95 percent versus a global average of 135 percent (and only 25 percent in low-income countries), and an annual SDG investment gap of approximately 4 trillion USD against official development assistance of roughly 220 billion USD. The analysis demonstrates that clean economic convergence requires EMDEs to capture roughly half of the estimated 4.5 trillion USD in annual clean energy investment needed by 2030, while blended finance mechanisms can crowd in private capital at leverage ratios of approximately 3.5x. Policy implications emphasize coordinated reform across fiscal space, local-currency market development, multilateral balance-sheet optimization, and absorption-capacity thresholds to convert financial resources into structural transformation and improved living standards this century."
+  ],
+  "keywords": [
+    "Development Economics Finance",
+    "Capital Formation",
+    "Emerging Market and Developing Economies",
+    "Domestic Resource Mobilization",
+    "Blended Finance",
+    "Clean Economic Convergence",
+    "Capital Absorption",
+    "Multilateral Development Banks"
+  ],
+  "doi": "10.5281/zenodo.25737700",
+  "license": "CC BY 4.0"
+}
