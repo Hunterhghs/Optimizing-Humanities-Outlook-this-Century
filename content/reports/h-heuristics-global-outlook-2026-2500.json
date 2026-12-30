@@ -1,0 +1,41 @@
+{
+  "slug": "h-heuristics-global-outlook-2026-2500",
+  "title": "H Heuristics Global Outlook 2026–2500+",
+  "subtitle": "The Long-Term Outlook for Humanity Under Demographic Contraction, Climate Change, and Rising Systemic Vulnerability",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "language": "en",
+  "pdf": "h-heuristics-global-outlook-2026-2500.pdf",
+  "cover": "h-heuristics-global-outlook-2026-2500.jpg",
+  "pages": 23,
+  "dek": "A 500-year coupled Humanity–Earth outlook (2026–2500+) introducing the Population-Weighted Human Exposure Index HEPI(t) and the Race Against the Clock framework (R_conv vs. R_poly) across three epochs and three realist pathways.",
+  "topics": [
+    "Human Exposure Reduction",
+    "Demographic Contraction",
+    "Clean Economic Convergence",
+    "Polycrisis Resilience"
+  ],
+  "abstract": [
+    "This report presents a 500-year coupled Humanity–Earth outlook (2026–2500+) that asks whether frontier technological progress can outpace the compounding concentration of human vulnerability under demographic contraction, climate change, and systemic polycrisis. Grounded in UN WPP 2024, IPCC AR6, World Bank, UNHCR, WHO/HEI, IEA, and IMF data, the analysis introduces the Population-Weighted Human Exposure Index HEPI(t) = Σᵣ wᵣ(t)·Exposureᵣ(t)·(1−Aᵣ(t)) and the Race Against the Clock framework comparing convergence rates (R_conv) against polycrisis compounding (R_poly) across three epochs and three realist pathways. Headline findings include a global population peak of ~10.3 billion in the mid-2080s, China falling from 1.41 billion toward ~633 million and South Korea toward ~22 million by 2100, Sub-Saharan Africa reaching ~3.8 billion (>35% of humanity) by 2100, 2–3 billion people living outside the historical human climate niche (>29°C MAT), and multi-centennial commitments of 2–7 meters of sea-level rise by 2300 and 10–20+ meters by 2500+. With 88–90% of premature air-pollution deaths and 70–80% of extreme poverty concentrated in exposed regions, LMIC external debt exceeding USD 9 trillion, and forced displacement surpassing 122 million, vulnerability is increasingly concentrated in the Global South even as aggregate productive capacity advances.",
+    "Pathway synthesis indicates that Pathway B (Managed Convergence) is the only scenario in which R_conv consistently exceeds R_poly across all three epochs, whereas Pathway C (Compounding Erosion) locks in irreversible vulnerability through the Climate–Development, Pollution–Development, Survivability & Thermal-Grid, and Biological & Cognitive Capital Erosion traps. Strategic levers for raising adaptive capacity Aᵣ(t) include Clean Development Finance with WACC compression, universal clean cooking (USD 8 billion/year), cooling access, decentralized water-energy-food meshes, frugal sovereign AI diffusion, and solar/LFP cost declines (~90% since 2010). Policy priorities must sequence fiscal and debt relief in Epoch I (2026–2050), technology absorption and thermal resilience in Epoch II (2050–2100), and habitability and managed retreat in Epoch III (2100–2500+). The report concludes that humanity’s long-term outlook depends not on whether technology advances, but on whether sustainable and clean economic convergence reaches exposed populations before polycrisis locks in structural bifurcation."
+  ],
+  "keywords": [
+    "Human Exposure Index",
+    "Demographic Contraction",
+    "Polycrisis",
+    "Sustainable Convergence",
+    "Climate Survivability",
+    "Clean Economic Convergence",
+    "HEPI(t)",
+    "Race Against the Clock",
+    "Global South",
+    "Multi-centennial Earth-system commitments"
+  ],
+  "doi": "10.5281/zenodo.25773958",
+  "license": "CC BY 4.0"
+}
