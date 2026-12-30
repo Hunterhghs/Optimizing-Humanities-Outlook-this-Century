@@ -1,0 +1,41 @@
+{
+  "slug": "sustainable-convergence-in-the-global-south",
+  "title": "Sustainable Convergence in the Global South",
+  "subtitle": "An Eight-Pillar Framework for Economic, Technological, Infrastructural, and Environmental Catch-Up Across Emerging Economies",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "language": "en",
+  "pdf": "sustainable-convergence-in-the-global-south.pdf",
+  "cover": "sustainable-convergence-in-the-global-south.jpg",
+  "pages": 24,
+  "dek": "Establishes an eight-pillar framework uniting economic, clean energy, technological, infrastructure, human development, financial, environmental, and institutional convergence for sustainable catch-up across emerging economies.",
+  "topics": [
+    "Sustainable Convergence",
+    "Global South",
+    "Clean Energy Economics",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This monograph advances the thesis of Sustainable Convergence in the Global South, defined as the process through which emerging and developing economies narrow economic, technological, infrastructural, and human-development gaps with advanced economies while pursuing environmentally sustainable and resilient development pathways. Addressing the central research question of how developing economies can achieve sustained catch-up without replicating historically intensive environmental trajectories, the report establishes an eight-pillar framework: economic, clean energy, technological, infrastructure, human development, financial, environmental, and institutional convergence. Drawing on Solow (1956), Barro and Sala-i-Martin (1992), Rodrik (2013), Acemoglu et al. (2001), and Hausmann and Hidalgo, the analysis integrates neoclassical growth theory with product space and institutional economics to argue that convergence must be pursued as an interlocking system rather than isolated sectoral interventions.",
+    "Empirical findings indicate that clean energy investment reached USD 2 trillion globally in 2024, yet emerging markets face a USD 1 trillion annual gap by 2030; solar PV LCOE has fallen to USD 0.044/kWh, offering a pathway to save USD 12 trillion in net present value by 2050. Concurrently, only 40% of Africans and 36% of LDC populations have internet access, while 70% of children in low- and middle-income countries experience learning poverty and 99% of the global population is exposed to unsafe PM2.5 levels. Institutional quality demonstrates a 0.94 coefficient effect on log GDP per capita, underscoring governance as a critical predictor of development. The report concludes that coordinated investment in clean energy, digital infrastructure, and institutional capacity—mobilized through blended finance and development finance—enables the Global South to achieve advanced-economy living standards without replicating environmentally intensive historical pathways."
+  ],
+  "keywords": [
+    "Sustainable Convergence",
+    "Global South",
+    "Economic Convergence",
+    "Clean Energy Transition",
+    "Technological Diffusion",
+    "Infrastructure Development",
+    "Human Development",
+    "Institutional Capacity",
+    "Emerging Economies",
+    "H Heuristics"
+  ],
+  "doi": "10.5281/zenodo.25796821",
+  "license": "CC BY 4.0"
+}
