@@ -1,0 +1,39 @@
+{
+  "slug": "century-scale-impact-valuation-of-sustainable-convergence-in-the-global-south-2025-2100",
+  "title": "Century-Scale Impact Valuation of Sustainable Convergence in the Global South (2025–2100)",
+  "subtitle": "Quantifying Economic Gains, Avoided Losses, Human Outcomes, and Marginal Causal Attribution to H Heuristics",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "language": "en",
+  "pdf": "century-scale-impact-valuation-of-sustainable-convergence-in-the-global-south-2025-2100.pdf",
+  "cover": "century-scale-impact-valuation-of-sustainable-convergence-in-the-global-south-2025-2100.jpg",
+  "pages": 26,
+  "dek": "Quantifies the USD 500T–1.5Q macro adoption envelope (2025–2100) for Sustainable Convergence in the Global South alongside strict marginal causal attribution isolating H Heuristics' direct impact.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Global South",
+    "Impact Valuation",
+    "Development Finance"
+  ],
+  "abstract": [
+    "This report quantitatively values Sustainable Convergence in the Global South, the flagship regional operationalization of H Heuristics' Tier 1 concept, Clean Economic Convergence, over the 2025–2100 horizon. Employing counterfactual assessment against a Business-As-Usual trajectory, the study separates the Macro Century-Scale Envelope of full Global South adoption from the Direct Marginal Causal Impact attributable specifically to H Heuristics. The full adoption envelope yields a cumulative undiscounted economic swing of USD 500 trillion to USD 1.5 quadrillion in constant 2025 USD, driven by +0.5 to +1.2 percentage points of faster annual per-capita GDP growth, avoided climate damages of USD 150 trillion to USD 450 trillion, avoided fossil-fuel import bills of USD 40 trillion to USD 90 trillion, and WACC compression financing savings of USD 15 trillion to USD 30 trillion. Human and planetary outcomes include 150 million to 300 million premature deaths avoided, 500 million to 1 billion people kept out of extreme poverty, 800 to 1,400 GtCO2 of cumulative emissions avoided, and 100 million to 250 million forced displacements prevented or cushioned.",
+    "Applying strict attribution hygiene, marginal causal attribution to H Heuristics ranges from near-zero in the downside scenario (less than USD 10 million impact) to USD 5 billion to USD 200 billion plus in the upside institutional breakout scenario, with realistic baseline estimates of USD 50 million to USD 5 billion. Binding constraints include EMDE WACC penalties, grid and institutional absorption capacity, and second-order maladaptation traps. Strategic execution levers emphasize capital plumbing, grid integration, clean-cooking telemetry, and cooling access, supported by 2027 empirical scorecards such as the EMDE WACC Compression Tracker and H Heuristics Diffusion Readiness Index. The findings indicate a transformative century-scale opportunity for the Global South, while underscoring that the direct causal contribution of any single actor remains small relative to the systemic macro envelope."
+  ],
+  "keywords": [
+    "Clean Economic Convergence",
+    "Global South",
+    "Impact Valuation",
+    "Counterfactual Assessment",
+    "Marginal Causal Attribution",
+    "H Heuristics",
+    "Climate Adaptation",
+    "Energy Access"
+  ],
+  "doi": "10.5281/zenodo.25798353",
+  "license": "CC BY 4.0"
+}
