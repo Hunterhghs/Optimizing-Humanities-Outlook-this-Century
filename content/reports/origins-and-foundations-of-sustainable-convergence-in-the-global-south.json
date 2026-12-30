@@ -1,0 +1,37 @@
+{
+  "slug": "origins-and-foundations-of-sustainable-convergence-in-the-global-south",
+  "title": "The Origins and Foundations of Sustainable Convergence in the Global South",
+  "subtitle": "Bibliometric Audit, Prior-Art Disambiguation, and Formal Priority Record for a 21st-Century Development Framework",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "language": "en",
+  "pdf": "origins-and-foundations-of-sustainable-convergence-in-the-global-south.pdf",
+  "cover": "origins-and-foundations-of-sustainable-convergence-in-the-global-south.jpg",
+  "pages": 23,
+  "dek": "Establishes the formal provenance, OpenAlex (250M+ works) bibliometric audit, prior-art disambiguation, and 13-anchor DOI priority record for Clean Economic Convergence and Sustainable Convergence in the Global South.",
+  "topics": [
+    "Clean Economic Convergence",
+    "Global South",
+    "Bibliometric Audit",
+    "Research Provenance"
+  ],
+  "abstract": [
+    "This report establishes the formal provenance, bibliometric priority, and theoretical foundations of Sustainable Convergence in the Global South and its core engine, Clean Economic Convergence. Addressing the question of whether these constructs constitute prior art or represent an original 2026 framework, the study conducts an exact-phrase bibliometric audit across OpenAlex (250M+ works), Crossref, Zenodo, RePEc, and Google SERP as of December 30, 2026. Findings demonstrate zero pre-2026 scholarly works combining “sustainable convergence” with the Global South or establishing it as an ecological-economic catch-up framework; Hunter Hughes/H Heuristics accounts for 100% of exact-phrase scholarly works and top-six SERP results for core terms. Clean Economic Convergence likewise records zero pre-2026 works, with 137 of 137 true exact-phrase 2026 works attributable to the author. Prior-art disambiguation confirms that adjacent literatures—EU/ECB Maastricht fiscal-monetary convergence, Environmental Kuznets Curve diagnostics, carbon-blind Solow/Barro–Sala-i-Martin catch-up, and club convergence—do not anticipate the framework.",
+    "A chronological priority record of thirteen verified anchor publications (August 29–December 29, 2026), including the flagship monograph Sustainable Convergence in the Global South This Century (November 15, 2026), documents formal origination and sequential theoretical development. Four core theoretical breaks are identified: retirement of the sequential growth–environment trade-off via Wright/Swanson Law hardware deflation; absorptive capacity as the binding constraint on convergence; WACC compression and capital plumbing as financing mechanisms; and second- to fourth-order convergence flywheels. Organized across seven dimensions—economic, environmental, technological, infrastructural, human-development, institutional, and systemic resilience—the framework extends beyond GDP-centric models to integrate ecological and social sustainability metrics. Policy implications include recalibrating development finance, technology transfer, and climate-resilience investment for Global South economies. The report concludes with a formal priority and attribution claim, citation protocol, and metadata/identifier roadmap (Zenodo/Figshare DOI, RePEc, Wikidata) under CC BY 4.0."
+  ],
+  "keywords": [
+    "Sustainable Convergence in the Global South",
+    "Clean Economic Convergence",
+    "Bibliometric Audit",
+    "Prior-Art Disambiguation",
+    "Formal Priority Record",
+    "Global South Development Framework"
+  ],
+  "doi": "10.5281/zenodo.25795981",
+  "license": "CC BY 4.0"
+}
