@@ -1,0 +1,41 @@
+{
+  "slug": "development-finance-in-the-global-south-2026-2050",
+  "title": "Development Finance in the Global South (2026–2050)",
+  "subtitle": "Re-Architecting Capital Plumbing, Balance-Sheet Leverage, and WACC Compression to Accelerate Sustainable Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "language": "en",
+  "pdf": "development-finance-in-the-global-south-2026-2050.pdf",
+  "cover": "development-finance-in-the-global-south-2026-2050.jpg",
+  "pages": 25,
+  "dek": "Examines how development finance across the Global South must be re-architected through MDB balance-sheet leverage, WACC compression, and domestic capital market deepening to mobilize USD 2.4–3.5T annually for sustainable convergence.",
+  "topics": [
+    "Clean Development Finance",
+    "Global South",
+    "WACC Compression",
+    "Sustainable Convergence"
+  ],
+  "abstract": [
+    "This monograph examines how development finance across the Global South must be re-architected between 2026 and 2050 to accelerate sustainable economic convergence. Addressing the central research question—how to mobilize USD 2.4–3.5 trillion annually for infrastructure, clean technologies, and productive capacities—the study draws on World Bank, IMF, UNCTAD, IEA, UNEP, AfDB, and UNFCCC data. Empirical findings establish that LMIC external debt exceeds USD 9 trillion, approximately 50% of IDA-eligible countries face debt distress, and EMDE commercial borrowing rates average 10%, roughly double pre-2020 levels. With clean convergence technologies already cost-competitive (solar at USD 0.044/kWh; wind at USD 0.033/kWh), the primary constraint is capital plumbing and the emerging-market WACC penalty rather than technology cost.",
+    "Against a USD 1.0 trillion annual external mobilization gap—exceeding the USD 300 billion NCQG pledge—the report demonstrates that traditional grant-based aid is fiscally untenable given donor constraints, including US public debt tracking past 150–170% of GDP and demographic contraction across East Asia and Europe. The analysis evaluates three structural mechanisms: balance-sheet leverage through MDB capital adequacy framework reform and callable capital; WACC compression via blended first-loss tranches, MIGA guarantees, and TCX FX hedging; and domestic capital market deepening through local-currency bond markets and pension asset mobilization. Policy implications emphasize shifting from Northern taxpayer-funded charity to Southern balance-sheet mobilization, with monitoring frameworks tracking WACC compression, mobilization ratios, and convergence outcomes rather than financing volumes alone."
+  ],
+  "keywords": [
+    "development finance",
+    "Global South",
+    "WACC compression",
+    "balance-sheet leverage",
+    "blended finance",
+    "domestic capital markets",
+    "sustainable convergence",
+    "multilateral development banks",
+    "capital adequacy framework",
+    "local currency bond markets"
+  ],
+  "doi": "10.5281/zenodo.25846569",
+  "license": "CC BY 4.0"
+}
