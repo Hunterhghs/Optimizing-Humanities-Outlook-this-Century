@@ -1,0 +1,39 @@
+{
+  "slug": "solar-energy-finance",
+  "title": "Solar Energy Finance",
+  "subtitle": "Capital Structures, Risk-Sharing Mechanisms, and Investment Systems for Global Solar Deployment and Economic Convergence",
+  "authors": [
+    "Hunter Hughes"
+  ],
+  "series": "Optimizing Humanity's Outlook This Century",
+  "institution": "H Heuristics",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "language": "en",
+  "pdf": "solar-energy-finance.pdf",
+  "cover": "solar-energy-finance.jpg",
+  "pages": 22,
+  "dek": "Formally establishes Solar Energy Finance as an interdisciplinary field examining capital structures, WACC compression, risk-sharing mechanisms, and investment systems for global solar deployment and economic convergence.",
+  "topics": [
+    "Solar Energy Economics",
+    "Clean Development Finance",
+    "Energy Access Economics",
+    "Clean Economic Convergence"
+  ],
+  "abstract": [
+    "This monograph formally establishes Solar Energy Finance as an interdisciplinary field dedicated to the mobilization and allocation of capital to accelerate solar energy access, affordability, productivity, and economic development worldwide. The central research question examines how financial mechanisms and capital structures can compress the Weighted Average Cost of Capital (WACC) to reduce the Levelized Cost of Energy (LCOE) and bridge the global solar investment gap. Drawing on institutional data from the IEA, IRENA, World Bank, IFC, and BloombergNEF, the report analyzes the shift from hardware-cost dominance to financing-cost dominance following approximately 90% module price deflation since 2010. Empirical findings indicate that WACC differentials—ranging from 4–6% in OECD markets to 10–16% in Emerging Market and Developing Economies (EMDEs)—can increase solar LCOE by 40–80% despite superior solar irradiance in the Global South.",
+    "The study evaluates capital structures across four deployment tiers: utility-scale project finance, commercial and industrial leasing, distributed off-grid PAYGO systems, and solar-plus-storage grid integration. It identifies a critical capital allocation paradox wherein global solar PV investment exceeds USD 500 billion annually, yet Africa and Least Developed Countries receive less than 2–3% of clean-energy flows despite possessing roughly 60% of the world's best solar resources. The report proposes a WACC-compression architecture utilizing blended finance, Development Finance Institution first-loss tranches, political-risk guarantees, and local-currency hedging. Ultimately, the research demonstrates that Solar Energy Finance serves as a primary catalyst for Clean Economic Convergence, driving balance-of-payments relief and productive-use electrification to raise living standards globally."
+  ],
+  "keywords": [
+    "Solar Energy Finance",
+    "Weighted Average Cost of Capital (WACC)",
+    "Blended Finance",
+    "Project Finance",
+    "PAYGO Solar",
+    "Clean Economic Convergence",
+    "Levelized Cost of Energy (LCOE)",
+    "Emerging Market Finance"
+  ],
+  "doi": "10.5281/zenodo.25842994",
+  "license": "CC BY 4.0"
+}
